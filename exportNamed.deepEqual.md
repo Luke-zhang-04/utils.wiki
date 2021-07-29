@@ -2,9 +2,11 @@
 
 [exportNamed](../wiki/exportNamed).deepEqual
 
-Utility functions
+Utils that check for deep equality
 
-0BSD License
+**`license`** 0BSD
+
+**`author`** Luke Zhang (luke-zhang-04.github.io)
 
 ## Table of contents
 

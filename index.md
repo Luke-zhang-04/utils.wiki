@@ -69,7 +69,7 @@ Generator of each chunk
 
 #### Defined in
 
-[array.ts:25](https://github.com/Luke-zhang-04/utils/blob/6390598/src/array.ts#L25)
+[array.ts:24](https://github.com/Luke-zhang-04/utils/blob/6390598/src/array.ts#L24)
 
 ___
 
@@ -101,7 +101,7 @@ Gcd of first and second
 
 #### Defined in
 
-[math.ts:21](https://github.com/Luke-zhang-04/utils/blob/6390598/src/math.ts#L21)
+[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/6390598/src/math.ts#L23)
 
 ___
 
@@ -133,7 +133,7 @@ String with first letter capitalized
 
 #### Defined in
 
-[string.ts:21](https://github.com/Luke-zhang-04/utils/blob/6390598/src/string.ts#L21)
+[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/6390598/src/string.ts#L23)
 
 ___
 
@@ -174,7 +174,7 @@ Number of counted items
 
 #### Defined in
 
-[array.ts:49](https://github.com/Luke-zhang-04/utils/blob/6390598/src/array.ts#L49)
+[array.ts:48](https://github.com/Luke-zhang-04/utils/blob/6390598/src/array.ts#L48)
 
 ___
 
@@ -214,7 +214,7 @@ Generator of each item that isn't filtered and within the limit
 
 #### Defined in
 
-[array.ts:82](https://github.com/Luke-zhang-04/utils/blob/6390598/src/array.ts#L82)
+[array.ts:81](https://github.com/Luke-zhang-04/utils/blob/6390598/src/array.ts#L81)
 
 ___
 
@@ -264,7 +264,7 @@ Generator of each item that goes through callbackFn
 
 #### Defined in
 
-[array.ts:146](https://github.com/Luke-zhang-04/utils/blob/6390598/src/array.ts#L146)
+[array.ts:145](https://github.com/Luke-zhang-04/utils/blob/6390598/src/array.ts#L145)
 
 ___
 
@@ -295,7 +295,7 @@ The gcd of all the numbers
 
 #### Defined in
 
-[math.ts:42](https://github.com/Luke-zhang-04/utils/blob/6390598/src/math.ts#L42)
+[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/6390598/src/math.ts#L44)
 
 ___
 
@@ -327,7 +327,7 @@ Generator of each prime number
 
 #### Defined in
 
-[math.ts:85](https://github.com/Luke-zhang-04/utils/blob/6390598/src/math.ts#L85)
+[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/6390598/src/math.ts#L87)
 
 ___
 
@@ -335,49 +335,85 @@ ___
 
 ▸ `Const` **inlineTry**<`T`\>(`func`, `shouldKeepError`): `undefined` \| `T`
 
+Tries to execute `func` and returns or discards any error that occurs
+
+**`example`**
+
+```ts
+inlineTry(() => {
+    throw new Error("Error!")
+}) // Error: Error!
+inlineTry(() => {
+    throw new Error("Error!")
+}, false) // undefined
+inlineTry(() => 1, true) // 1
+inlineTry(() => 1, false) // 1
+```
+
 #### Type parameters
 
-| Name |
-| :------ |
-| `T` |
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of data that will be returned by the callback |
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `func` | () => `T` |
-| `shouldKeepError` | ``false`` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `func` | () => `T` | Callback function |
+| `shouldKeepError` | ``false`` | If error should be returned |
 
 #### Returns
 
 `undefined` \| `T`
 
+Return value of func. If an error is thrown, return it if `shouldKeepError` is true,
+  else discard it
+
 #### Defined in
 
-[try.ts:47](https://github.com/Luke-zhang-04/utils/blob/6390598/src/try.ts#L47)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/6390598/src/try.ts#L71)
 
 ▸ `Const` **inlineTry**<`T`\>(`func`, `shouldKeepError?`): `T` \| `Error`
 
+Tries to execute `func` and returns or discards any error that occurs
+
+**`example`**
+
+```ts
+inlineTry(() => {
+    throw new Error("Error!")
+}) // Error: Error!
+inlineTry(() => {
+    throw new Error("Error!")
+}, false) // undefined
+inlineTry(() => 1, true) // 1
+inlineTry(() => 1, false) // 1
+```
+
 #### Type parameters
 
-| Name |
-| :------ |
-| `T` |
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of data that will be returned by the callback |
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `func` | () => `T` |
-| `shouldKeepError?` | ``true`` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `func` | () => `T` | Callback function |
+| `shouldKeepError?` | ``true`` | If error should be returned |
 
 #### Returns
 
 `T` \| `Error`
 
+Return value of func. If an error is thrown, return it if `shouldKeepError` is true,
+  else discard it
+
 #### Defined in
 
-[try.ts:47](https://github.com/Luke-zhang-04/utils/blob/6390598/src/try.ts#L47)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/6390598/src/try.ts#L71)
 
 ___
 
@@ -385,18 +421,38 @@ ___
 
 ▸ `Const` **inlineTryPromise**<`T`\>(`func`, `shouldKeepError`): `Promise`<`undefined` \| `T`\>
 
+Tries to execute and await `func` and returns or discards any error that occurs
+
+**`example`**
+
+```ts
+await inlineTryPromise(async () => {
+    await Promise.resolve()
+    throw new Error("Error!")
+}, true) // Error: Error!
+await inlineTryPromise(async () => {
+    await Promise.resolve()
+    throw new Error("Error!")
+}, false) // undefined
+await inlineTryPromise(async () => await Promise.resolve(1), false) // 1
+await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
+```
+
+**`returnsreturn`** value of func. If an error is thrown, return it if `shouldKeepError` is true,
+  else discard it
+
 #### Type parameters
 
-| Name |
-| :------ |
-| `T` |
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of data that will be returned by the callback |
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `func` | () => `Promise`<`T`\> |
-| `shouldKeepError` | ``false`` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `func` | () => `Promise`<`T`\> | Callback function |
+| `shouldKeepError` | ``false`` | If error should be returned |
 
 #### Returns
 
@@ -404,22 +460,42 @@ ___
 
 #### Defined in
 
-[try.ts:104](https://github.com/Luke-zhang-04/utils/blob/6390598/src/try.ts#L104)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/6390598/src/try.ts#L152)
 
 ▸ `Const` **inlineTryPromise**<`T`\>(`func`, `shouldKeepError?`): `Promise`<`Error` \| `T`\>
 
+Tries to execute and await `func` and returns or discards any error that occurs
+
+**`example`**
+
+```ts
+await inlineTryPromise(async () => {
+    await Promise.resolve()
+    throw new Error("Error!")
+}, true) // Error: Error!
+await inlineTryPromise(async () => {
+    await Promise.resolve()
+    throw new Error("Error!")
+}, false) // undefined
+await inlineTryPromise(async () => await Promise.resolve(1), false) // 1
+await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
+```
+
+**`returnsreturn`** value of func. If an error is thrown, return it if `shouldKeepError` is true,
+  else discard it
+
 #### Type parameters
 
-| Name |
-| :------ |
-| `T` |
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of data that will be returned by the callback |
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `func` | () => `Promise`<`T`\> |
-| `shouldKeepError?` | ``true`` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `func` | () => `Promise`<`T`\> | Callback function |
+| `shouldKeepError?` | ``true`` | If error should be returned |
 
 #### Returns
 
@@ -427,7 +503,7 @@ ___
 
 #### Defined in
 
-[try.ts:104](https://github.com/Luke-zhang-04/utils/blob/6390598/src/try.ts#L104)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/6390598/src/try.ts#L152)
 
 ___
 
@@ -457,7 +533,7 @@ If val1 is deeply equal to val2
 
 #### Defined in
 
-[deepEqual.ts:26](https://github.com/Luke-zhang-04/utils/blob/6390598/src/deepEqual.ts#L26)
+[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/6390598/src/deepEqual.ts#L28)
 
 ___
 
@@ -484,7 +560,7 @@ If arr1 is deeply equal to arr2
 
 #### Defined in
 
-[deepEqual.ts:106](https://github.com/Luke-zhang-04/utils/blob/6390598/src/deepEqual.ts#L106)
+[deepEqual.ts:108](https://github.com/Luke-zhang-04/utils/blob/6390598/src/deepEqual.ts#L108)
 
 ___
 
@@ -511,7 +587,7 @@ If obj1 is deeply equal to obj2
 
 #### Defined in
 
-[deepEqual.ts:67](https://github.com/Luke-zhang-04/utils/blob/6390598/src/deepEqual.ts#L67)
+[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/6390598/src/deepEqual.ts#L69)
 
 ___
 
@@ -551,7 +627,7 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:29](https://github.com/Luke-zhang-04/utils/blob/6390598/src/typeGuards.ts#L29)
+[typeGuards.ts:31](https://github.com/Luke-zhang-04/utils/blob/6390598/src/typeGuards.ts#L31)
 
 ___
 
@@ -583,7 +659,7 @@ If `num` is prime or not
 
 #### Defined in
 
-[math.ts:59](https://github.com/Luke-zhang-04/utils/blob/6390598/src/math.ts#L59)
+[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/6390598/src/math.ts#L61)
 
 ___
 
@@ -621,7 +697,7 @@ Object from omitted values
 
 #### Defined in
 
-[object.ts:52](https://github.com/Luke-zhang-04/utils/blob/6390598/src/object.ts#L52)
+[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/6390598/src/object.ts#L54)
 
 ___
 
@@ -659,7 +735,7 @@ Object from picked values
 
 #### Defined in
 
-[object.ts:22](https://github.com/Luke-zhang-04/utils/blob/6390598/src/object.ts#L22)
+[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/6390598/src/object.ts#L24)
 
 ___
 
@@ -691,4 +767,4 @@ String in title case
 
 #### Defined in
 
-[string.ts:38](https://github.com/Luke-zhang-04/utils/blob/6390598/src/string.ts#L38)
+[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/6390598/src/string.ts#L40)

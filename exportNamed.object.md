@@ -2,9 +2,11 @@
 
 [exportNamed](../wiki/exportNamed).object
 
-Utility functions
+Object related utils
 
-0BSD License
+**`license`** 0BSD
+
+**`author`** Luke Zhang (luke-zhang-04.github.io)
 
 ## Table of contents
 

@@ -35,7 +35,7 @@ Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto.ts:163](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L163)
+[node/crypto.ts:173](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L173)
 
 ▸ `Const` **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`, `ivEnc?`): `string`
 
@@ -59,7 +59,7 @@ Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto.ts:163](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L163)
+[node/crypto.ts:173](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L173)
 
 ___
 
@@ -86,7 +86,7 @@ Object with the initialization vector and encrypted data, encoded according to p
 
 #### Defined in
 
-[node/crypto.ts:113](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L113)
+[node/crypto.ts:123](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L123)
 
 ▸ `Const` **encrypt**(`contents`, `algo`, `secretKey`, `enc?`): `EncryptedData`
 
@@ -109,7 +109,7 @@ Object with the initialization vector and encrypted data, encoded according to p
 
 #### Defined in
 
-[node/crypto.ts:113](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L113)
+[node/crypto.ts:123](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L123)
 
 ___
 
@@ -135,7 +135,7 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:29](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L29)
+[node/crypto.ts:39](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L39)
 
 ▸ `Const` **hash**(`contents`, `algo`, `format?`): `string`
 
@@ -157,7 +157,7 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:29](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L29)
+[node/crypto.ts:39](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L39)
 
 ___
 
@@ -185,7 +185,7 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:59](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L59)
+[node/crypto.ts:69](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L69)
 
 ▸ `Const` **hmacHash**(`contents`, `algo`, `secretKey`, `format?`): `string`
 
@@ -209,4 +209,4 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:59](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L59)
+[node/crypto.ts:69](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L69)

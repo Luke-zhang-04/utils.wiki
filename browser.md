@@ -1,5 +1,11 @@
 # Module: browser
 
+Utility functions for the Web
+
+**`license`** 0BSD
+
+**`author`** Luke Zhang (luke-zhang-04.github.io)
+
 ## Table of contents
 
 ### Functions
@@ -32,7 +38,7 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/6390598/src/browser/crypto.ts#L23)
+[browser/crypto.ts:27](https://github.com/Luke-zhang-04/utils/blob/6390598/src/browser/crypto.ts#L27)
 
 ___
 
@@ -59,17 +65,13 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:50](https://github.com/Luke-zhang-04/utils/blob/6390598/src/browser/crypto.ts#L50)
+[browser/crypto.ts:54](https://github.com/Luke-zhang-04/utils/blob/6390598/src/browser/crypto.ts#L54)
 
 ___
 
 ### urlEncodeBase64
 
 ▸ `Const` **urlEncodeBase64**(`input`): `string`
-
-Leverages the SubtleCrypto API for a straightforward hashing function
-
-0BSD License
 
 #### Parameters
 
@@ -83,4 +85,4 @@ Leverages the SubtleCrypto API for a straightforward hashing function
 
 #### Defined in
 
-[browser/crypto.ts:9](https://github.com/Luke-zhang-04/utils/blob/6390598/src/browser/crypto.ts#L9)
+[browser/crypto.ts:13](https://github.com/Luke-zhang-04/utils/blob/6390598/src/browser/crypto.ts#L13)

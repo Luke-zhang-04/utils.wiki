@@ -2,6 +2,12 @@
 
 [exportNamed](../wiki/exportNamed).try
 
+Try-catch related utils
+
+**`license`** 0BSD
+
+**`author`** Luke Zhang (luke-zhang-04.github.io)
+
 ## Table of contents
 
 ### References
