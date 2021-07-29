@@ -45,7 +45,7 @@ String with first letter capitalized
 
 #### Defined in
 
-[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/string.ts#L23)
+[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/string.ts#L23)
 
 ___
 
@@ -77,4 +77,4 @@ String in title case
 
 #### Defined in
 
-[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/string.ts#L40)
+[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/string.ts#L40)

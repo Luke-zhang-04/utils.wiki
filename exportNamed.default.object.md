@@ -51,7 +51,7 @@ Object from omitted values
 
 #### Defined in
 
-[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/object.ts#L54)
+[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/object.ts#L54)
 
 ___
 
@@ -89,4 +89,4 @@ Object from picked values
 
 #### Defined in
 
-[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/object.ts#L24)
+[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/object.ts#L24)

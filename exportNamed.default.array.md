@@ -53,7 +53,7 @@ Generator of each chunk
 
 #### Defined in
 
-[array.ts:24](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/array.ts#L24)
+[array.ts:24](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/array.ts#L24)
 
 ___
 
@@ -94,7 +94,7 @@ Number of counted items
 
 #### Defined in
 
-[array.ts:48](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/array.ts#L48)
+[array.ts:48](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/array.ts#L48)
 
 ___
 
@@ -134,7 +134,7 @@ Generator of each item that isn't filtered and within the limit
 
 #### Defined in
 
-[array.ts:81](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/array.ts#L81)
+[array.ts:81](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/array.ts#L81)
 
 ___
 
@@ -184,4 +184,4 @@ Generator of each item that goes through callbackFn
 
 #### Defined in
 
-[array.ts:145](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/array.ts#L145)
+[array.ts:145](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/array.ts#L145)

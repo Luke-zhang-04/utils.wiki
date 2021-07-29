@@ -43,7 +43,7 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/browser/crypto.ts#L23)
+[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/browser/crypto.ts#L23)
 
 ___
 
@@ -70,7 +70,7 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/browser/crypto.ts#L48)
+[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/browser/crypto.ts#L48)
 
 ___
 
@@ -94,7 +94,7 @@ String with base64 encoding, not URL safe
 
 #### Defined in
 
-[browser/encoding.ts:17](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/browser/encoding.ts#L17)
+[browser/encoding.ts:17](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/browser/encoding.ts#L17)
 
 ___
 
@@ -118,4 +118,4 @@ String with hex encoding
 
 #### Defined in
 
-[browser/encoding.ts:36](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/browser/encoding.ts#L36)
+[browser/encoding.ts:36](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/browser/encoding.ts#L36)

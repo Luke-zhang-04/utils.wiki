@@ -52,4 +52,4 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:31](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/typeGuards.ts#L31)
+[typeGuards.ts:31](https://github.com/Luke-zhang-04/utils/blob/84f431d/src/typeGuards.ts#L31)
