@@ -1,6 +1,18 @@
 # Module: node
 
+Utility functions for NodeJS
+
+**`license`** 0BSD
+
+**`author`** Luke Zhang (https://luke-zhang-04.github.io)
+
+**`file`** exports All items directly into one namespace, plus a default export
+
 ## Table of contents
+
+### Namespaces
+
+- [default](../wiki/node.default)
 
 ### Functions
 
@@ -13,7 +25,7 @@
 
 ### decrypt
 
-▸ `Const` **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`, `ivEnc?`): `string`
+▸ `Const` **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`): `Promise`<`string`\>
 
 Decrypts encryptedData with an initialization vector, algorithm, and secretKey
 
@@ -21,23 +33,22 @@ Decrypts encryptedData with an initialization vector, algorithm, and secretKey
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `encryptedData` | `EncryptedData` | Object with `iv` (initialization vector) and the encrypted data in string form |
+| `encryptedData` | `string` | String to decrypt |
 | `algo` | `EncryptionAlgorithms` | - |
 | `secretKey` | `string` | Secret key for decryption - The key length is dependent on the algorithm of   choice. The key length in bytes (characters) is equal to the key length in bits divided by the   number of bits in a byte (8)    - AES-128 - 16 bytes   - AES-192 - 24 bytes   - AES-256 - 32 bytes |
 | `enc?` | `BufferEncoding` | Encoding for the final data, including the initialization vector and data |
-| `ivEnc?` | `BufferEncoding` | If the initialization vector was created with a different encoding, change it   here. This isn't usually needed |
 
 #### Returns
 
-`string`
+`Promise`<`string`\>
 
 Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto.ts:173](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L173)
+[node/crypto.ts:176](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L176)
 
-▸ `Const` **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`, `ivEnc?`): `string`
+▸ `Const` **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`): `Promise`<`string`\>
 
 Decrypts encryptedData with an initialization vector, algorithm, and secretKey
 
@@ -45,27 +56,26 @@ Decrypts encryptedData with an initialization vector, algorithm, and secretKey
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `encryptedData` | `EncryptedData` | Object with `iv` (initialization vector) and the encrypted data in string form |
+| `encryptedData` | `string` | String to decrypt |
 | `algo` | `string` | - |
 | `secretKey` | `string` | Secret key for decryption - The key length is dependent on the algorithm of   choice. The key length in bytes (characters) is equal to the key length in bits divided by the   number of bits in a byte (8)    - AES-128 - 16 bytes   - AES-192 - 24 bytes   - AES-256 - 32 bytes |
 | `enc?` | `BufferEncoding` | Encoding for the final data, including the initialization vector and data |
-| `ivEnc?` | `BufferEncoding` | If the initialization vector was created with a different encoding, change it   here. This isn't usually needed |
 
 #### Returns
 
-`string`
+`Promise`<`string`\>
 
 Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto.ts:173](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L173)
+[node/crypto.ts:176](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L176)
 
 ___
 
 ### encrypt
 
-▸ `Const` **encrypt**(`contents`, `algo`, `secretKey`, `enc?`): `EncryptedData`
+▸ `Const` **encrypt**(`contents`, `algo`, `secretKey`, `enc?`): `Promise`<`string`\>
 
 Encrypts contents with algorithm, key, and initialization vector (iv)
 
@@ -80,15 +90,15 @@ Encrypts contents with algorithm, key, and initialization vector (iv)
 
 #### Returns
 
-`EncryptedData`
+`Promise`<`string`\>
 
-Object with the initialization vector and encrypted data, encoded according to param enc
+Encrypted string
 
 #### Defined in
 
-[node/crypto.ts:123](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L123)
+[node/crypto.ts:115](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L115)
 
-▸ `Const` **encrypt**(`contents`, `algo`, `secretKey`, `enc?`): `EncryptedData`
+▸ `Const` **encrypt**(`contents`, `algo`, `secretKey`, `enc?`): `Promise`<`string`\>
 
 Encrypts contents with algorithm, key, and initialization vector (iv)
 
@@ -103,13 +113,13 @@ Encrypts contents with algorithm, key, and initialization vector (iv)
 
 #### Returns
 
-`EncryptedData`
+`Promise`<`string`\>
 
-Object with the initialization vector and encrypted data, encoded according to param enc
+Encrypted string
 
 #### Defined in
 
-[node/crypto.ts:123](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L123)
+[node/crypto.ts:115](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L115)
 
 ___
 
@@ -135,7 +145,7 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:39](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L39)
+[node/crypto.ts:42](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L42)
 
 ▸ `Const` **hash**(`contents`, `algo`, `format?`): `string`
 
@@ -157,7 +167,7 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:39](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L39)
+[node/crypto.ts:42](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L42)
 
 ___
 
@@ -185,7 +195,7 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:69](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L69)
+[node/crypto.ts:72](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L72)
 
 ▸ `Const` **hmacHash**(`contents`, `algo`, `secretKey`, `format?`): `string`
 
@@ -209,4 +219,4 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:69](https://github.com/Luke-zhang-04/utils/blob/6390598/src/node/crypto.ts#L69)
+[node/crypto.ts:72](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L72)
