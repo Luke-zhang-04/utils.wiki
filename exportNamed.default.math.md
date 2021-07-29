@@ -47,7 +47,7 @@ Gcd of first and second
 
 #### Defined in
 
-[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/242146e/src/math.ts#L23)
+[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/math.ts#L23)
 
 ___
 
@@ -78,7 +78,7 @@ The gcd of all the numbers
 
 #### Defined in
 
-[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/242146e/src/math.ts#L44)
+[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/math.ts#L44)
 
 ___
 
@@ -110,7 +110,7 @@ Generator of each prime number
 
 #### Defined in
 
-[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/242146e/src/math.ts#L87)
+[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/math.ts#L87)
 
 ___
 
@@ -142,4 +142,4 @@ If `num` is prime or not
 
 #### Defined in
 
-[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/242146e/src/math.ts#L61)
+[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/math.ts#L61)

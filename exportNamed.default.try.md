@@ -58,7 +58,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/242146e/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/try.ts#L71)
 
 ▸ `Const` **inlineTry**<`T`\>(`func`, `shouldKeepError?`): `T` \| `Error`
 
@@ -99,7 +99,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/242146e/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/try.ts#L71)
 
 ___
 
@@ -146,7 +146,7 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/242146e/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/try.ts#L152)
 
 ▸ `Const` **inlineTryPromise**<`T`\>(`func`, `shouldKeepError?`): `Promise`<`Error` \| `T`\>
 
@@ -189,4 +189,4 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/242146e/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/try.ts#L152)

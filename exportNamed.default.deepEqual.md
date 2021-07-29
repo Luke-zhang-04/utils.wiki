@@ -44,7 +44,7 @@ If val1 is deeply equal to val2
 
 #### Defined in
 
-[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/242146e/src/deepEqual.ts#L28)
+[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/deepEqual.ts#L28)
 
 ___
 
@@ -71,7 +71,7 @@ If arr1 is deeply equal to arr2
 
 #### Defined in
 
-[deepEqual.ts:108](https://github.com/Luke-zhang-04/utils/blob/242146e/src/deepEqual.ts#L108)
+[deepEqual.ts:108](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/deepEqual.ts#L108)
 
 ___
 
@@ -98,4 +98,4 @@ If obj1 is deeply equal to obj2
 
 #### Defined in
 
-[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/242146e/src/deepEqual.ts#L69)
+[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/deepEqual.ts#L69)

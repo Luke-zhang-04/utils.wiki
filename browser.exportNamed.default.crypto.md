@@ -41,7 +41,7 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/242146e/src/browser/crypto.ts#L23)
+[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/browser/crypto.ts#L23)
 
 ___
 
@@ -68,4 +68,4 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/242146e/src/browser/crypto.ts#L48)
+[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/5e31d83/src/browser/crypto.ts#L48)
