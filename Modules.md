@@ -5,8 +5,5 @@
 ### Modules
 
 - [browser](../wiki/browser)
-- [browser/exportNamed](../wiki/browser.exportNamed)
-- [exportNamed](../wiki/exportNamed)
 - [index](../wiki/index)
 - [node](../wiki/node)
-- [node/exportNamed](../wiki/node.exportNamed)
