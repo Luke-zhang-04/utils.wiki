@@ -17,6 +17,7 @@ Utility functions for NodeJS
 ### Functions
 
 - [decrypt](../wiki/node#decrypt)
+- [deriveKey](../wiki/node#derivekey)
 - [encrypt](../wiki/node#encrypt)
 - [hash](../wiki/node#hash)
 - [hmacHash](../wiki/node#hmachash)
@@ -46,7 +47,7 @@ Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto.ts:176](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L176)
+[node/crypto.ts:199](https://github.com/Luke-zhang-04/utils/blob/242146e/src/node/crypto.ts#L199)
 
 ▸ `Const` **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`): `Promise`<`string`\>
 
@@ -69,7 +70,33 @@ Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto.ts:176](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L176)
+[node/crypto.ts:199](https://github.com/Luke-zhang-04/utils/blob/242146e/src/node/crypto.ts#L199)
+
+___
+
+### deriveKey
+
+▸ `Const` **deriveKey**(`secretKey`, `salt`, `algorithm?`): `Promise`<`Buffer`\>
+
+Provides an asynchronous Password-Based Key Derivation Function 2 (PBKDF2) implementation.
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `secretKey` | `string` | `undefined` | Secret key for encryption. The key length is dependent on the algorithm of   choice. The key length in bytes (characters) is equal to the key length in bits divided by the   number of bits in a byte (8)    - AES-128 - 16 bytes   - AES-192 - 24 bytes   - AES-256 - 32 bytes |
+| `salt` | `Buffer` | `undefined` | Random salt for key. The salt should be as unique as possible. It is recommended   that a salt is random and at least 16 bytes long. |
+| `algorithm` | `HashAlgorithms` | `"sha256"` | Digest algorithm |
+
+#### Returns
+
+`Promise`<`Buffer`\>
+
+Derived secret key
+
+#### Defined in
+
+[node/crypto.ts:113](https://github.com/Luke-zhang-04/utils/blob/242146e/src/node/crypto.ts#L113)
 
 ___
 
@@ -96,7 +123,7 @@ Encrypted string
 
 #### Defined in
 
-[node/crypto.ts:115](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L115)
+[node/crypto.ts:149](https://github.com/Luke-zhang-04/utils/blob/242146e/src/node/crypto.ts#L149)
 
 ▸ `Const` **encrypt**(`contents`, `algo`, `secretKey`, `enc?`): `Promise`<`string`\>
 
@@ -119,7 +146,7 @@ Encrypted string
 
 #### Defined in
 
-[node/crypto.ts:115](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L115)
+[node/crypto.ts:149](https://github.com/Luke-zhang-04/utils/blob/242146e/src/node/crypto.ts#L149)
 
 ___
 
@@ -145,7 +172,7 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:42](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L42)
+[node/crypto.ts:42](https://github.com/Luke-zhang-04/utils/blob/242146e/src/node/crypto.ts#L42)
 
 ▸ `Const` **hash**(`contents`, `algo`, `format?`): `string`
 
@@ -167,7 +194,7 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:42](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L42)
+[node/crypto.ts:42](https://github.com/Luke-zhang-04/utils/blob/242146e/src/node/crypto.ts#L42)
 
 ___
 
@@ -195,7 +222,7 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:72](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L72)
+[node/crypto.ts:72](https://github.com/Luke-zhang-04/utils/blob/242146e/src/node/crypto.ts#L72)
 
 ▸ `Const` **hmacHash**(`contents`, `algo`, `secretKey`, `format?`): `string`
 
@@ -219,4 +246,4 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:72](https://github.com/Luke-zhang-04/utils/blob/1eb6b9f/src/node/crypto.ts#L72)
+[node/crypto.ts:72](https://github.com/Luke-zhang-04/utils/blob/242146e/src/node/crypto.ts#L72)
