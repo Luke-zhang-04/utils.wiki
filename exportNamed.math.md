@@ -6,7 +6,7 @@ Math related utils
 
 **`license`** 0BSD
 
-**`author`** Luke Zhang (luke-zhang-04.github.io)
+**`author`** Luke Zhang (https://luke-zhang-04.github.io)
 
 ## Table of contents
 
