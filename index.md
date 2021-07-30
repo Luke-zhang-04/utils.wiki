@@ -71,7 +71,7 @@ Generator of each chunk
 
 #### Defined in
 
-[array.ts:30](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/array.ts#L30)
+[array.ts:30](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/array.ts#L30)
 
 ___
 
@@ -103,7 +103,7 @@ Gcd of first and second
 
 #### Defined in
 
-[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/math.ts#L23)
+[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/math.ts#L23)
 
 ___
 
@@ -135,7 +135,7 @@ String with first letter capitalized
 
 #### Defined in
 
-[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/string.ts#L23)
+[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/string.ts#L23)
 
 ___
 
@@ -176,7 +176,7 @@ Number of counted items
 
 #### Defined in
 
-[array.ts:58](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/array.ts#L58)
+[array.ts:58](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/array.ts#L58)
 
 ___
 
@@ -216,7 +216,7 @@ Generator of each item that isn't filtered and within the limit
 
 #### Defined in
 
-[array.ts:89](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/array.ts#L89)
+[array.ts:89](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/array.ts#L89)
 
 ___
 
@@ -264,7 +264,7 @@ Generator of each item that goes through callbackFn
 
 #### Defined in
 
-[array.ts:152](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/array.ts#L152)
+[array.ts:152](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/array.ts#L152)
 
 ___
 
@@ -295,7 +295,7 @@ The gcd of all the numbers
 
 #### Defined in
 
-[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/math.ts#L44)
+[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/math.ts#L44)
 
 ___
 
@@ -327,7 +327,7 @@ Generator of each prime number
 
 #### Defined in
 
-[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/math.ts#L87)
+[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/math.ts#L87)
 
 ___
 
@@ -372,7 +372,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/try.ts#L71)
 
 ▸ `Const` **inlineTry**<`T`\>(`func`, `shouldKeepError?`): `T` \| `Error`
 
@@ -413,7 +413,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/try.ts#L71)
 
 ___
 
@@ -460,7 +460,7 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/try.ts#L152)
 
 ▸ `Const` **inlineTryPromise**<`T`\>(`func`, `shouldKeepError?`): `Promise`<`Error` \| `T`\>
 
@@ -503,7 +503,7 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/try.ts#L152)
 
 ___
 
@@ -533,7 +533,7 @@ If val1 is deeply equal to val2
 
 #### Defined in
 
-[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/deepEqual.ts#L28)
+[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/deepEqual.ts#L28)
 
 ___
 
@@ -560,7 +560,7 @@ If arr1 is deeply equal to arr2
 
 #### Defined in
 
-[deepEqual.ts:108](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/deepEqual.ts#L108)
+[deepEqual.ts:108](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/deepEqual.ts#L108)
 
 ___
 
@@ -587,7 +587,7 @@ If obj1 is deeply equal to obj2
 
 #### Defined in
 
-[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/deepEqual.ts#L69)
+[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/deepEqual.ts#L69)
 
 ___
 
@@ -627,7 +627,7 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:31](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/typeGuards.ts#L31)
+[typeGuards.ts:31](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/typeGuards.ts#L31)
 
 ___
 
@@ -659,7 +659,7 @@ If `num` is prime or not
 
 #### Defined in
 
-[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/math.ts#L61)
+[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/math.ts#L61)
 
 ___
 
@@ -697,7 +697,7 @@ Object from omitted values
 
 #### Defined in
 
-[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/object.ts#L54)
+[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/object.ts#L54)
 
 ___
 
@@ -735,7 +735,7 @@ Object from picked values
 
 #### Defined in
 
-[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/object.ts#L24)
+[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/object.ts#L24)
 
 ___
 
@@ -767,4 +767,4 @@ String in title case
 
 #### Defined in
 
-[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/string.ts#L40)
+[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/string.ts#L40)
