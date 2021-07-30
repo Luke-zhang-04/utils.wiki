@@ -39,7 +39,7 @@ Utility functions
 
 ### arrayToChunks
 
-▸ **arrayToChunks**<`T`\>(`array`, `chunkSize?`): `Generator`<`T`[], `void`, `void`\>
+▸ `Const` **arrayToChunks**<`T`\>(`array`, `chunkSize?`): `T`[][]
 
 Splits an array into chunks
 
@@ -65,13 +65,13 @@ Array.from(arrayToChunks([1, 2, 3, 4, 5, 5], 2)) // [[1, 2], [3, 4], [5, 6]]
 
 #### Returns
 
-`Generator`<`T`[], `void`, `void`\>
+`T`[][]
 
 Generator of each chunk
 
 #### Defined in
 
-[array.ts:24](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/array.ts#L24)
+[array.ts:30](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/array.ts#L30)
 
 ___
 
@@ -103,7 +103,7 @@ Gcd of first and second
 
 #### Defined in
 
-[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/math.ts#L23)
+[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/math.ts#L23)
 
 ___
 
@@ -135,7 +135,7 @@ String with first letter capitalized
 
 #### Defined in
 
-[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/string.ts#L23)
+[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/string.ts#L23)
 
 ___
 
@@ -176,13 +176,13 @@ Number of counted items
 
 #### Defined in
 
-[array.ts:48](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/array.ts#L48)
+[array.ts:58](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/array.ts#L58)
 
 ___
 
 ### filter
 
-▸ **filter**<`T`\>(`array`, `predicate`, `maxSize?`): `Generator`<`T`, `void`, `void`\>
+▸ `Const` **filter**<`T`\>(`array`, `predicate`, `maxSize?`): `T`[]
 
 Array.filter equivalent with size limit
 
@@ -190,8 +190,8 @@ Array.filter equivalent with size limit
 
 ```ts
 const array = [true, true, true, false, false, false, false]
-Array.from(filter(array, (val) => val)) // [true, true, true]
-Array.from(filter(array, (val) => val, 2)) // [true, true]
+filter(array, (val) => val) // [true, true, true]
+filter(array, (val) => val, 2) // [true, true]
 ```
 
 #### Type parameters
@@ -210,19 +210,19 @@ Array.from(filter(array, (val) => val, 2)) // [true, true]
 
 #### Returns
 
-`Generator`<`T`, `void`, `void`\>
+`T`[]
 
 Generator of each item that isn't filtered and within the limit
 
 #### Defined in
 
-[array.ts:81](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/array.ts#L81)
+[array.ts:89](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/array.ts#L89)
 
 ___
 
 ### filterMap
 
-▸ **filterMap**<`T`, `K`\>(`array`, `callbackFn`): `Generator`<`K`, `void`, `void`\>
+▸ `Const` **filterMap**<`T`, `K`\>(`array`, `callbackFn`): `K`[]
 
 Map and filter in one loop
 
@@ -230,18 +230,16 @@ Map and filter in one loop
 
 ```ts
 const array = [true, true, true, false, false, false, false]
-Array.from(
-    filterMap(array, (val, index) => ({
-        shouldInclude: val,
-        value: index,
-    })),
-) // [0, 1, 2]
-Array.from(
-    filterMap(array, (val, index) => ({
-        shouldInclude: !val,
-        value: index,
-    })),
-) // [3, 4, 5, 6]
+
+filterMap(array, (val, index) => ({
+    shouldInclude: val,
+    value: index,
+})) // [0, 1, 2]
+
+filterMap(array, (val, index) => ({
+    shouldInclude: !val,
+    value: index,
+})) // [3, 4, 5, 6]
 ```
 
 #### Type parameters
@@ -260,13 +258,13 @@ Array.from(
 
 #### Returns
 
-`Generator`<`K`, `void`, `void`\>
+`K`[]
 
 Generator of each item that goes through callbackFn
 
 #### Defined in
 
-[array.ts:145](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/array.ts#L145)
+[array.ts:152](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/array.ts#L152)
 
 ___
 
@@ -297,7 +295,7 @@ The gcd of all the numbers
 
 #### Defined in
 
-[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/math.ts#L44)
+[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/math.ts#L44)
 
 ___
 
@@ -329,7 +327,7 @@ Generator of each prime number
 
 #### Defined in
 
-[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/math.ts#L87)
+[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/math.ts#L87)
 
 ___
 
@@ -374,7 +372,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/try.ts#L71)
 
 ▸ `Const` **inlineTry**<`T`\>(`func`, `shouldKeepError?`): `T` \| `Error`
 
@@ -415,7 +413,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/try.ts#L71)
 
 ___
 
@@ -462,7 +460,7 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/try.ts#L152)
 
 ▸ `Const` **inlineTryPromise**<`T`\>(`func`, `shouldKeepError?`): `Promise`<`Error` \| `T`\>
 
@@ -505,7 +503,7 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/try.ts#L152)
 
 ___
 
@@ -535,7 +533,7 @@ If val1 is deeply equal to val2
 
 #### Defined in
 
-[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/deepEqual.ts#L28)
+[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/deepEqual.ts#L28)
 
 ___
 
@@ -562,7 +560,7 @@ If arr1 is deeply equal to arr2
 
 #### Defined in
 
-[deepEqual.ts:108](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/deepEqual.ts#L108)
+[deepEqual.ts:108](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/deepEqual.ts#L108)
 
 ___
 
@@ -589,7 +587,7 @@ If obj1 is deeply equal to obj2
 
 #### Defined in
 
-[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/deepEqual.ts#L69)
+[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/deepEqual.ts#L69)
 
 ___
 
@@ -629,7 +627,7 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:31](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/typeGuards.ts#L31)
+[typeGuards.ts:31](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/typeGuards.ts#L31)
 
 ___
 
@@ -661,7 +659,7 @@ If `num` is prime or not
 
 #### Defined in
 
-[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/math.ts#L61)
+[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/math.ts#L61)
 
 ___
 
@@ -699,7 +697,7 @@ Object from omitted values
 
 #### Defined in
 
-[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/object.ts#L54)
+[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/object.ts#L54)
 
 ___
 
@@ -737,7 +735,7 @@ Object from picked values
 
 #### Defined in
 
-[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/object.ts#L24)
+[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/object.ts#L24)
 
 ___
 
@@ -769,4 +767,4 @@ String in title case
 
 #### Defined in
 
-[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/string.ts#L40)
+[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/c0f0a6a/src/string.ts#L40)
