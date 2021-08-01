@@ -14,28 +14,128 @@ Utility functions
 
 - [default](../wiki/index.default)
 
+### Type aliases
+
+- [IterableValue](../wiki/index#iterablevalue)
+- [Tuple](../wiki/index#tuple)
+
 ### Functions
 
+- [accumulate](../wiki/index#accumulate)
 - [arrayToChunks](../wiki/index#arraytochunks)
 - [baseGcd](../wiki/index#basegcd)
 - [capitalizeFirst](../wiki/index#capitalizefirst)
+- [chain](../wiki/index#chain)
 - [count](../wiki/index#count)
+- [cycle](../wiki/index#cycle)
 - [filter](../wiki/index#filter)
 - [filterMap](../wiki/index#filtermap)
 - [gcd](../wiki/index#gcd)
 - [getPrimesUpTo](../wiki/index#getprimesupto)
+- [increment](../wiki/index#increment)
 - [inlineTry](../wiki/index#inlinetry)
 - [inlineTryPromise](../wiki/index#inlinetrypromise)
 - [isEqual](../wiki/index#isequal)
 - [isEqualArray](../wiki/index#isequalarray)
 - [isEqualObject](../wiki/index#isequalobject)
 - [isErrorLike](../wiki/index#iserrorlike)
+- [isObject](../wiki/index#isobject)
 - [isPrime](../wiki/index#isprime)
 - [omit](../wiki/index#omit)
 - [pick](../wiki/index#pick)
+- [repeat](../wiki/index#repeat)
 - [toTitleCase](../wiki/index#totitlecase)
+- [zip](../wiki/index#zip)
+
+## Type aliases
+
+### IterableValue
+
+Ƭ **IterableValue**<`T`\>: `Exclude`<`ReturnType`<`ReturnType`<`T`[typeof `Symbol.iterator`]\>[``"next"``]\>, `IteratorReturnResult`<`any`\>\>[``"value"``]
+
+Extracts the value of an iterable
+
+#### Type parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `T` | extends `Iterable`<`any`\> | Iterable to extract value frome |
+
+#### Defined in
+
+[types.ts:28](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/types.ts#L28)
+
+___
+
+### Tuple
+
+Ƭ **Tuple**<`T`, `L`\>: `L` extends `L` ? `number` extends `L` ? `T`[] : `TupleOf`<`T`, `L`, []\> : `never`
+
+Tuple of type `T` with `L` values in it
+
+**`example`**
+
+```ts
+type MyTuple = Tuple<string, 3> // [string, string, string]
+```
+
+#### Type parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `T` | `T` | Type that the tuple will contain |
+| `L` | extends `number` | Length of tuple |
+
+#### Defined in
+
+[types.ts:13](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/types.ts#L13)
 
 ## Functions
+
+### accumulate
+
+▸ **accumulate**<`K`\>(`iterable`, `operator?`, `initial?`): `Generator`<`number`, `void`, `void`\>
+
+Make an iterator that returns accumulated sums, or accumulated results of other binary functions
+(specified via the optional func argument).
+
+Based on [Python's `itertools.accumulate`
+function](https://docs.python.org/3/library/itertools.html#itertools.accumulate)
+
+**`example`**
+
+```ts
+Array.from(accumulate([1, 2, 3, 4, 5])) // [1, 3, 6, 10, 15]
+Array.from(accumulate([1, 2, 3, 4, 5], undefined, 100)) // [100, 101, 103, 106, 110, 115]
+Array.from(accumulate([1, 2, 3, 4, 5], (prev, current) => prev * current)) // [1, 2, 6, 24, 120]
+Array.from(accumulate([1, 2, 3, 4, 5], "*") // [1, 2, 6, 24, 120]
+```
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends `Iterable`<`number`, `K`\>`Iterable`<`number`\> |
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `iterable` | `K` | `undefined` | Iterable to accumulate values of |
+| `operator` | `Operators` | `"+"` | Optional function that specifies the way items should be accumulated, or an   arithmetic operator in string form to apply |
+| `initial?` | `number` | `undefined` | Initial value to accumulate from, which is yielded once at the beginning if defined |
+
+#### Returns
+
+`Generator`<`number`, `void`, `void`\>
+
+- Generator of each item of `iterable`, each item accumulated from the previous values
+
+#### Defined in
+
+[itertools.ts:119](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/itertools.ts#L119)
+
+___
 
 ### arrayToChunks
 
@@ -71,7 +171,7 @@ Generator of each chunk
 
 #### Defined in
 
-[array.ts:30](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/array.ts#L30)
+[array.ts:30](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/array.ts#L30)
 
 ___
 
@@ -103,7 +203,7 @@ Gcd of first and second
 
 #### Defined in
 
-[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/math.ts#L23)
+[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/math.ts#L23)
 
 ___
 
@@ -135,7 +235,61 @@ String with first letter capitalized
 
 #### Defined in
 
-[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/string.ts#L23)
+[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/string.ts#L23)
+
+___
+
+### chain
+
+▸ **chain**<`T`, `K`\>(...`iterables`): `Generator`<[`IterableValue`](../wiki/index.default#iterablevalue)<[`IterableValue`](../wiki/index.default#iterablevalue)<`K`\>\>, `void`, `void`\>
+
+Chains `iterables` together into one iterable, from the first iterable until it is exhausted,
+then proceeds to the next iterable, until all of the iterables are exhausted. Used for treating
+consecutive sequences as a single sequence.
+
+Based on [Python's `itertools.chain`
+function](https://docs.python.org/3/library/itertools.html#itertools.chain)
+
+**`example`**
+
+```ts
+function* generator1(): Generator<string> {
+    yield "a"
+    yield "b"
+}
+
+function* generator2(): Generator<number> {
+    yield 1
+    yield 2
+    yield 3
+}
+
+Array.from(chain(generator1(), generator2())) // ["a", "b", 1, 2, 3]
+Array.from(chain(generator1(), generator2(), [4, 5, 6])) // ["a", "b", 1, 2, 3, 4, 5, 6]
+```
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | `T` |
+| `K` | extends `Iterable`<`T`\>[]`Iterable`<`T`\>[] |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `...iterables` | `K` | Array of iterables to chain together |
+
+#### Returns
+
+`Generator`<[`IterableValue`](../wiki/index.default#iterablevalue)<[`IterableValue`](../wiki/index.default#iterablevalue)<`K`\>\>, `void`, `void`\>
+
+Generator of the chained iterables
+
+#### Defined in
+
+[itertools.ts:83](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/itertools.ts#L83)
 
 ___
 
@@ -176,7 +330,49 @@ Number of counted items
 
 #### Defined in
 
-[array.ts:58](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/array.ts#L58)
+[array.ts:58](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/array.ts#L58)
+
+___
+
+### cycle
+
+▸ **cycle**<`T`, `K`\>(`iterable`): `Generator`<[`IterableValue`](../wiki/index.default#iterablevalue)<`K`\>, `void`, `void`\>
+
+Make an iterator returning elements from the iterable and saving a copy of each. When the
+iterable is exhausted, return elements from the saved copy. Repeats indefinitely.
+
+Based on [Python's `itertools.cycle`
+function](https://docs.python.org/3/library/itertools.html#itertools.cycle)
+
+**`example`**
+
+```ts
+Array.from(zip([1, 2, 3], cycle("abc"))) // [[1, "a"], [2, "b"], [3, "c"]]
+Array.from(cycle([1, 2, 3])) // [1, 2, 3, 1, 2, 3, 1, 2, 3 ...(forever)]
+```
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | `T` |
+| `K` | extends `Iterable`<`T`, `K`\>`Iterable`<`T`\> |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iterable` | `K` | Iterable to cycle through |
+
+#### Returns
+
+`Generator`<[`IterableValue`](../wiki/index.default#iterablevalue)<`K`\>, `void`, `void`\>
+
+Generator of the elements of `iterable`
+
+#### Defined in
+
+[itertools.ts:210](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/itertools.ts#L210)
 
 ___
 
@@ -216,7 +412,7 @@ Generator of each item that isn't filtered and within the limit
 
 #### Defined in
 
-[array.ts:89](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/array.ts#L89)
+[array.ts:89](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/array.ts#L89)
 
 ___
 
@@ -264,7 +460,7 @@ Generator of each item that goes through callbackFn
 
 #### Defined in
 
-[array.ts:152](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/array.ts#L152)
+[array.ts:152](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/array.ts#L152)
 
 ___
 
@@ -295,7 +491,7 @@ The gcd of all the numbers
 
 #### Defined in
 
-[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/math.ts#L44)
+[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/math.ts#L44)
 
 ___
 
@@ -327,7 +523,43 @@ Generator of each prime number
 
 #### Defined in
 
-[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/math.ts#L87)
+[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/math.ts#L87)
+
+___
+
+### increment
+
+▸ **increment**(`start?`, `step?`): `Generator`<`number`, `void`, `void`\>
+
+Make an iterator that returns evenly spaced values `step` apart starting with number `start`
+
+Based on [Python's `itertools.count`
+function](https://docs.python.org/3/library/itertools.html#itertools.count)
+
+**`example`**
+
+```ts
+Array.from(zip([1, 2, 3], increment())) // [[1, 1], [2, 2], [3, 3]]
+Array.from(increment()) // [0, 1, 2, 3, 4, ...(forever)]
+Array.from(increment(10, 2)) // [10, 12, 14, 16, ...(forever)]
+```
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `start` | `number` | `0` | Start number |
+| `step` | `number` | `1` | Amount to increment |
+
+#### Returns
+
+`Generator`<`number`, `void`, `void`\>
+
+Generator of evenly spaced values `step` apart starting with number `start`
+
+#### Defined in
+
+[itertools.ts:246](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/itertools.ts#L246)
 
 ___
 
@@ -372,7 +604,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/try.ts#L71)
 
 ▸ `Const` **inlineTry**<`T`\>(`func`, `shouldKeepError?`): `T` \| `Error`
 
@@ -413,7 +645,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/try.ts#L71)
 
 ___
 
@@ -460,7 +692,7 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/try.ts#L152)
 
 ▸ `Const` **inlineTryPromise**<`T`\>(`func`, `shouldKeepError?`): `Promise`<`Error` \| `T`\>
 
@@ -503,7 +735,7 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/try.ts#L152)
 
 ___
 
@@ -533,7 +765,7 @@ If val1 is deeply equal to val2
 
 #### Defined in
 
-[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/deepEqual.ts#L28)
+[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/deepEqual.ts#L28)
 
 ___
 
@@ -560,7 +792,7 @@ If arr1 is deeply equal to arr2
 
 #### Defined in
 
-[deepEqual.ts:108](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/deepEqual.ts#L108)
+[deepEqual.ts:108](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/deepEqual.ts#L108)
 
 ___
 
@@ -587,7 +819,7 @@ If obj1 is deeply equal to obj2
 
 #### Defined in
 
-[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/deepEqual.ts#L69)
+[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/deepEqual.ts#L69)
 
 ___
 
@@ -627,7 +859,53 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:31](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/typeGuards.ts#L31)
+[typeGuards.ts:62](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/typeGuards.ts#L62)
+
+___
+
+### isObject
+
+▸ `Const` **isObject**(`obj`): obj is object
+
+Check if object like (`typeof object` and not null)
+
+**`example`**
+
+```ts
+isErrorLike({}) // True
+isErrorLike(/regex/) // True
+isErrorLike(new Date()) // True
+isErrorLike("string") // False
+
+// Works as a typguard
+const something = {} as unknown
+
+if (isObject(something)) {
+    // No Typescript error
+    console.log(something.property)
+}
+
+if (typeof something === "object" && something !== null) {
+    // Property 'property' does not exist on type 'object'. ts(2339)
+    console.log(something.property)
+}
+```
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `obj` | `unknown` | Object to check |
+
+#### Returns
+
+obj is object
+
+If object is error-like
+
+#### Defined in
+
+[typeGuards.ts:37](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/typeGuards.ts#L37)
 
 ___
 
@@ -659,7 +937,7 @@ If `num` is prime or not
 
 #### Defined in
 
-[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/math.ts#L61)
+[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/math.ts#L61)
 
 ___
 
@@ -697,7 +975,7 @@ Object from omitted values
 
 #### Defined in
 
-[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/object.ts#L54)
+[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/object.ts#L54)
 
 ___
 
@@ -735,7 +1013,49 @@ Object from picked values
 
 #### Defined in
 
-[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/object.ts#L24)
+[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/object.ts#L24)
+
+___
+
+### repeat
+
+▸ **repeat**<`T`\>(`item`, `times?`): `Generator`<`T`, `void`, `void`\>
+
+Make an iterator that yields `item` over and over again. Runs indefinitely unless the `times`
+argument is specified.
+
+Based on [Pythons `itertools.repeat`
+function](https://docs.python.org/3/library/itertools.html#itertools.repeat)
+
+**`example`**
+
+```ts
+Array.from(repeat(10, 3)) // [10, 10, 10]
+Array.from(zip([1, 2, 3], repeat(10))) // [[1, 10], [2, 10], [3, 10]]
+```
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `item` | `T` | Item to repeat |
+| `times?` | `number` | Number of times to repeat `item`, or `undefined` for indefinite repeat |
+
+#### Returns
+
+`Generator`<`T`, `void`, `void`\>
+
+Generator of `item` until `times` is reached
+
+#### Defined in
+
+[itertools.ts:181](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/itertools.ts#L181)
 
 ___
 
@@ -767,4 +1087,55 @@ String in title case
 
 #### Defined in
 
-[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/42b0cb5/src/string.ts#L40)
+[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/string.ts#L40)
+
+___
+
+### zip
+
+▸ **zip**<`T`, `K`\>(...`iterables`): `Generator`<[`Tuple`](../wiki/index.default#tuple)<[`IterableValue`](../wiki/index.default#iterablevalue)<`K`[`number`]\>, `K`[``"length"``]\>, `void`, `void`\>
+
+Creates a generator of the n'th element of *each* iterable, such that `n < length of smallest iterable`
+
+Based on [Python's `zip` function](https://docs.python.org/3/library/functions.html#zip)
+
+**`example`**
+
+```ts
+function* generator1(): Generator<string> {
+    yield "a"
+    yield "b"
+}
+
+function* generator2(): Generator<number> {
+    yield 1
+    yield 2
+    yield 3
+}
+
+Array.from(zip(generator1(), generator2())) // [["a", 1], ["b", 2]]
+Array.from(zip(["a", "b"], [1, 2, 3])) // [["a", 1], ["b", 2]]
+```
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | `T` |
+| `K` | extends `Iterable`<`T`\>[]`Iterable`<`T`\>[] |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `...iterables` | `K` | Array of iterables to zip together |
+
+#### Returns
+
+`Generator`<[`Tuple`](../wiki/index.default#tuple)<[`IterableValue`](../wiki/index.default#iterablevalue)<`K`[`number`]\>, `K`[``"length"``]\>, `void`, `void`\>
+
+Generator of the n'th element of each iterable, such that `n < length of smallest iterable`
+
+#### Defined in
+
+[itertools.ts:38](https://github.com/Luke-zhang-04/utils/blob/453a40e/src/itertools.ts#L38)
