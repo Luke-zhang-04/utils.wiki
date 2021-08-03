@@ -12,40 +12,172 @@ Utility functions
 
 ## Table of contents
 
+### References
+
+- [ifilter](../wiki/index.default#ifilter)
+- [imap](../wiki/index.default#imap)
+- [ireduce](../wiki/index.default#ireduce)
+
+### Type aliases
+
+- [IterableValue](../wiki/index.default#iterablevalue)
+- [Tuple](../wiki/index.default#tuple)
+
 ### Functions
 
+- [accumulate](../wiki/index.default#accumulate)
 - [arrayToChunks](../wiki/index.default#arraytochunks)
 - [baseGcd](../wiki/index.default#basegcd)
 - [capitalizeFirst](../wiki/index.default#capitalizefirst)
+- [chain](../wiki/index.default#chain)
+- [compress](../wiki/index.default#compress)
 - [count](../wiki/index.default#count)
+- [cycle](../wiki/index.default#cycle)
+- [dropWhile](../wiki/index.default#dropwhile)
+- [enumerate](../wiki/index.default#enumerate)
 - [filter](../wiki/index.default#filter)
 - [filterMap](../wiki/index.default#filtermap)
 - [gcd](../wiki/index.default#gcd)
 - [getPrimesUpTo](../wiki/index.default#getprimesupto)
+- [increment](../wiki/index.default#increment)
 - [inlineTry](../wiki/index.default#inlinetry)
 - [inlineTryPromise](../wiki/index.default#inlinetrypromise)
 - [isEqual](../wiki/index.default#isequal)
 - [isEqualArray](../wiki/index.default#isequalarray)
 - [isEqualObject](../wiki/index.default#isequalobject)
 - [isErrorLike](../wiki/index.default#iserrorlike)
+- [isObject](../wiki/index.default#isobject)
 - [isPrime](../wiki/index.default#isprime)
+- [islice](../wiki/index.default#islice)
+- [map](../wiki/index.default#map)
 - [omit](../wiki/index.default#omit)
 - [pick](../wiki/index.default#pick)
+- [reduce](../wiki/index.default#reduce)
+- [repeat](../wiki/index.default#repeat)
+- [shuffle](../wiki/index.default#shuffle)
+- [takeWhile](../wiki/index.default#takewhile)
 - [toTitleCase](../wiki/index.default#totitlecase)
+- [zip](../wiki/index.default#zip)
+
+## References
+
+### ifilter
+
+Renames and exports: [filter](../wiki/index.default#filter)
+
+___
+
+### imap
+
+Renames and exports: [map](../wiki/index.default#map)
+
+___
+
+### ireduce
+
+Renames and exports: [reduce](../wiki/index.default#reduce)
+
+## Type aliases
+
+### IterableValue
+
+Ƭ **IterableValue**<`T`\>: `Exclude`<`ReturnType`<`ReturnType`<`T`[typeof `Symbol.iterator`]\>[``"next"``]\>, `IteratorReturnResult`<`any`\>\>[``"value"``]
+
+Extracts the value of an iterable
+
+#### Type parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `T` | extends `Iterable`<`any`\> | Iterable to extract value frome |
+
+#### Defined in
+
+[types.ts:28](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/types.ts#L28)
+
+___
+
+### Tuple
+
+Ƭ **Tuple**<`T`, `L`\>: `L` extends `L` ? `number` extends `L` ? `T`[] : `TupleOf`<`T`, `L`, []\> : `never`
+
+Tuple of type `T` with `L` values in it
+
+**`example`**
+
+```ts
+type MyTuple = Tuple<string, 3> // [string, string, string]
+```
+
+#### Type parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `T` | `T` | Type that the tuple will contain |
+| `L` | extends `number` | Length of tuple |
+
+#### Defined in
+
+[types.ts:13](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/types.ts#L13)
 
 ## Functions
 
+### accumulate
+
+▸ **accumulate**<`K`\>(`iterable`, `operator?`, `initial?`): `Generator`<`number`, `void`, `void`\>
+
+Make an iterator that returns accumulated sums, or accumulated results of other binary functions
+(specified via the optional func argument).
+
+Based on [Python's `itertools.accumulate`
+function](https://docs.python.org/3/library/itertools.html#itertools.accumulate)
+
+**`example`**
+
+```ts
+Array.from(accumulate([1, 2, 3, 4, 5])) // [1, 3, 6, 10, 15]
+Array.from(accumulate([1, 2, 3, 4, 5], undefined, 100)) // [100, 101, 103, 106, 110, 115]
+Array.from(accumulate([1, 2, 3, 4, 5], (prev, current) => prev * current)) // [1, 2, 6, 24, 120]
+Array.from(accumulate([1, 2, 3, 4, 5], "*") // [1, 2, 6, 24, 120]
+```
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends `Iterable`<`number`, `K`\>`Iterable`<`number`\> |
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `iterable` | `K` | `undefined` | Iterable to accumulate values of |
+| `operator` | `Operators` | `"+"` | Optional function that specifies the way items should be accumulated, or an   arithmetic operator in string form to apply |
+| `initial?` | `number` | `undefined` | Initial value to accumulate from, which is yielded once at the beginning if defined |
+
+#### Returns
+
+`Generator`<`number`, `void`, `void`\>
+
+- Generator of each item of `iterable`, each item accumulated from the previous values
+
+#### Defined in
+
+[itertools.ts:129](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L129)
+
+___
+
 ### arrayToChunks
 
-▸ **arrayToChunks**<`T`\>(`array`, `chunkSize?`): `Generator`<`T`[], `void`, `void`\>
+▸ `Const` **arrayToChunks**<`T`\>(`array`, `chunkSize?`): `T`[][]
 
 Splits an array into chunks
 
 **`example`**
 
 ```ts
-Array.from(arrayToChunks([1, 2, 3, 4, 5, 5])) // [[1, 2, 3], [4, 5, 6]]
-Array.from(arrayToChunks([1, 2, 3, 4, 5, 5], 2)) // [[1, 2], [3, 4], [5, 6]]
+arrayToChunks([1, 2, 3, 4, 5, 5]) // [[1, 2, 3], [4, 5, 6]]
+arrayToChunks([1, 2, 3, 4, 5, 5], 2) // [[1, 2], [3, 4], [5, 6]]
 ```
 
 #### Type parameters
@@ -63,13 +195,13 @@ Array.from(arrayToChunks([1, 2, 3, 4, 5, 5], 2)) // [[1, 2], [3, 4], [5, 6]]
 
 #### Returns
 
-`Generator`<`T`[], `void`, `void`\>
+`T`[][]
 
-Generator of each chunk
+Array of each chunk in the form of arrays
 
 #### Defined in
 
-[array.ts:24](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/array.ts#L24)
+[array.ts:32](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/array.ts#L32)
 
 ___
 
@@ -91,7 +223,7 @@ baseGcd(128, 64) // 64
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `first` | `number` | First number to get GCD for |
-| `second` | `number` | - |
+| `second` | `number` | Second number to get GCD for |
 
 #### Returns
 
@@ -101,7 +233,7 @@ Gcd of first and second
 
 #### Defined in
 
-[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/math.ts#L23)
+[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/math.ts#L23)
 
 ___
 
@@ -133,7 +265,104 @@ String with first letter capitalized
 
 #### Defined in
 
-[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/string.ts#L23)
+[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/string.ts#L23)
+
+___
+
+### chain
+
+▸ **chain**<`T`, `K`\>(...`iterables`): `Generator`<[`IterableValue`](../wiki/index.default#iterablevalue)<[`IterableValue`](../wiki/index.default#iterablevalue)<`K`\>\>, `void`, `void`\>
+
+Chains `iterables` together into one iterable, from the first iterable until it is exhausted,
+then proceeds to the next iterable, until all of the iterables are exhausted.
+
+**`remarks`**
+Used for treating consecutive sequences as a single sequence.
+
+Based on [Python's `itertools.chain`
+function](https://docs.python.org/3/library/itertools.html#itertools.chain)
+
+**`example`**
+
+```ts
+function* generator1(): Generator<string> {
+    yield "a"
+    yield "b"
+}
+
+function* generator2(): Generator<number> {
+    yield 1
+    yield 2
+    yield 3
+}
+
+Array.from(chain(generator1(), generator2())) // ["a", "b", 1, 2, 3]
+Array.from(chain(generator1(), generator2(), [4, 5, 6])) // ["a", "b", 1, 2, 3, 4, 5, 6]
+```
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | `T` |
+| `K` | extends `Iterable`<`T`\>[]`Iterable`<`T`\>[] |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `...iterables` | `K` | Array of iterables to chain together |
+
+#### Returns
+
+`Generator`<[`IterableValue`](../wiki/index.default#iterablevalue)<[`IterableValue`](../wiki/index.default#iterablevalue)<`K`\>\>, `void`, `void`\>
+
+Generator of the chained iterables
+
+#### Defined in
+
+[itertools.ts:93](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L93)
+
+___
+
+### compress
+
+▸ **compress**<`T`\>(`data`, `selectors`): `Generator`<`T`, `void`, `void`\>
+
+Make an iterator that filters elements from `data` returning only those that have a
+corresponding element in `selectors` that is truthy. Stops when either the `data` or `selectors`
+iterables has been exhausted.
+
+Based on [Pythons `itertools.compress`
+function](https://docs.python.org/3/library/itertools.html#itertools.compress)
+
+**`example`**
+
+```ts
+Array.from(compress("abcdef", [1, 0, 1, 0, 1, 1])) // ["a", "c", "e", "f"]
+Array.from(compress([1, 2, 3, 4, 5, 6], [true, false, true, false])) // [1, 3]
+```
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `data` | `Iterable`<`T`\> | Iterable data to "compress" |
+| `selectors` | `Iterable`<`unknown`\> | Selectors which dictate if a value of `data` should be included |
+
+#### Returns
+
+`Generator`<`T`, `void`, `void`\>
+
+#### Defined in
+
+[itertools.ts:286](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L286)
 
 ___
 
@@ -164,7 +393,7 @@ count(array, (val) => !val, 2) // 2
 | :------ | :------ | :------ |
 | `array` | `T`[] | Array to count items from |
 | `predicate` | (`value`: `T`) => `unknown` | - |
-| `max` | `number` | Max number of items to count |
+| `max?` | `number` | Max number of items to count |
 
 #### Returns
 
@@ -174,15 +403,145 @@ Number of counted items
 
 #### Defined in
 
-[array.ts:48](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/array.ts#L48)
+[array.ts:60](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/array.ts#L60)
+
+___
+
+### cycle
+
+▸ **cycle**<`T`, `K`\>(`iterable`): `Generator`<[`IterableValue`](../wiki/index.default#iterablevalue)<`K`\>, `void`, `void`\>
+
+Make an iterator returning elements from the iterable and saving a copy of each. When the
+iterable is exhausted, return elements from the saved copy. Repeats indefinitely.
+
+Based on [Python's `itertools.cycle`
+function](https://docs.python.org/3/library/itertools.html#itertools.cycle)
+
+**`example`**
+
+```ts
+Array.from(zip([1, 2, 3], cycle("abc"))) // [[1, "a"], [2, "b"], [3, "c"]]
+Array.from(cycle([1, 2, 3])) // [1, 2, 3, 1, 2, 3, 1, 2, 3 ...(forever)]
+```
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | `T` |
+| `K` | extends `Iterable`<`T`, `K`\>`Iterable`<`T`\> |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iterable` | `K` | Iterable to cycle through |
+
+#### Returns
+
+`Generator`<[`IterableValue`](../wiki/index.default#iterablevalue)<`K`\>, `void`, `void`\>
+
+Generator of the elements of `iterable`
+
+#### Defined in
+
+[itertools.ts:220](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L220)
+
+___
+
+### dropWhile
+
+▸ **dropWhile**<`T`\>(`iterable`, `predicate`): `Generator`<`T`\>
+
+Make an iterator that drops elements from `iterable` as long as the predicate is `true`;
+afterwards, returns every element
+
+Based on [Python's `itertools.dropwhile`
+function](https://docs.python.org/3/library/itertools.html#itertools.dropwhile)
+
+**`remarks`**
+The iterator does not produce *any* output until the predicate first becomes false, so it may
+have a lengthy start-up time.
+
+**`example`**
+
+```ts
+Array.from(dropWhile([1, 4, 6, 4, 1], (val) => val < 5)) // [6, 4, 1]
+Array.from(dropWhile("abcdefg", (val) => val !== "d")) // ["d", "e", "f", "g"]
+```
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iterable` | `Iterable`<`T`\> | Iterable to get and drop items from |
+| `predicate` | (`val`: `T`) => `boolean` | Function that determines from which values to include |
+
+#### Returns
+
+`Generator`<`T`\>
+
+Generator of each item after the predicate is fulfulled
+
+#### Defined in
+
+[itertools.ts:318](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L318)
+
+___
+
+### enumerate
+
+▸ `Const` **enumerate**<`T`\>(`iterable`, `start?`): `Iterable`<[index: number, value: T]\>
+
+Array.entries equivalent with support for iterables
+
+Based on [Python's enumerate](https://docs.python.org/3/library/functions.html#enumerate)
+
+**`example`**
+
+```ts
+const seasons = ["Spring", "Summer", "Fall", "Winter"]
+
+Array.from(enumerate(seasons)) // [[0, 'Spring'], [1, 'Summer'], [2, 'Fall'], [3, 'Winter']]
+Array.from(enumerate(seasons, 1)) // [[1, 'Spring'], [2, 'Summer'], [3, 'Fall'], [4, 'Winter']]
+```
+
+#### Type parameters
+
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of the iterable's items |
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `iterable` | `Iterable`<`T`\> | `undefined` | Iterable to enumerate |
+| `start` | `number` | `0` | - |
+
+#### Returns
+
+`Iterable`<[index: number, value: T]\>
+
+Iterable with a tuple containing the index and value of the iterable item
+
+#### Defined in
+
+[itertools.ts:384](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L384)
 
 ___
 
 ### filter
 
-▸ **filter**<`T`\>(`array`, `predicate`, `maxSize?`): `Generator`<`T`, `void`, `void`\>
+▸ **filter**<`T`\>(`iterable`, `predicate`, `maxSize?`): `Generator`<`T`, `void`, `void`\>
 
-Array.filter equivalent with size limit
+Array.filter equivalent with size limit and support for iterables
 
 **`example`**
 
@@ -190,20 +549,21 @@ Array.filter equivalent with size limit
 const array = [true, true, true, false, false, false, false]
 Array.from(filter(array, (val) => val)) // [true, true, true]
 Array.from(filter(array, (val) => val, 2)) // [true, true]
+Array.from(filter("abcdefg", (val) => val !== "a", 3)) // ["b", "c", "d"]
 ```
 
 #### Type parameters
 
 | Name | Description |
 | :------ | :------ |
-| `T` | Type of values in the array |
+| `T` | Type of the iterable's items |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `array` | `T`[] | Array to filter |
-| `predicate` | (`value`: `T`, `index`: `number`, `array`: `T`[]) => `unknown` | Function to determine if item is filtered out or not |
+| `iterable` | `Iterable`<`T`\> | Iterable to filter |
+| `predicate` | (`value`: `T`, `index`: `number`) => `unknown` | Function to determine if item is filtered out or not |
 | `maxSize` | `number` | Max number of items in filter; stop after this number is reached |
 
 #### Returns
@@ -214,13 +574,13 @@ Generator of each item that isn't filtered and within the limit
 
 #### Defined in
 
-[array.ts:81](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/array.ts#L81)
+[itertools.ts:407](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L407)
 
 ___
 
 ### filterMap
 
-▸ **filterMap**<`T`, `K`\>(`array`, `callbackFn`): `Generator`<`K`, `void`, `void`\>
+▸ `Const` **filterMap**<`T`, `K`\>(`array`, `callbackFn`): `K`[]
 
 Map and filter in one loop
 
@@ -228,18 +588,16 @@ Map and filter in one loop
 
 ```ts
 const array = [true, true, true, false, false, false, false]
-Array.from(
-    filterMap(array, (val, index) => ({
-        shouldInclude: val,
-        value: index,
-    })),
-) // [0, 1, 2]
-Array.from(
-    filterMap(array, (val, index) => ({
-        shouldInclude: !val,
-        value: index,
-    })),
-) // [3, 4, 5, 6]
+
+filterMap(array, (val, index) => ({
+    shouldInclude: val,
+    value: index,
+})) // [0, 1, 2]
+
+filterMap(array, (val, index) => ({
+    shouldInclude: !val,
+    value: index,
+})) // [3, 4, 5, 6]
 ```
 
 #### Type parameters
@@ -258,13 +616,13 @@ Array.from(
 
 #### Returns
 
-`Generator`<`K`, `void`, `void`\>
+`K`[]
 
-Generator of each item that goes through callbackFn
+Array of each item that goes through callbackFn
 
 #### Defined in
 
-[array.ts:145](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/array.ts#L145)
+[array.ts:116](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/array.ts#L116)
 
 ___
 
@@ -295,7 +653,7 @@ The gcd of all the numbers
 
 #### Defined in
 
-[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/math.ts#L44)
+[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/math.ts#L44)
 
 ___
 
@@ -327,7 +685,43 @@ Generator of each prime number
 
 #### Defined in
 
-[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/math.ts#L87)
+[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/math.ts#L87)
+
+___
+
+### increment
+
+▸ **increment**(`start?`, `step?`): `Generator`<`number`, `void`, `void`\>
+
+Make an iterator that returns evenly spaced values `step` apart starting with number `start`
+
+Based on [Python's `itertools.count`
+function](https://docs.python.org/3/library/itertools.html#itertools.count)
+
+**`example`**
+
+```ts
+Array.from(zip([1, 2, 3], increment())) // [[1, 1], [2, 2], [3, 3]]
+Array.from(increment()) // [0, 1, 2, 3, 4, ...(forever)]
+Array.from(increment(10, 2)) // [10, 12, 14, 16, ...(forever)]
+```
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `start` | `number` | `0` | Start number |
+| `step` | `number` | `1` | Amount to increment |
+
+#### Returns
+
+`Generator`<`number`, `void`, `void`\>
+
+Generator of evenly spaced values `step` apart starting with number `start`
+
+#### Defined in
+
+[itertools.ts:256](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L256)
 
 ___
 
@@ -372,7 +766,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/try.ts#L71)
 
 ▸ `Const` **inlineTry**<`T`\>(`func`, `shouldKeepError?`): `T` \| `Error`
 
@@ -413,7 +807,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/try.ts#L71)
 
 ___
 
@@ -438,9 +832,6 @@ await inlineTryPromise(async () => await Promise.resolve(1), false) // 1
 await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 ```
 
-**`returnsreturn`** value of func. If an error is thrown, return it if `shouldKeepError` is true,
-  else discard it
-
 #### Type parameters
 
 | Name | Description |
@@ -458,9 +849,12 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 `Promise`<`undefined` \| `T`\>
 
+Return value of func. If an error is thrown, return it if `shouldKeepError` is true,
+  else discard it
+
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/try.ts#L152)
 
 ▸ `Const` **inlineTryPromise**<`T`\>(`func`, `shouldKeepError?`): `Promise`<`Error` \| `T`\>
 
@@ -481,9 +875,6 @@ await inlineTryPromise(async () => await Promise.resolve(1), false) // 1
 await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 ```
 
-**`returnsreturn`** value of func. If an error is thrown, return it if `shouldKeepError` is true,
-  else discard it
-
 #### Type parameters
 
 | Name | Description |
@@ -501,9 +892,12 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 `Promise`<`Error` \| `T`\>
 
+Return value of func. If an error is thrown, return it if `shouldKeepError` is true,
+  else discard it
+
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/try.ts#L152)
 
 ___
 
@@ -513,8 +907,9 @@ ___
 
 Checks if val1 and val2 are equal. Works like lodash isEqual, and is just as fast.
 
+**`remarks`**
 BEFORE YOU USE THIS: think to yourself, "Do I need this?" If there's another way, it's problably
-faster. Deep equality checking is a very constly operation and should be used sparingly
+faster. Deep equality checking is a very costly operation and should be used sparingly
 
 #### Parameters
 
@@ -522,8 +917,8 @@ faster. Deep equality checking is a very constly operation and should be used sp
 | :------ | :------ | :------ |
 | `val1` | `unknown` | Value to check for equality |
 | `val2` | `unknown` | Value to compare against val1 |
-| `maxDepth` | `number` | Max recursion depth to crawl an object. After max depth is reached, the two   values are simply compared with `===`. By default, it is set to Infinity. It may be a good   idea to set this value to prevent a catastrophe. |
-| `maxLength` | `number` | Max length of an array to crawl. If max length is reached, two arrays will   simply be compared with `===`. By default, it is set to Infinity. It may be a good idea to set   this value to prevent a catastrophe. |
+| `maxDepth?` | `number` | Max recursion depth to crawl an object. After max depth is reached, the two   values are simply compared with `===`. If undefined, it will be treated as `Infinity`. It may   be a good idea to set this value to prevent a catastrophe. |
+| `maxLength?` | `number` | Max length of an array to crawl. If max length is reached, two arrays will   simply be compared with `===`. If undefined, it will be treated as `Infinity`. It may be a   good idea to set this value to prevent a catastrophe. |
 
 #### Returns
 
@@ -533,7 +928,7 @@ If val1 is deeply equal to val2
 
 #### Defined in
 
-[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/deepEqual.ts#L28)
+[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/deepEqual.ts#L28)
 
 ___
 
@@ -549,8 +944,8 @@ Checks if arr1 and arr2 are equal, given that they are both arrays
 | :------ | :------ | :------ |
 | `obj1` | `unknown`[] | - |
 | `obj2` | `unknown`[] | - |
-| `maxDepth` | `number` | Max recursion depth to crawl an object. After max depth is reached, the two   values are simply compared with `===`. By default, it is set to Infinity. It may be a good   idea to set this value to prevent a catastrophe. |
-| `maxLength` | `number` | Max length of an array to crawl. If max length is reached, two arrays will   simply be compared with `===`. By default, it is set to Infinity. It may be a good idea to set   this value to prevent a catastrophe. |
+| `maxDepth?` | `number` | Max recursion depth to crawl an object. After max depth is reached, the two   values are simply compared with `===`. If undefined, it will be treated as `Infinity`. It may   be a good idea to set this value to prevent a catastrophe. |
+| `maxLength?` | `number` | Max length of an array to crawl. If max length is reached, two arrays will   simply be compared with `===`. If undefined, it will be treated as `Infinity`. It may be a   good idea to set this value to prevent a catastrophe. |
 
 #### Returns
 
@@ -560,7 +955,7 @@ If arr1 is deeply equal to arr2
 
 #### Defined in
 
-[deepEqual.ts:108](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/deepEqual.ts#L108)
+[deepEqual.ts:113](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/deepEqual.ts#L113)
 
 ___
 
@@ -576,8 +971,8 @@ Checks if obj1 and obj2 are equal, given that they are both arrays
 | :------ | :------ | :------ |
 | `obj1` | `object` | Object to check for equality |
 | `obj2` | `object` | Object to compare against val1 |
-| `maxDepth` | `number` | Max recursion depth to crawl an object. After max depth is reached, the two   values are simply compared with `===`. By default, it is set to Infinity. It may be a good   idea to set this value to prevent a catastrophe. |
-| `maxLength` | `number` | Max length of an array to crawl. If max length is reached, two arrays will   simply be compared with `===`. By default, it is set to Infinity. It may be a good idea to set   this value to prevent a catastrophe. |
+| `maxDepth?` | `number` | Max recursion depth to crawl an object. After max depth is reached, the two   values are simply compared with `===`. If undefined, it will be treated as `Infinity`. It may   be a good idea to set this value to prevent a catastrophe. |
+| `maxLength?` | `number` | Max length of an array to crawl. If max length is reached, two arrays will   simply be compared with `===`. If undefined, it will be treated as `Infinity`. It may be a   good idea to set this value to prevent a catastrophe. |
 
 #### Returns
 
@@ -587,7 +982,7 @@ If obj1 is deeply equal to obj2
 
 #### Defined in
 
-[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/deepEqual.ts#L69)
+[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/deepEqual.ts#L69)
 
 ___
 
@@ -627,7 +1022,53 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:31](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/typeGuards.ts#L31)
+[typeGuards.ts:62](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/typeGuards.ts#L62)
+
+___
+
+### isObject
+
+▸ `Const` **isObject**(`obj`): obj is object
+
+Check if object like (`typeof object` and not null)
+
+**`example`**
+
+```ts
+isErrorLike({}) // True
+isErrorLike(/regex/) // True
+isErrorLike(new Date()) // True
+isErrorLike("string") // False
+
+// Works as a typguard
+const something = {} as unknown
+
+if (isObject(something)) {
+    // No Typescript error
+    console.log(something.property)
+}
+
+if (typeof something === "object" && something !== null) {
+    // Property 'property' does not exist on type 'object'. ts(2339)
+    console.log(something.property)
+}
+```
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `obj` | `unknown` | Object to check |
+
+#### Returns
+
+obj is object
+
+If object is error-like
+
+#### Defined in
+
+[typeGuards.ts:37](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/typeGuards.ts#L37)
 
 ___
 
@@ -659,7 +1100,212 @@ If `num` is prime or not
 
 #### Defined in
 
-[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/math.ts#L61)
+[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/math.ts#L61)
+
+___
+
+### islice
+
+▸ **islice**<`T`\>(`iterable`): `Generator`<`T`, `void`, `void`\>
+
+Make an iterator that returns all the elements from `iterable` consecutively
+
+Based on [Python's `itertools.islice`
+function](https://docs.python.org/3/library/itertools.html#itertools.islice)
+
+**`example`**
+
+```ts
+Array.from(islice("abcdefg")) // ["a", "b", "c", "d", "e", "f", "g"]
+```
+
+#### Type parameters
+
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of the iterable's items |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iterable` | `Iterable`<`T`\> | Iterable to get elements from |
+
+#### Returns
+
+`Generator`<`T`, `void`, `void`\>
+
+Generator of each element of iterable
+
+#### Defined in
+
+[itertools.ts:528](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L528)
+
+▸ **islice**<`T`\>(`iterable`, `end`): `Generator`<`T`, `void`, `void`\>
+
+Make an iterator that returns the elements from `iterable` consecutively, from 0 - `end`
+
+**`remarks`**
+Sliced iterable is non-inclusive of `end`, where `end` is a non-negative number
+
+Based on [Python's `itertools.islice`
+function](https://docs.python.org/3/library/itertools.html#itertools.islice)
+
+**`example`**
+
+```ts
+Array.from(islice("abcdefg", 2)) // ["a", "b"]
+```
+
+#### Type parameters
+
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of the iterable's items |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iterable` | `Iterable`<`T`\> | Iterable to get elements from |
+| `end` | `number` | The index at which to stop slicing the iterable, non-inclusive |
+
+#### Returns
+
+`Generator`<`T`, `void`, `void`\>
+
+Generator of the elements from `iterable` sliced from 0 to `end`
+
+#### Defined in
+
+[itertools.ts:549](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L549)
+
+▸ **islice**<`T`\>(`iterable`, `start`, `end`): `Generator`<`T`, `void`, `void`\>
+
+Make an iterator that returns the elements from `iterable` consecutively, from `start` - `end`,
+
+**`remarks`**
+Slice is non-inclusive of `end`, where `start` and `end` are non-negative numbers. If `end` is
+null, slice from `start` to the end of the iterator
+
+Based on [Python's `itertools.islice`
+function](https://docs.python.org/3/library/itertools.html#itertools.islice)
+
+**`example`**
+
+```ts
+Array.from(islice("abcdefg", 2, 4)) // ["c", "d"]
+Array.from(islice("abcdefg", 2, null)) // ["c", "d", "e", "f", "g"]
+```
+
+#### Type parameters
+
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of the iterable's items |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iterable` | `Iterable`<`T`\> | Iterable to get elements from |
+| `start` | `number` | The index at which to start slicing the iterable |
+| `end` | `number` \| ``null`` | The index at which to stop slicing the iterable, non-inclusive |
+
+#### Returns
+
+`Generator`<`T`, `void`, `void`\>
+
+Generator of the elements from `iterable` sliced from 0 to `end`
+
+#### Defined in
+
+[itertools.ts:573](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L573)
+
+▸ **islice**<`T`\>(`iterable`, `start`, `end`, `step`): `Generator`<`T`, `void`, `void`\>
+
+Make an iterator that returns the elements from `iterable` for every `step`th element, from
+`start` - `end`
+
+**`remarks`**
+Slice is non-inclusive of `end`, where `start`, `end`, and `step` are non-negative numbers. If
+`end` is null, slice from `start` to the end of the iterator
+
+Based on [Python's `itertools.islice`
+function](https://docs.python.org/3/library/itertools.html#itertools.islice)
+
+**`example`**
+
+```ts
+Array.from(islice("abcdefg", 0, null, 2)) // ["a", "c", "e", "g"]
+Array.from(islice("abcdefg", 0, 4, 2)) // ["a", "c"]
+```
+
+#### Type parameters
+
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of the iterable's items |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iterable` | `Iterable`<`T`\> | Iterable to get elements from |
+| `start` | `number` | The index at which to start slicing the iterable |
+| `end` | `number` \| ``null`` | The index at which to stop slicing the iterable, non-inclusive |
+| `step` | `number` | The increment at which to slice items |
+
+#### Returns
+
+`Generator`<`T`, `void`, `void`\>
+
+Generator of the elements from `iterable` sliced from 0 to `end`
+
+#### Defined in
+
+[itertools.ts:603](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L603)
+
+___
+
+### map
+
+▸ **map**<`T`, `K`\>(`iterable`, `transformer`): `Generator`<`K`, `void`, `void`\>
+
+Array.map equivalent with support for iterables
+
+**`example`**
+
+```ts
+const array = [1, 2, 3, 4, 5, 6]
+Array.from(map(array, (val) => val % 2 === 0)) // [false, true, false, true, false, true]
+Array.from(map(array, (val) => val - 1)) // [0, 1, 2, 3, 4, 5]
+Array.from(map("abc", (val: string) => val + "a")) // ["aa", "ba", "ca"]
+```
+
+#### Type parameters
+
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of the iterable's items |
+| `K` | Type of the transformer function's return |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iterable` | `Iterable`<`T`\> | Iterable with items to map |
+| `transformer` | (`val`: `T`, `index`: `number`) => `K` | Function to transform each item in iterable |
+
+#### Returns
+
+`Generator`<`K`, `void`, `void`\>
+
+Generator of each item, passed through the `transformer` function
+
+#### Defined in
+
+[itertools.ts:448](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L448)
 
 ___
 
@@ -697,7 +1343,7 @@ Object from omitted values
 
 #### Defined in
 
-[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/object.ts#L54)
+[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/object.ts#L54)
 
 ___
 
@@ -735,7 +1381,166 @@ Object from picked values
 
 #### Defined in
 
-[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/object.ts#L24)
+[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/object.ts#L24)
+
+___
+
+### reduce
+
+▸ `Const` **reduce**<`T`\>(`iterable`, `reducer`, `defaultValue?`): `T`
+
+Array.reduce equivalent with support for iterables
+
+**`example`**
+
+```ts
+const array = [1, 2, 3, 4, 5, 6]
+reduce([], (val: number) => val + 1) // Uncaught TypeError: Reduce of empty array with no initial value
+reduce(array, (prev, current) => prev + current) // 15
+reduce(array, (prev, current) => prev + current, 10) // 25
+reduce("abcdef", (prev, current) => (current === "c" ? prev : prev + current)) // "abdef"
+```
+
+**`typeparam`** Type of the transformer function's return
+
+#### Type parameters
+
+| Name | Description |
+| :------ | :------ |
+| `T` | Type of the iterable's items |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iterable` | `Iterable`<`T`\> | Iterable with items to map |
+| `reducer` | (`accumulated`: `T`, `currentValue`: `T`, `index`: `number`) => `T` | - |
+| `defaultValue?` | `T` | - |
+
+#### Returns
+
+`T`
+
+Generator of each item, passed through the `transformer` function
+
+#### Defined in
+
+[itertools.ts:480](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L480)
+
+___
+
+### repeat
+
+▸ **repeat**<`T`\>(`item`, `times?`): `Generator`<`T`, `void`, `void`\>
+
+Make an iterator that yields `item` over and over again. Runs indefinitely unless the `times`
+argument is specified.
+
+Based on [Pythons `itertools.repeat`
+function](https://docs.python.org/3/library/itertools.html#itertools.repeat)
+
+**`example`**
+
+```ts
+Array.from(repeat(10, 3)) // [10, 10, 10]
+Array.from(zip([1, 2, 3], repeat(10))) // [[1, 10], [2, 10], [3, 10]]
+```
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `item` | `T` | Item to repeat |
+| `times?` | `number` | Number of times to repeat `item`, or `undefined` for indefinite repeat |
+
+#### Returns
+
+`Generator`<`T`, `void`, `void`\>
+
+Generator of `item` until `times` is reached
+
+#### Defined in
+
+[itertools.ts:191](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L191)
+
+___
+
+### shuffle
+
+▸ `Const` **shuffle**<`T`\>(`array`, `cycles?`): `T`[]
+
+Shuffles an array in-place and returns the array
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `array` | `T`[] | `undefined` | Array to shuffle |
+| `cycles` | `number` | `1` | Number of shuffle cycles to go through |
+
+#### Returns
+
+`T`[]
+
+Reference to array
+
+#### Defined in
+
+[array.ts:140](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/array.ts#L140)
+
+___
+
+### takeWhile
+
+▸ **takeWhile**<`T`\>(`iterable`, `predicate`): `Generator`<`T`\>
+
+Make an iterator that returns elements from `iterable` as long as the predicate is `true`, and
+stops after it returns `false`
+
+Based on [Python's `itertools.takewhile`
+function](https://docs.python.org/3/library/itertools.html#itertools.takewhile)
+
+**`example`**
+
+```ts
+Array.from(takeWhile([1, 4, 6, 4, 1], (val) => val < 5)) // [1, 4]
+Array.from(takeWhile("abcdefg", (val) => val !== "d")) // ["a", "b", "c"]
+```
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iterable` | `Iterable`<`T`\> | Iterable to get and take items from |
+| `predicate` | (`val`: `T`) => `boolean` | Function that determines from which values to include |
+
+#### Returns
+
+`Generator`<`T`\>
+
+Generator of each item until `predicate` returns `false`
+
+#### Defined in
+
+[itertools.ts:353](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L353)
 
 ___
 
@@ -767,4 +1572,54 @@ String in title case
 
 #### Defined in
 
-[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/d9b282e/src/string.ts#L40)
+[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/string.ts#L40)
+
+___
+
+### zip
+
+▸ **zip**<`T`\>(...`iterables`): `Generator`<`GetIteratorTupleValues`<`T`\>, `void`, `void`\>
+
+Creates a generator of the n'th element of *each* iterable, such that `n < length of smallest iterable`
+
+Based on [Python's `zip` function](https://docs.python.org/3/library/functions.html#zip)
+
+**`example`**
+
+```ts
+function* generator1(): Generator<string> {
+    yield "a"
+    yield "b"
+}
+
+function* generator2(): Generator<number> {
+    yield 1
+    yield 2
+    yield 3
+}
+
+Array.from(zip(generator1(), generator2())) // [["a", 1], ["b", 2]]
+Array.from(zip(["a", "b"], [1, 2, 3])) // [["a", 1], ["b", 2]]
+```
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `Iterable`<`unknown`\>[]`Iterable`<`unknown`\>[] |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `...iterables` | `T` | Array of iterables to zip together |
+
+#### Returns
+
+`Generator`<`GetIteratorTupleValues`<`T`\>, `void`, `void`\>
+
+Generator of the n'th element of each iterable, such that `n < length of smallest iterable`
+
+#### Defined in
+
+[itertools.ts:47](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/itertools.ts#L47)
