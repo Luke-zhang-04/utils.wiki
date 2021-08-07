@@ -24,7 +24,55 @@ Utility functions NodeJS
 
 ### decrypt
 
-▸ `Const` **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`): `Promise`<`string`\>
+▸ **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc`, `keyEnc?`): `Promise`<`string`\>
+
+Decrypts encryptedData with an initialization vector, algorithm, and secretKey
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `encryptedData` | `Buffer` | Buffer to decrypt |
+| `algo` | `EncryptionAlgorithms` | - |
+| `secretKey` | `string` | Secret key for encryption. The key length is dependent on the algorithm of   choice. Note that bytes does not equal characters. Different encodings will have different   bytes per character. Currently, only hex keys are supported.    - AES-128 - 128 bits - 16 bytes   - AES-192 - 192 bits - 24 bytes   - AES-256 - 256 bits - 32 bytes |
+| `enc` | ``"raw"`` | Encoding of the encrypted data |
+| `keyEnc?` | `BufferEncoding` | - |
+
+#### Returns
+
+`Promise`<`string`\>
+
+Object with the decrypted data in string form
+
+#### Defined in
+
+[node/crypto/decrypt.ts:35](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/decrypt.ts#L35)
+
+▸ **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc`, `keyEnc?`): `Promise`<`string`\>
+
+Decrypts encryptedData with an initialization vector, algorithm, and secretKey
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `encryptedData` | `Buffer` | Buffer to decrypt |
+| `algo` | `string` | - |
+| `secretKey` | `string` | Secret key for encryption. The key length is dependent on the algorithm of   choice. Note that bytes does not equal characters. Different encodings will have different   bytes per character. Currently, only hex keys are supported.    - AES-128 - 128 bits - 16 bytes   - AES-192 - 192 bits - 24 bytes   - AES-256 - 256 bits - 32 bytes |
+| `enc` | ``"raw"`` | Encoding of the encrypted data |
+| `keyEnc?` | `BufferEncoding` | - |
+
+#### Returns
+
+`Promise`<`string`\>
+
+Object with the decrypted data in string form
+
+#### Defined in
+
+[node/crypto/decrypt.ts:61](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/decrypt.ts#L61)
+
+▸ **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`, `keyEnc?`): `Promise`<`string`\>
 
 Decrypts encryptedData with an initialization vector, algorithm, and secretKey
 
@@ -34,8 +82,9 @@ Decrypts encryptedData with an initialization vector, algorithm, and secretKey
 | :------ | :------ | :------ |
 | `encryptedData` | `string` | String to decrypt |
 | `algo` | `EncryptionAlgorithms` | - |
-| `secretKey` | `string` | Secret key for decryption - The key length is dependent on the algorithm of   choice. The key length in bytes (characters) is equal to the key length in bits divided by the   number of bits in a byte (8)    - AES-128 - 16 bytes   - AES-192 - 24 bytes   - AES-256 - 32 bytes |
-| `enc?` | `BufferEncoding` | Encoding for the final data, including the initialization vector and data |
+| `secretKey` | `string` | Secret key for encryption. The key length is dependent on the algorithm of   choice. Note that bytes does not equal characters. Different encodings will have different   bytes per character. Currently, only hex keys are supported.    - AES-128 - 128 bits - 16 bytes   - AES-192 - 192 bits - 24 bytes   - AES-256 - 256 bits - 32 bytes |
+| `enc?` | `BufferEncoding` | Encoding of the encrypted data |
+| `keyEnc?` | `BufferEncoding` | - |
 
 #### Returns
 
@@ -45,9 +94,9 @@ Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto.ts:200](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/node/crypto.ts#L200)
+[node/crypto/decrypt.ts:87](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/decrypt.ts#L87)
 
-▸ `Const` **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`): `Promise`<`string`\>
+▸ **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`, `keyEnc?`): `Promise`<`string`\>
 
 Decrypts encryptedData with an initialization vector, algorithm, and secretKey
 
@@ -57,8 +106,9 @@ Decrypts encryptedData with an initialization vector, algorithm, and secretKey
 | :------ | :------ | :------ |
 | `encryptedData` | `string` | String to decrypt |
 | `algo` | `string` | - |
-| `secretKey` | `string` | Secret key for decryption - The key length is dependent on the algorithm of   choice. The key length in bytes (characters) is equal to the key length in bits divided by the   number of bits in a byte (8)    - AES-128 - 16 bytes   - AES-192 - 24 bytes   - AES-256 - 32 bytes |
-| `enc?` | `BufferEncoding` | Encoding for the final data, including the initialization vector and data |
+| `secretKey` | `string` | Secret key for encryption. The key length is dependent on the algorithm of   choice. Note that bytes does not equal characters. Different encodings will have different   bytes per character. Currently, only hex keys are supported.    - AES-128 - 128 bits - 16 bytes   - AES-192 - 192 bits - 24 bytes   - AES-256 - 256 bits - 32 bytes |
+| `enc?` | `BufferEncoding` | Encoding of the encrypted data |
+| `keyEnc?` | `BufferEncoding` | - |
 
 #### Returns
 
@@ -68,13 +118,13 @@ Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto.ts:200](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/node/crypto.ts#L200)
+[node/crypto/decrypt.ts:113](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/decrypt.ts#L113)
 
 ___
 
 ### deriveKey
 
-▸ `Const` **deriveKey**(`secretKey`, `salt`, `algorithm?`): `Promise`<`Buffer`\>
+▸ `Const` **deriveKey**(`secretKey`, `salt`, `keyLength?`, `algorithm?`): `Promise`<`Buffer`\>
 
 Provides an asynchronous Password-Based Key Derivation Function 2 (PBKDF2) implementation.
 
@@ -84,6 +134,7 @@ Provides an asynchronous Password-Based Key Derivation Function 2 (PBKDF2) imple
 | :------ | :------ | :------ | :------ |
 | `secretKey` | `string` | `undefined` | Secret key for encryption. The key length is dependent on the algorithm of   choice. The key length in bytes (characters) is equal to the key length in bits divided by the   number of bits in a byte (8)    - AES-128 - 16 bytes   - AES-192 - 24 bytes   - AES-256 - 32 bytes |
 | `salt` | `Buffer` | `undefined` | Random salt for key. The salt should be as unique as possible. It is recommended   that a salt is random and at least 16 bytes long. |
+| `keyLength?` | `number` | `undefined` | - |
 | `algorithm` | `HashAlgorithms` | `"sha256"` | Digest algorithm |
 
 #### Returns
@@ -94,13 +145,13 @@ Derived secret key
 
 #### Defined in
 
-[node/crypto.ts:113](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/node/crypto.ts#L113)
+[node/crypto/pbkdf2.ts:32](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/pbkdf2.ts#L32)
 
 ___
 
 ### encrypt
 
-▸ `Const` **encrypt**(`contents`, `algo`, `secretKey`, `enc?`): `Promise`<`string`\>
+▸ **encrypt**(`contents`, `algo`, `secretKey`, `enc`, `keyEnc?`): `Promise`<`Buffer`\>
 
 Encrypts contents with algorithm, key, and initialization vector (iv)
 
@@ -110,20 +161,21 @@ Encrypts contents with algorithm, key, and initialization vector (iv)
 | :------ | :------ | :------ |
 | `contents` | `string` | What to encrypt |
 | `algo` | `EncryptionAlgorithms` | - |
-| `secretKey` | `string` | Secret key for encryption. The key length is dependent on the algorithm of   choice. The key length in bytes (characters) is equal to the key length in bits divided by the   number of bits in a byte (8)    - AES-128 - 16 bytes   - AES-192 - 24 bytes   - AES-256 - 32 bytes |
-| `enc?` | `BufferEncoding` | Encoding for the final data, including the initialization vector and data |
+| `secretKey` | `string` | Secret key for encryption. The key length is dependent on the algorithm of   choice. Note that bytes does not equal characters. Different encodings will have different   bytes per character. Currently, only hex keys are supported.    - AES-128 - 128 bits - 16 bytes   - AES-192 - 192 bits - 24 bytes   - AES-256 - 256 bits - 32 bytes |
+| `enc` | ``"raw"`` | Encoding for the final data, including the initialization vector and data |
+| `keyEnc?` | `BufferEncoding` | Encoding for `secretKey` |
 
 #### Returns
 
-`Promise`<`string`\>
+`Promise`<`Buffer`\>
 
-Encrypted string
+Encrypted contents as a buffer
 
 #### Defined in
 
-[node/crypto.ts:150](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/node/crypto.ts#L150)
+[node/crypto/encrypt.ts:36](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/encrypt.ts#L36)
 
-▸ `Const` **encrypt**(`contents`, `algo`, `secretKey`, `enc?`): `Promise`<`string`\>
+▸ **encrypt**(`contents`, `algo`, `secretKey`, `enc`, `keyEnc?`): `Promise`<`Buffer`\>
 
 Encrypts contents with algorithm, key, and initialization vector (iv)
 
@@ -133,8 +185,33 @@ Encrypts contents with algorithm, key, and initialization vector (iv)
 | :------ | :------ | :------ |
 | `contents` | `string` | What to encrypt |
 | `algo` | `string` | - |
-| `secretKey` | `string` | Secret key for encryption. The key length is dependent on the algorithm of   choice. The key length in bytes (characters) is equal to the key length in bits divided by the   number of bits in a byte (8)    - AES-128 - 16 bytes   - AES-192 - 24 bytes   - AES-256 - 32 bytes |
+| `secretKey` | `string` | Secret key for encryption. The key length is dependent on the algorithm of   choice. Note that bytes does not equal characters. Different encodings will have different   bytes per character. Currently, only hex keys are supported.    - AES-128 - 128 bits - 16 bytes   - AES-192 - 192 bits - 24 bytes   - AES-256 - 256 bits - 32 bytes |
+| `enc` | ``"raw"`` | Encoding for the final data, including the initialization vector and data |
+| `keyEnc?` | `BufferEncoding` | Encoding for `secretKey` |
+
+#### Returns
+
+`Promise`<`Buffer`\>
+
+Encrypted contents as a buffer
+
+#### Defined in
+
+[node/crypto/encrypt.ts:63](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/encrypt.ts#L63)
+
+▸ **encrypt**(`contents`, `algo`, `secretKey`, `enc?`, `keyEnc?`): `Promise`<`string`\>
+
+Encrypts contents with algorithm, key, and initialization vector (iv)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `contents` | `string` | What to encrypt |
+| `algo` | `EncryptionAlgorithms` | - |
+| `secretKey` | `string` | Secret key for encryption. The key length is dependent on the algorithm of   choice. Note that bytes does not equal characters. Different encodings will have different   bytes per character. Currently, only hex keys are supported.    - AES-128 - 128 bits - 16 bytes   - AES-192 - 192 bits - 24 bytes   - AES-256 - 256 bits - 32 bytes |
 | `enc?` | `BufferEncoding` | Encoding for the final data, including the initialization vector and data |
+| `keyEnc?` | `BufferEncoding` | Encoding for `secretKey` |
 
 #### Returns
 
@@ -144,15 +221,39 @@ Encrypted string
 
 #### Defined in
 
-[node/crypto.ts:150](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/node/crypto.ts#L150)
+[node/crypto/encrypt.ts:90](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/encrypt.ts#L90)
+
+▸ **encrypt**(`contents`, `algo`, `secretKey`, `enc?`, `keyEnc?`): `Promise`<`string`\>
+
+Encrypts contents with algorithm, key, and initialization vector (iv)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `contents` | `string` | What to encrypt |
+| `algo` | `string` | - |
+| `secretKey` | `string` | Secret key for encryption. The key length is dependent on the algorithm of   choice. Note that bytes does not equal characters. Different encodings will have different   bytes per character. Currently, only hex keys are supported.    - AES-128 - 128 bits - 16 bytes   - AES-192 - 192 bits - 24 bytes   - AES-256 - 256 bits - 32 bytes |
+| `enc?` | `BufferEncoding` | Encoding for the final data, including the initialization vector and data |
+| `keyEnc?` | `BufferEncoding` | Encoding for `secretKey` |
+
+#### Returns
+
+`Promise`<`string`\>
+
+Encrypted string
+
+#### Defined in
+
+[node/crypto/encrypt.ts:117](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/encrypt.ts#L117)
 
 ___
 
 ### hash
 
-▸ `Const` **hash**(`contents`, `algo`, `format?`): `string`
+▸ **hash**(`contents`, `algo`, `enc`): `Buffer`
 
-Hashes contents with algorithm and outputs them in either hex or base64 form
+Hashes contents with algorithm and outputs them as a buffer
 
 #### Parameters
 
@@ -160,21 +261,21 @@ Hashes contents with algorithm and outputs them in either hex or base64 form
 | :------ | :------ | :------ |
 | `contents` | `string` | What to hash |
 | `algo` | `string` | Algorithm identifier. The algorithm is dependent on the available algorithms   supported by the version of OpenSSL on the platform. `openssl list -digest-algorithms` will   display the available digest algorithms. |
-| `format?` | `BinaryToTextEncoding` | Format; `base64` or `hex` |
+| `enc` | ``"raw"`` | Encoding of the output |
 
 #### Returns
 
-`string`
+`Buffer`
 
-Hashed contents
+Hashed contents as a buffer
 
 #### Defined in
 
-[node/crypto.ts:42](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/node/crypto.ts#L42)
+[node/crypto/hash.ts:26](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/hash.ts#L26)
 
-▸ `Const` **hash**(`contents`, `algo`, `format?`): `string`
+▸ **hash**(`contents`, `algo`, `enc`): `Buffer`
 
-Hashes contents with algorithm and outputs them in either hex or base64 form
+Hashes contents with algorithm and outputs them as a buffer
 
 #### Parameters
 
@@ -182,26 +283,70 @@ Hashes contents with algorithm and outputs them in either hex or base64 form
 | :------ | :------ | :------ |
 | `contents` | `string` | What to hash |
 | `algo` | `HashAlgorithms` | Algorithm identifier. The algorithm is dependent on the available algorithms   supported by the version of OpenSSL on the platform. `openssl list -digest-algorithms` will   display the available digest algorithms. |
-| `format?` | `BinaryToTextEncoding` | Format; `base64` or `hex` |
+| `enc` | ``"raw"`` | Encoding of the output |
+
+#### Returns
+
+`Buffer`
+
+Hashed contents as a buffer
+
+#### Defined in
+
+[node/crypto/hash.ts:38](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/hash.ts#L38)
+
+▸ **hash**(`contents`, `algo`, `enc?`): `string`
+
+Hashes contents with algorithm and outputs them based on `enc`
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `contents` | `string` | What to hash |
+| `algo` | `string` \| `HashAlgorithms` | Algorithm identifier. The algorithm is dependent on the available algorithms   supported by the version of OpenSSL on the platform. `openssl list -digest-algorithms` will   display the available digest algorithms. |
+| `enc?` | `BufferEncoding` | Encoding of the output, default hex |
 
 #### Returns
 
 `string`
 
-Hashed contents
+Hashed contents encoded with `enc`
 
 #### Defined in
 
-[node/crypto.ts:42](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/node/crypto.ts#L42)
+[node/crypto/hash.ts:50](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/hash.ts#L50)
+
+▸ **hash**(`contents`, `algo`, `enc?`): `string`
+
+Hashes contents with algorithm and outputs them based on `enc`
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `contents` | `string` | What to hash |
+| `algo` | `HashAlgorithms` | Algorithm identifier. The algorithm is dependent on the available algorithms   supported by the version of OpenSSL on the platform. `openssl list -digest-algorithms` will   display the available digest algorithms. |
+| `enc?` | `BufferEncoding` | Encoding of the output, default hex |
+
+#### Returns
+
+`string`
+
+Hashed contents encoded with `enc`
+
+#### Defined in
+
+[node/crypto/hash.ts:62](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/hash.ts#L62)
 
 ___
 
 ### hmacHash
 
-▸ `Const` **hmacHash**(`contents`, `algo`, `secretKey`, `format?`): `string`
+▸ **hmacHash**(`contents`, `algo`, `secretKey`, `enc`): `Buffer`
 
-Hashes contents with algorithm, salts them with secretKey and HMAC, and outputs them in either
-hex or base64 form
+Hashes contents with algorithm, salts them with `secretKey` and HMAC, and output a buffer of the
+hashed contents
 
 #### Parameters
 
@@ -210,22 +355,22 @@ hex or base64 form
 | `contents` | `string` | What to hash |
 | `algo` | `string` | Algorithm identifier. The algorithm is dependent on the available algorithms   supported by the version of OpenSSL on the platform. `openssl list -digest-algorithms` will   display the available digest algorithms. |
 | `secretKey` | `string` | Secret key for hashing |
-| `format?` | `BinaryToTextEncoding` | Format; `base64` or `hex` |
+| `enc` | ``"raw"`` | - |
 
 #### Returns
 
-`string`
+`Buffer`
 
-Hashed contents
+Hashed contents as a buffer
 
 #### Defined in
 
-[node/crypto.ts:72](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/node/crypto.ts#L72)
+[node/crypto/hmacHash.ts:28](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/hmacHash.ts#L28)
 
-▸ `Const` **hmacHash**(`contents`, `algo`, `secretKey`, `format?`): `string`
+▸ **hmacHash**(`contents`, `algo`, `secretKey`, `enc`): `Buffer`
 
-Hashes contents with algorithm, salts them with secretKey and HMAC, and outputs them in either
-hex or base64 form
+Hashes contents with algorithm, salts them with `secretKey` and HMAC, and output a buffer of the
+hashed contents
 
 #### Parameters
 
@@ -234,7 +379,30 @@ hex or base64 form
 | `contents` | `string` | What to hash |
 | `algo` | `HashAlgorithms` | Algorithm identifier. The algorithm is dependent on the available algorithms   supported by the version of OpenSSL on the platform. `openssl list -digest-algorithms` will   display the available digest algorithms. |
 | `secretKey` | `string` | Secret key for hashing |
-| `format?` | `BinaryToTextEncoding` | Format; `base64` or `hex` |
+| `enc` | ``"raw"`` | - |
+
+#### Returns
+
+`Buffer`
+
+Hashed contents as a buffer
+
+#### Defined in
+
+[node/crypto/hmacHash.ts:42](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/hmacHash.ts#L42)
+
+▸ **hmacHash**(`contents`, `algo`, `secretKey`, `enc?`): `string`
+
+Hashes contents with algorithm, salts them with secretKey and HMAC, and outputs them based on `enc`
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `contents` | `string` | What to hash |
+| `algo` | `string` | Algorithm identifier. The algorithm is dependent on the available algorithms   supported by the version of OpenSSL on the platform. `openssl list -digest-algorithms` will   display the available digest algorithms. |
+| `secretKey` | `string` | Secret key for hashing |
+| `enc?` | `BufferEncoding` | Encoding of the output |
 
 #### Returns
 
@@ -244,4 +412,27 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto.ts:72](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/node/crypto.ts#L72)
+[node/crypto/hmacHash.ts:60](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/hmacHash.ts#L60)
+
+▸ **hmacHash**(`contents`, `algo`, `secretKey`, `enc?`): `string`
+
+Hashes contents with algorithm, salts them with secretKey and HMAC, and outputs them based on `enc`
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `contents` | `string` | What to hash |
+| `algo` | `HashAlgorithms` | Algorithm identifier. The algorithm is dependent on the available algorithms   supported by the version of OpenSSL on the platform. `openssl list -digest-algorithms` will   display the available digest algorithms. |
+| `secretKey` | `string` | Secret key for hashing |
+| `enc?` | `BufferEncoding` | Encoding of the output |
+
+#### Returns
+
+`string`
+
+Hashed contents
+
+#### Defined in
+
+[node/crypto/hmacHash.ts:78](https://github.com/Luke-zhang-04/utils/blob/8a90028/src/node/crypto/hmacHash.ts#L78)
