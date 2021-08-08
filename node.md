@@ -22,6 +22,11 @@ Utility functions for NodeJS
 
 - [default](../wiki/node.default)
 
+### Type aliases
+
+- [EncryptionAlgorithms](../wiki/node#encryptionalgorithms)
+- [HashAlgorithms](../wiki/node#hashalgorithms)
+
 ## References
 
 ### decrypt
@@ -51,3 +56,23 @@ ___
 ### hmacHash
 
 Re-exports: [hmacHash](../wiki/node.default#hmachash)
+
+## Type aliases
+
+### EncryptionAlgorithms
+
+Ƭ **EncryptionAlgorithms**: \`aes-${AesLengths}-${AesModes}\`
+
+#### Defined in
+
+[node/crypto/types.ts:14](https://github.com/Luke-zhang-04/utils/blob/7c81410/src/node/crypto/types.ts#L14)
+
+___
+
+### HashAlgorithms
+
+Ƭ **HashAlgorithms**: ``"sha1"`` \| ``"sha256"`` \| ``"sha3-224"`` \| ``"sha3-256"`` \| ``"sha3-384"`` \| ``"sha3-512"`` \| ``"sha384"`` \| ``"sha512"``
+
+#### Defined in
+
+[node/crypto/types.ts:1](https://github.com/Luke-zhang-04/utils/blob/7c81410/src/node/crypto/types.ts#L1)
