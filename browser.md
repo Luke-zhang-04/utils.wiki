@@ -45,7 +45,7 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/browser/crypto.ts#L23)
+[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/6f5f871/src/browser/crypto.ts#L23)
 
 ___
 
@@ -72,7 +72,7 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/browser/crypto.ts#L48)
+[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/6f5f871/src/browser/crypto.ts#L48)
 
 ___
 
@@ -86,7 +86,7 @@ Converts a byte array to a base64 string
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `bytes` | `Int8Array` \| `Int16Array` \| `Int32Array` \| `Uint8Array` \| `Uint16Array` \| `Uint32Array` \| `Uint8ClampedArray` \| `Float32Array` \| `Float64Array` | Converts byte array to a base64 string |
+| `bytes` | `Uint8Array` \| `Uint8ClampedArray` \| `Uint16Array` \| `Uint32Array` \| `Int8Array` \| `Int16Array` \| `Int32Array` \| `Float32Array` \| `Float64Array` | Converts byte array to a base64 string |
 
 #### Returns
 
@@ -96,7 +96,7 @@ String with base64 encoding, not URL safe
 
 #### Defined in
 
-[browser/encoding.ts:17](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/browser/encoding.ts#L17)
+[browser/encoding.ts:17](https://github.com/Luke-zhang-04/utils/blob/6f5f871/src/browser/encoding.ts#L17)
 
 ___
 
@@ -110,7 +110,7 @@ Converts a byte array to a hex string
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `bytes` | `Int8Array` \| `Int16Array` \| `Int32Array` \| `Uint8Array` \| `Uint16Array` \| `Uint32Array` \| `Uint8ClampedArray` \| `Float32Array` \| `Float64Array` | Converts byte array to a hex string |
+| `bytes` | `Uint8Array` \| `Uint8ClampedArray` \| `Uint16Array` \| `Uint32Array` \| `Int8Array` \| `Int16Array` \| `Int32Array` \| `Float32Array` \| `Float64Array` | Converts byte array to a hex string |
 
 #### Returns
 
@@ -120,4 +120,4 @@ String with hex encoding
 
 #### Defined in
 
-[browser/encoding.ts:36](https://github.com/Luke-zhang-04/utils/blob/0fd0f48/src/browser/encoding.ts#L36)
+[browser/encoding.ts:36](https://github.com/Luke-zhang-04/utils/blob/6f5f871/src/browser/encoding.ts#L36)
