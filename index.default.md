@@ -14,15 +14,26 @@ Utility functions
 
 ### References
 
+- [Statuses](../wiki/index.default#statuses)
 - [entries](../wiki/index.default#entries)
 - [ifilter](../wiki/index.default#ifilter)
 - [imap](../wiki/index.default#imap)
 - [ireduce](../wiki/index.default#ireduce)
+- [statuses](../wiki/index.default#statuses)
+
+### Enumerations
+
+- [Status](../wiki/index.default.Status)
 
 ### Type aliases
 
 - [IterableValue](../wiki/index.default#iterablevalue)
+- [MaybePromise](../wiki/index.default#maybepromise)
 - [Tuple](../wiki/index.default#tuple)
+
+### Variables
+
+- [status](../wiki/index.default#status)
 
 ### Functions
 
@@ -63,6 +74,12 @@ Utility functions
 
 ## References
 
+### Statuses
+
+Renames and exports: [Status](../wiki/index.default.Status)
+
+___
+
 ### entries
 
 Renames and exports: [objectEntries](../wiki/index.default#objectentries)
@@ -85,6 +102,12 @@ ___
 
 Renames and exports: [reduce](../wiki/index.default#reduce)
 
+___
+
+### statuses
+
+Renames and exports: [status](../wiki/index.default#status)
+
 ## Type aliases
 
 ### IterableValue
@@ -101,7 +124,32 @@ Extracts the value of an iterable
 
 #### Defined in
 
-[types.ts:28](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/types.ts#L28)
+[types.ts:28](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/types.ts#L28)
+
+___
+
+### MaybePromise
+
+Ƭ **MaybePromise**<`T`\>: `Promise`<`T`\> \| `T`
+
+Takes type param `T` and creates a type that's either `Promise<T>` or `T`
+
+**`example`**
+
+```ts
+const myVar: MaybePromise<number> = 3
+const myVar: MaybePromise<number> = Promise.resolve(3)
+```
+
+#### Type parameters
+
+| Name | Description |
+| :------ | :------ |
+| `T` | Type that may be a promise |
+
+#### Defined in
+
+[types.ts:45](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/types.ts#L45)
 
 ___
 
@@ -126,7 +174,160 @@ type MyTuple = Tuple<string, 3> // [string, string, string]
 
 #### Defined in
 
-[types.ts:13](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/types.ts#L13)
+[types.ts:13](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/types.ts#L13)
+
+## Variables
+
+### status
+
+• `Const` **status**: `Object`
+
+## Hypertext Transfer Protocol (HTTP) response status codes
+
+HTTP response status codes indicate whether a specific HTTP request has been successfully
+completed. Responses are grouped in five classes:
+
+1. Informational responses (100–199)
+2. Successful responses (200–299)
+3. Redirects (300–399)
+4. Client errors (400–499)
+5. Server errors (500–599)
+
+**`see`** [https://developer.mozilla.org/en-US/docs/Web/HTTP/Status](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `100` | ``"continue"`` |
+| `101` | ``"switchingProtocols"`` |
+| `102` | ``"processing"`` |
+| `103` | ``"earlyHints"`` |
+| `200` | ``"ok"`` |
+| `201` | ``"created"`` |
+| `202` | ``"accepted"`` |
+| `203` | ``"nonAuthoritativeInformation"`` |
+| `204` | ``"noContent"`` |
+| `205` | ``"resetContent"`` |
+| `206` | ``"partialContent"`` |
+| `207` | ``"multiStatus"`` |
+| `208` | ``"alreadyReported"`` |
+| `226` | ``"imUsed"`` |
+| `300` | ``"multipleChoices"`` |
+| `301` | ``"movedPermanently"`` |
+| `302` | ``"found"`` |
+| `303` | ``"seeOther"`` |
+| `304` | ``"notModified"`` |
+| `305` | ``"useProxy"`` |
+| `306` | ``"switchProxy"`` |
+| `307` | ``"temporaryRedirect"`` |
+| `308` | ``"permanentRedirect"`` |
+| `400` | ``"badRequest"`` |
+| `401` | ``"unauthorized"`` |
+| `402` | ``"paymentRequired"`` |
+| `403` | ``"forbidden"`` |
+| `404` | ``"notFound"`` |
+| `405` | ``"methodNotAllowed"`` |
+| `406` | ``"notAcceptable"`` |
+| `407` | ``"proxyAuthenticationRequired"`` |
+| `408` | ``"requestTimeout"`` |
+| `409` | ``"conflict"`` |
+| `410` | ``"gone"`` |
+| `411` | ``"lengthRequired"`` |
+| `412` | ``"preconditionFailed"`` |
+| `413` | ``"payloadTooLarge"`` |
+| `414` | ``"uriTooLong"`` |
+| `415` | ``"unsupportedMediaType"`` |
+| `416` | ``"rangeNotSatisfiable"`` |
+| `417` | ``"expectationFailed"`` |
+| `418` | ``"imATeapot"`` |
+| `421` | ``"misdirectedRequest"`` |
+| `422` | ``"unprocessableEntity"`` |
+| `423` | ``"locked"`` |
+| `424` | ``"failedDependency"`` |
+| `426` | ``"upgradeRequired"`` |
+| `428` | ``"preconditionRequired"`` |
+| `429` | ``"tooManyRequests"`` |
+| `431` | ``"requestHeaderFieldsTooLarge"`` |
+| `451` | ``"unavailableForLegalReasons"`` |
+| `500` | ``"internalServerError"`` |
+| `501` | ``"notImplemented"`` |
+| `502` | ``"badGateway"`` |
+| `503` | ``"serviceUnavailable"`` |
+| `504` | ``"gatewayTimeout"`` |
+| `505` | ``"httpVersionNotSupported"`` |
+| `506` | ``"variantAlsoNegotiates"`` |
+| `507` | ``"insufficientStorage"`` |
+| `508` | ``"loopDetected"`` |
+| `510` | ``"notExtended"`` |
+| `511` | ``"networkAuthenticationRequired"`` |
+| `accepted` | ``202`` |
+| `alreadyReported` | ``208`` |
+| `badGateway` | ``502`` |
+| `badRequest` | ``400`` |
+| `conflict` | ``409`` |
+| `continue` | ``100`` |
+| `created` | ``201`` |
+| `earlyHints` | ``103`` |
+| `expectationFailed` | ``417`` |
+| `failedDependency` | ``424`` |
+| `forbidden` | ``403`` |
+| `found` | ``302`` |
+| `gatewayTimeout` | ``504`` |
+| `gone` | ``410`` |
+| `httpVersionNotSupported` | ``505`` |
+| `imATeapot` | ``418`` |
+| `imUsed` | ``226`` |
+| `insufficientStorage` | ``507`` |
+| `internalError` | ``500`` |
+| `internalServerError` | ``500`` |
+| `lengthRequired` | ``411`` |
+| `locked` | ``423`` |
+| `loopDetected` | ``508`` |
+| `methodNotAllowed` | ``405`` |
+| `misdirectedRequest` | ``421`` |
+| `movedPermanently` | ``301`` |
+| `multiStatus` | ``207`` |
+| `multipleChoices` | ``300`` |
+| `networkAuthenticationRequired` | ``511`` |
+| `noContent` | ``204`` |
+| `nonAuthoritativeInformation` | ``203`` |
+| `notAcceptable` | ``406`` |
+| `notExtended` | ``510`` |
+| `notFound` | ``404`` |
+| `notImplemented` | ``501`` |
+| `notModified` | ``304`` |
+| `ok` | ``200`` |
+| `partialContent` | ``206`` |
+| `payloadTooLarge` | ``413`` |
+| `paymentRequired` | ``402`` |
+| `permanentRedirect` | ``308`` |
+| `preconditionFailed` | ``412`` |
+| `preconditionRequired` | ``428`` |
+| `processing` | ``102`` |
+| `proxyAuthenticationRequired` | ``407`` |
+| `rangeNotSatisfiable` | ``416`` |
+| `requestHeaderFieldsTooLarge` | ``431`` |
+| `requestTimeout` | ``408`` |
+| `resetContent` | ``205`` |
+| `seeOther` | ``303`` |
+| `serviceUnavailable` | ``503`` |
+| `switchProxy` | ``306`` |
+| `switchingProtocols` | ``101`` |
+| `temporaryRedirect` | ``307`` |
+| `tooManyRequests` | ``429`` |
+| `unauthorized` | ``401`` |
+| `unavailableForLegalReasons` | ``451`` |
+| `unprocessableEntity` | ``422`` |
+| `unsupportedMediaType` | ``415`` |
+| `upgradeRequired` | ``426`` |
+| `uriTooLong` | ``414`` |
+| `useProxy` | ``305`` |
+| `variantAlsoNegotiates` | ``506`` |
+
+#### Defined in
+
+[http.ts:1032](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/http.ts#L1032)
 
 ## Functions
 
@@ -171,7 +372,7 @@ Array.from(accumulate([1, 2, 3, 4, 5], "*") // [1, 2, 6, 24, 120]
 
 #### Defined in
 
-[itertools.ts:129](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L129)
+[itertools.ts:129](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L129)
 
 ___
 
@@ -209,7 +410,7 @@ Array of each chunk in the form of arrays
 
 #### Defined in
 
-[array.ts:32](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/array.ts#L32)
+[array.ts:32](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/array.ts#L32)
 
 ___
 
@@ -241,7 +442,7 @@ Gcd of first and second
 
 #### Defined in
 
-[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/math.ts#L23)
+[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/math.ts#L23)
 
 ___
 
@@ -273,7 +474,7 @@ String with first letter capitalized
 
 #### Defined in
 
-[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/string.ts#L23)
+[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/string.ts#L23)
 
 ___
 
@@ -329,7 +530,7 @@ Generator of the chained iterables
 
 #### Defined in
 
-[itertools.ts:93](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L93)
+[itertools.ts:93](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L93)
 
 ___
 
@@ -370,7 +571,7 @@ Array.from(compress([1, 2, 3, 4, 5, 6], [true, false, true, false])) // [1, 3]
 
 #### Defined in
 
-[itertools.ts:286](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L286)
+[itertools.ts:286](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L286)
 
 ___
 
@@ -411,7 +612,7 @@ Number of counted items
 
 #### Defined in
 
-[array.ts:60](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/array.ts#L60)
+[array.ts:60](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/array.ts#L60)
 
 ___
 
@@ -453,7 +654,7 @@ Generator of the elements of `iterable`
 
 #### Defined in
 
-[itertools.ts:220](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L220)
+[itertools.ts:220](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L220)
 
 ___
 
@@ -499,7 +700,7 @@ Generator of each item after the predicate is fulfulled
 
 #### Defined in
 
-[itertools.ts:318](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L318)
+[itertools.ts:318](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L318)
 
 ___
 
@@ -541,7 +742,7 @@ Iterable with a tuple containing the index and value of the iterable item
 
 #### Defined in
 
-[itertools.ts:384](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L384)
+[itertools.ts:384](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L384)
 
 ___
 
@@ -582,7 +783,7 @@ Generator of each item that isn't filtered and within the limit
 
 #### Defined in
 
-[itertools.ts:407](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L407)
+[itertools.ts:407](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L407)
 
 ___
 
@@ -630,7 +831,7 @@ Array of each item that goes through callbackFn
 
 #### Defined in
 
-[array.ts:116](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/array.ts#L116)
+[array.ts:116](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/array.ts#L116)
 
 ___
 
@@ -661,7 +862,7 @@ The gcd of all the numbers
 
 #### Defined in
 
-[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/math.ts#L44)
+[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/math.ts#L44)
 
 ___
 
@@ -693,7 +894,7 @@ Generator of each prime number
 
 #### Defined in
 
-[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/math.ts#L87)
+[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/math.ts#L87)
 
 ___
 
@@ -729,7 +930,7 @@ Generator of evenly spaced values `step` apart starting with number `start`
 
 #### Defined in
 
-[itertools.ts:256](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L256)
+[itertools.ts:256](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L256)
 
 ___
 
@@ -774,7 +975,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/try.ts#L71)
 
 ▸ `Const` **inlineTry**<`T`\>(`func`, `shouldKeepError?`): `T` \| `Error`
 
@@ -815,7 +1016,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/try.ts#L71)
 
 ___
 
@@ -862,7 +1063,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/try.ts#L152)
 
 ▸ `Const` **inlineTryPromise**<`T`\>(`func`, `shouldKeepError?`): `Promise`<`Error` \| `T`\>
 
@@ -905,7 +1106,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/try.ts#L152)
 
 ___
 
@@ -936,7 +1137,7 @@ If val1 is deeply equal to val2
 
 #### Defined in
 
-[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/deepEqual.ts#L28)
+[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/deepEqual.ts#L28)
 
 ___
 
@@ -963,7 +1164,7 @@ If arr1 is deeply equal to arr2
 
 #### Defined in
 
-[deepEqual.ts:113](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/deepEqual.ts#L113)
+[deepEqual.ts:113](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/deepEqual.ts#L113)
 
 ___
 
@@ -990,7 +1191,7 @@ If obj1 is deeply equal to obj2
 
 #### Defined in
 
-[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/deepEqual.ts#L69)
+[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/deepEqual.ts#L69)
 
 ___
 
@@ -1030,7 +1231,7 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:62](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/typeGuards.ts#L62)
+[typeGuards.ts:62](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/typeGuards.ts#L62)
 
 ___
 
@@ -1076,7 +1277,7 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:37](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/typeGuards.ts#L37)
+[typeGuards.ts:37](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/typeGuards.ts#L37)
 
 ___
 
@@ -1108,7 +1309,7 @@ If `num` is prime or not
 
 #### Defined in
 
-[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/math.ts#L61)
+[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/math.ts#L61)
 
 ___
 
@@ -1147,7 +1348,7 @@ Generator of each element of iterable
 
 #### Defined in
 
-[itertools.ts:529](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L529)
+[itertools.ts:529](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L529)
 
 ▸ **islice**<`T`\>(`iterable`, `end`): `Generator`<`T`, `void`, `void`\>
 
@@ -1186,7 +1387,7 @@ Generator of the elements from `iterable` sliced from 0 to `end`
 
 #### Defined in
 
-[itertools.ts:550](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L550)
+[itertools.ts:550](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L550)
 
 ▸ **islice**<`T`\>(`iterable`, `start`, `end`): `Generator`<`T`, `void`, `void`\>
 
@@ -1228,7 +1429,7 @@ Generator of the elements from `iterable` sliced from 0 to `end`
 
 #### Defined in
 
-[itertools.ts:574](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L574)
+[itertools.ts:574](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L574)
 
 ▸ **islice**<`T`\>(`iterable`, `start`, `end`, `step`): `Generator`<`T`, `void`, `void`\>
 
@@ -1272,7 +1473,7 @@ Generator of the elements from `iterable` sliced from 0 to `end`
 
 #### Defined in
 
-[itertools.ts:604](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L604)
+[itertools.ts:604](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L604)
 
 ___
 
@@ -1313,7 +1514,7 @@ Generator of each item, passed through the `transformer` function
 
 #### Defined in
 
-[itertools.ts:448](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L448)
+[itertools.ts:448](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L448)
 
 ___
 
@@ -1349,7 +1550,7 @@ Generator producing the key and value of each item
 
 #### Defined in
 
-[object.ts:81](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/object.ts#L81)
+[object.ts:81](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/object.ts#L81)
 
 ___
 
@@ -1387,7 +1588,7 @@ Object from omitted values
 
 #### Defined in
 
-[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/object.ts#L54)
+[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/object.ts#L54)
 
 ___
 
@@ -1425,7 +1626,7 @@ Object from picked values
 
 #### Defined in
 
-[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/object.ts#L24)
+[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/object.ts#L24)
 
 ___
 
@@ -1471,7 +1672,7 @@ Generator of each item, passed through the `transformer` function
 
 #### Defined in
 
-[itertools.ts:481](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L481)
+[itertools.ts:481](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L481)
 
 ___
 
@@ -1513,7 +1714,7 @@ Generator of `item` until `times` is reached
 
 #### Defined in
 
-[itertools.ts:191](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L191)
+[itertools.ts:191](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L191)
 
 ___
 
@@ -1544,7 +1745,7 @@ Reference to array
 
 #### Defined in
 
-[array.ts:140](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/array.ts#L140)
+[array.ts:140](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/array.ts#L140)
 
 ___
 
@@ -1586,7 +1787,7 @@ Generator of each item until `predicate` returns `false`
 
 #### Defined in
 
-[itertools.ts:353](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L353)
+[itertools.ts:353](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L353)
 
 ___
 
@@ -1618,7 +1819,7 @@ String in title case
 
 #### Defined in
 
-[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/string.ts#L40)
+[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/string.ts#L40)
 
 ___
 
@@ -1668,4 +1869,4 @@ Generator of the n'th element of each iterable, such that `n < length of smalles
 
 #### Defined in
 
-[itertools.ts:47](https://github.com/Luke-zhang-04/utils/blob/fe2e028/src/itertools.ts#L47)
+[itertools.ts:47](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L47)
