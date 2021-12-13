@@ -41,6 +41,7 @@ Utility functions
 - [arrayToChunks](../wiki/index.default#arraytochunks)
 - [baseGcd](../wiki/index.default#basegcd)
 - [capitalizeFirst](../wiki/index.default#capitalizefirst)
+- [ceil](../wiki/index.default#ceil)
 - [chain](../wiki/index.default#chain)
 - [compress](../wiki/index.default#compress)
 - [count](../wiki/index.default#count)
@@ -49,6 +50,7 @@ Utility functions
 - [enumerate](../wiki/index.default#enumerate)
 - [filter](../wiki/index.default#filter)
 - [filterMap](../wiki/index.default#filtermap)
+- [floor](../wiki/index.default#floor)
 - [gcd](../wiki/index.default#gcd)
 - [getPrimesUpTo](../wiki/index.default#getprimesupto)
 - [increment](../wiki/index.default#increment)
@@ -67,9 +69,11 @@ Utility functions
 - [pick](../wiki/index.default#pick)
 - [reduce](../wiki/index.default#reduce)
 - [repeat](../wiki/index.default#repeat)
+- [round](../wiki/index.default#round)
 - [shuffle](../wiki/index.default#shuffle)
 - [takeWhile](../wiki/index.default#takewhile)
 - [toTitleCase](../wiki/index.default#totitlecase)
+- [trunc](../wiki/index.default#trunc)
 - [zip](../wiki/index.default#zip)
 
 ## References
@@ -124,7 +128,7 @@ Extracts the value of an iterable
 
 #### Defined in
 
-[types.ts:28](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/types.ts#L28)
+[types.ts:28](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/types.ts#L28)
 
 ___
 
@@ -149,7 +153,7 @@ const myVar: MaybePromise<number> = Promise.resolve(3)
 
 #### Defined in
 
-[types.ts:45](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/types.ts#L45)
+[types.ts:45](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/types.ts#L45)
 
 ___
 
@@ -174,7 +178,7 @@ type MyTuple = Tuple<string, 3> // [string, string, string]
 
 #### Defined in
 
-[types.ts:13](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/types.ts#L13)
+[types.ts:13](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/types.ts#L13)
 
 ## Variables
 
@@ -327,7 +331,7 @@ completed. Responses are grouped in five classes:
 
 #### Defined in
 
-[http.ts:1032](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/http.ts#L1032)
+[http.ts:1032](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/http.ts#L1032)
 
 ## Functions
 
@@ -372,7 +376,7 @@ Array.from(accumulate([1, 2, 3, 4, 5], "*") // [1, 2, 6, 24, 120]
 
 #### Defined in
 
-[itertools.ts:129](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L129)
+[itertools.ts:129](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L129)
 
 ___
 
@@ -410,7 +414,7 @@ Array of each chunk in the form of arrays
 
 #### Defined in
 
-[array.ts:32](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/array.ts#L32)
+[array.ts:32](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/array.ts#L32)
 
 ___
 
@@ -442,7 +446,7 @@ Gcd of first and second
 
 #### Defined in
 
-[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/math.ts#L23)
+[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/math.ts#L23)
 
 ___
 
@@ -474,7 +478,40 @@ String with first letter capitalized
 
 #### Defined in
 
-[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/string.ts#L23)
+[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/string.ts#L23)
+
+___
+
+### ceil
+
+▸ `Const` **ceil**(`num`, `precision?`): `number`
+
+Ceils `num` to `n` decimal place
+
+**`example`**
+
+```ts
+ceil(123.456, 2) // 123.46
+ceil(123.456, 1) // 123.5
+ceil(123.456, -2) // 100
+```
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `num` | `number` | `undefined` | Number to ceil |
+| `precision` | `number` | `0` | Decimal place to ceil to |
+
+#### Returns
+
+`number`
+
+Ceiled number
+
+#### Defined in
+
+[math.ts:170](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/math.ts#L170)
 
 ___
 
@@ -530,7 +567,7 @@ Generator of the chained iterables
 
 #### Defined in
 
-[itertools.ts:93](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L93)
+[itertools.ts:93](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L93)
 
 ___
 
@@ -571,7 +608,7 @@ Array.from(compress([1, 2, 3, 4, 5, 6], [true, false, true, false])) // [1, 3]
 
 #### Defined in
 
-[itertools.ts:286](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L286)
+[itertools.ts:286](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L286)
 
 ___
 
@@ -612,7 +649,7 @@ Number of counted items
 
 #### Defined in
 
-[array.ts:60](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/array.ts#L60)
+[array.ts:60](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/array.ts#L60)
 
 ___
 
@@ -654,7 +691,7 @@ Generator of the elements of `iterable`
 
 #### Defined in
 
-[itertools.ts:220](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L220)
+[itertools.ts:220](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L220)
 
 ___
 
@@ -700,7 +737,7 @@ Generator of each item after the predicate is fulfulled
 
 #### Defined in
 
-[itertools.ts:318](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L318)
+[itertools.ts:318](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L318)
 
 ___
 
@@ -742,7 +779,7 @@ Iterable with a tuple containing the index and value of the iterable item
 
 #### Defined in
 
-[itertools.ts:384](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L384)
+[itertools.ts:384](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L384)
 
 ___
 
@@ -783,7 +820,7 @@ Generator of each item that isn't filtered and within the limit
 
 #### Defined in
 
-[itertools.ts:407](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L407)
+[itertools.ts:407](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L407)
 
 ___
 
@@ -831,7 +868,40 @@ Array of each item that goes through callbackFn
 
 #### Defined in
 
-[array.ts:116](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/array.ts#L116)
+[array.ts:116](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/array.ts#L116)
+
+___
+
+### floor
+
+▸ `Const` **floor**(`num`, `precision?`): `number`
+
+Floors `num` to `n` decimal place
+
+**`example`**
+
+```ts
+floor(123.456, 2) // 123.45
+floor(123.456, 1) // 123.4
+floor(123.456, -2) // 100
+```
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `num` | `number` | `undefined` | Number to floor |
+| `precision` | `number` | `0` | Decimal place to floor to |
+
+#### Returns
+
+`number`
+
+Floored number
+
+#### Defined in
+
+[math.ts:152](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/math.ts#L152)
 
 ___
 
@@ -862,7 +932,7 @@ The gcd of all the numbers
 
 #### Defined in
 
-[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/math.ts#L44)
+[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/math.ts#L44)
 
 ___
 
@@ -894,7 +964,7 @@ Generator of each prime number
 
 #### Defined in
 
-[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/math.ts#L87)
+[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/math.ts#L87)
 
 ___
 
@@ -930,7 +1000,7 @@ Generator of evenly spaced values `step` apart starting with number `start`
 
 #### Defined in
 
-[itertools.ts:256](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L256)
+[itertools.ts:256](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L256)
 
 ___
 
@@ -975,7 +1045,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/try.ts#L71)
 
 ▸ `Const` **inlineTry**<`T`\>(`func`, `shouldKeepError?`): `T` \| `Error`
 
@@ -1016,7 +1086,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/try.ts#L71)
 
 ___
 
@@ -1063,7 +1133,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/try.ts#L152)
 
 ▸ `Const` **inlineTryPromise**<`T`\>(`func`, `shouldKeepError?`): `Promise`<`Error` \| `T`\>
 
@@ -1106,7 +1176,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/try.ts#L152)
 
 ___
 
@@ -1137,7 +1207,7 @@ If val1 is deeply equal to val2
 
 #### Defined in
 
-[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/deepEqual.ts#L28)
+[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/deepEqual.ts#L28)
 
 ___
 
@@ -1164,7 +1234,7 @@ If arr1 is deeply equal to arr2
 
 #### Defined in
 
-[deepEqual.ts:113](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/deepEqual.ts#L113)
+[deepEqual.ts:113](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/deepEqual.ts#L113)
 
 ___
 
@@ -1191,7 +1261,7 @@ If obj1 is deeply equal to obj2
 
 #### Defined in
 
-[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/deepEqual.ts#L69)
+[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/deepEqual.ts#L69)
 
 ___
 
@@ -1231,7 +1301,7 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:62](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/typeGuards.ts#L62)
+[typeGuards.ts:62](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/typeGuards.ts#L62)
 
 ___
 
@@ -1277,7 +1347,7 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:37](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/typeGuards.ts#L37)
+[typeGuards.ts:37](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/typeGuards.ts#L37)
 
 ___
 
@@ -1309,7 +1379,7 @@ If `num` is prime or not
 
 #### Defined in
 
-[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/math.ts#L61)
+[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/math.ts#L61)
 
 ___
 
@@ -1348,7 +1418,7 @@ Generator of each element of iterable
 
 #### Defined in
 
-[itertools.ts:529](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L529)
+[itertools.ts:529](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L529)
 
 ▸ **islice**<`T`\>(`iterable`, `end`): `Generator`<`T`, `void`, `void`\>
 
@@ -1387,7 +1457,7 @@ Generator of the elements from `iterable` sliced from 0 to `end`
 
 #### Defined in
 
-[itertools.ts:550](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L550)
+[itertools.ts:550](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L550)
 
 ▸ **islice**<`T`\>(`iterable`, `start`, `end`): `Generator`<`T`, `void`, `void`\>
 
@@ -1429,7 +1499,7 @@ Generator of the elements from `iterable` sliced from 0 to `end`
 
 #### Defined in
 
-[itertools.ts:574](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L574)
+[itertools.ts:574](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L574)
 
 ▸ **islice**<`T`\>(`iterable`, `start`, `end`, `step`): `Generator`<`T`, `void`, `void`\>
 
@@ -1473,7 +1543,7 @@ Generator of the elements from `iterable` sliced from 0 to `end`
 
 #### Defined in
 
-[itertools.ts:604](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L604)
+[itertools.ts:604](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L604)
 
 ___
 
@@ -1514,7 +1584,7 @@ Generator of each item, passed through the `transformer` function
 
 #### Defined in
 
-[itertools.ts:448](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L448)
+[itertools.ts:448](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L448)
 
 ___
 
@@ -1550,7 +1620,7 @@ Generator producing the key and value of each item
 
 #### Defined in
 
-[object.ts:81](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/object.ts#L81)
+[object.ts:81](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/object.ts#L81)
 
 ___
 
@@ -1588,7 +1658,7 @@ Object from omitted values
 
 #### Defined in
 
-[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/object.ts#L54)
+[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/object.ts#L54)
 
 ___
 
@@ -1626,7 +1696,7 @@ Object from picked values
 
 #### Defined in
 
-[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/object.ts#L24)
+[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/object.ts#L24)
 
 ___
 
@@ -1672,7 +1742,7 @@ Generator of each item, passed through the `transformer` function
 
 #### Defined in
 
-[itertools.ts:481](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L481)
+[itertools.ts:481](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L481)
 
 ___
 
@@ -1714,7 +1784,40 @@ Generator of `item` until `times` is reached
 
 #### Defined in
 
-[itertools.ts:191](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L191)
+[itertools.ts:191](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L191)
+
+___
+
+### round
+
+▸ `Const` **round**(`num`, `precision?`): `number`
+
+Round `num` to `n` decimal place
+
+**`example`**
+
+```ts
+round(123.456, 2) // 123.46
+round(123.456, 1) // 123.5
+round(123.456, -2) // 100
+```
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `num` | `number` | `undefined` | Number to round |
+| `precision` | `number` | `0` | Decimal place to round to |
+
+#### Returns
+
+`number`
+
+Rounded number
+
+#### Defined in
+
+[math.ts:134](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/math.ts#L134)
 
 ___
 
@@ -1745,7 +1848,7 @@ Reference to array
 
 #### Defined in
 
-[array.ts:140](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/array.ts#L140)
+[array.ts:140](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/array.ts#L140)
 
 ___
 
@@ -1787,7 +1890,7 @@ Generator of each item until `predicate` returns `false`
 
 #### Defined in
 
-[itertools.ts:353](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L353)
+[itertools.ts:353](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L353)
 
 ___
 
@@ -1819,7 +1922,40 @@ String in title case
 
 #### Defined in
 
-[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/string.ts#L40)
+[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/string.ts#L40)
+
+___
+
+### trunc
+
+▸ `Const` **trunc**(`num`, `precision?`): `number`
+
+Truncate `num` to `n` decimal place
+
+**`example`**
+
+```ts
+trunc(123.456, 2) // 123.46
+trunc(123.456, 1) // 123.5
+trunc(123.456, -2) // 100
+```
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `num` | `number` | `undefined` | Number to truncate |
+| `precision` | `number` | `0` | Decimal place to truncate to |
+
+#### Returns
+
+`number`
+
+Truncated number
+
+#### Defined in
+
+[math.ts:188](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/math.ts#L188)
 
 ___
 
@@ -1869,4 +2005,4 @@ Generator of the n'th element of each iterable, such that `n < length of smalles
 
 #### Defined in
 
-[itertools.ts:47](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/itertools.ts#L47)
+[itertools.ts:47](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/itertools.ts#L47)

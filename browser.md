@@ -16,12 +16,38 @@ Utility functions the web
 
 ### Functions
 
+- [fetchWithTimeout](../wiki/browser#fetchwithtimeout)
 - [hash](../wiki/browser#hash)
 - [hmacHash](../wiki/browser#hmachash)
 - [toBase64](../wiki/browser#tobase64)
 - [toHex](../wiki/browser#tohex)
 
 ## Functions
+
+### fetchWithTimeout
+
+▸ `Const` **fetchWithTimeout**(`resource`, `__namedParameters?`): `Promise`<`Response`\>
+
+Fetch API with timeout
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `resource` | `RequestInfo` | Resource to fetch |
+| `__namedParameters` | `FetchOptions` | - |
+
+#### Returns
+
+`Promise`<`Response`\>
+
+Response
+
+#### Defined in
+
+[browser/fetch.ts:24](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/browser/fetch.ts#L24)
+
+___
 
 ### hash
 
@@ -45,7 +71,7 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/browser/crypto.ts#L23)
+[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/browser/crypto.ts#L23)
 
 ___
 
@@ -72,7 +98,7 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/browser/crypto.ts#L48)
+[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/browser/crypto.ts#L48)
 
 ___
 
@@ -96,7 +122,7 @@ String with base64 encoding, not URL safe
 
 #### Defined in
 
-[browser/encoding.ts:17](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/browser/encoding.ts#L17)
+[browser/encoding.ts:17](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/browser/encoding.ts#L17)
 
 ___
 
@@ -120,4 +146,4 @@ String with hex encoding
 
 #### Defined in
 
-[browser/encoding.ts:36](https://github.com/Luke-zhang-04/utils/blob/4f89806/src/browser/encoding.ts#L36)
+[browser/encoding.ts:36](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/browser/encoding.ts#L36)
