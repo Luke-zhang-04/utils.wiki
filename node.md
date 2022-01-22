@@ -29,6 +29,10 @@ Utility functions for NodeJS
 - [EncryptionAlgorithms](../wiki/node#encryptionalgorithms)
 - [HashAlgorithms](../wiki/node#hashalgorithms)
 
+### Functions
+
+- [fetchWithTimeout](../wiki/node#fetchwithtimeout)
+
 ## References
 
 ### decodeAndVerify
@@ -79,7 +83,7 @@ Re-exports: [hmacHash](../wiki/node.default#hmachash)
 
 #### Defined in
 
-[node/crypto/types.ts:14](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/types.ts#L14)
+[node/crypto/types.ts:14](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/types.ts#L14)
 
 ___
 
@@ -89,4 +93,29 @@ ___
 
 #### Defined in
 
-[node/crypto/types.ts:1](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/types.ts#L1)
+[node/crypto/types.ts:1](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/types.ts#L1)
+
+## Functions
+
+### fetchWithTimeout
+
+▸ `Const` **fetchWithTimeout**(`resource`, `__namedParameters?`): `Promise`<`Response`\>
+
+Fetch API with timeout
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `resource` | `RequestInfo` | Resource to fetch |
+| `__namedParameters` | `FetchOptions` | - |
+
+#### Returns
+
+`Promise`<`Response`\>
+
+Response
+
+#### Defined in
+
+[node/fetch.ts:27](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/fetch.ts#L27)

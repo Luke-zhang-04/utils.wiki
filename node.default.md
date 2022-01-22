@@ -24,6 +24,7 @@ Utility functions NodeJS
 - [deriveKey](../wiki/node.default#derivekey)
 - [encodeAndSign](../wiki/node.default#encodeandsign)
 - [encrypt](../wiki/node.default#encrypt)
+- [fetchWithTimeout](../wiki/node.default#fetchwithtimeout)
 - [hash](../wiki/node.default#hash)
 - [hmacHash](../wiki/node.default#hmachash)
 
@@ -35,7 +36,7 @@ Utility functions NodeJS
 
 #### Defined in
 
-[node/crypto/types.ts:14](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/types.ts#L14)
+[node/crypto/types.ts:14](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/types.ts#L14)
 
 ___
 
@@ -45,7 +46,7 @@ ___
 
 #### Defined in
 
-[node/crypto/types.ts:1](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/types.ts#L1)
+[node/crypto/types.ts:1](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/types.ts#L1)
 
 ## Functions
 
@@ -77,7 +78,7 @@ Buffer of decoded contents
 
 #### Defined in
 
-[node/crypto/verify.ts:60](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/verify.ts#L60)
+[node/crypto/verify.ts:60](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/verify.ts#L60)
 
 ▸ **decodeAndVerify**(`encodedData`, `algo`, `secretKey`, `enc?`, `isSalted?`): `string`
 
@@ -105,7 +106,7 @@ Buffer of decoded contents
 
 #### Defined in
 
-[node/crypto/verify.ts:81](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/verify.ts#L81)
+[node/crypto/verify.ts:81](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/verify.ts#L81)
 
 ___
 
@@ -133,7 +134,7 @@ Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto/decrypt.ts:36](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/decrypt.ts#L36)
+[node/crypto/decrypt.ts:36](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/decrypt.ts#L36)
 
 ▸ **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc`, `keyLength`): `Promise`<`string`\>
 
@@ -157,7 +158,7 @@ Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto/decrypt.ts:62](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/decrypt.ts#L62)
+[node/crypto/decrypt.ts:62](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/decrypt.ts#L62)
 
 ▸ **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc?`, `keyLength?`): `Promise`<`string`\>
 
@@ -181,7 +182,7 @@ Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto/decrypt.ts:88](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/decrypt.ts#L88)
+[node/crypto/decrypt.ts:88](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/decrypt.ts#L88)
 
 ▸ **decrypt**(`encryptedData`, `algo`, `secretKey`, `enc`, `keyLength`): `Promise`<`string`\>
 
@@ -205,7 +206,7 @@ Object with the decrypted data in string form
 
 #### Defined in
 
-[node/crypto/decrypt.ts:114](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/decrypt.ts#L114)
+[node/crypto/decrypt.ts:114](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/decrypt.ts#L114)
 
 ___
 
@@ -233,7 +234,7 @@ Derived secret key
 
 #### Defined in
 
-[node/crypto/pbkdf2.ts:32](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/pbkdf2.ts#L32)
+[node/crypto/pbkdf2.ts:32](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/pbkdf2.ts#L32)
 
 ___
 
@@ -263,7 +264,7 @@ Buffer of signed contents and their signature
 
 #### Defined in
 
-[node/crypto/sign.ts:30](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/sign.ts#L30)
+[node/crypto/sign.ts:30](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/sign.ts#L30)
 
 ▸ **encodeAndSign**(`data`, `algo`, `secretKey`, `enc?`, `shouldSalt?`): `Promise`<`string`\>
 
@@ -289,7 +290,7 @@ String of signed contents and their signature, encoded with `enc`
 
 #### Defined in
 
-[node/crypto/sign.ts:50](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/sign.ts#L50)
+[node/crypto/sign.ts:50](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/sign.ts#L50)
 
 ___
 
@@ -317,7 +318,7 @@ Encrypted contents as a buffer
 
 #### Defined in
 
-[node/crypto/encrypt.ts:36](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/encrypt.ts#L36)
+[node/crypto/encrypt.ts:36](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/encrypt.ts#L36)
 
 ▸ **encrypt**(`contents`, `algo`, `secretKey`, `enc`, `keyLength`): `Promise`<`Buffer`\>
 
@@ -341,7 +342,7 @@ Encrypted contents as a buffer
 
 #### Defined in
 
-[node/crypto/encrypt.ts:62](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/encrypt.ts#L62)
+[node/crypto/encrypt.ts:62](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/encrypt.ts#L62)
 
 ▸ **encrypt**(`contents`, `algo`, `secretKey`, `enc?`, `keyLength?`): `Promise`<`string`\>
 
@@ -365,7 +366,7 @@ Encrypted string
 
 #### Defined in
 
-[node/crypto/encrypt.ts:88](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/encrypt.ts#L88)
+[node/crypto/encrypt.ts:88](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/encrypt.ts#L88)
 
 ▸ **encrypt**(`contents`, `algo`, `secretKey`, `enc`, `keyLength`): `Promise`<`string`\>
 
@@ -389,7 +390,32 @@ Encrypted string
 
 #### Defined in
 
-[node/crypto/encrypt.ts:114](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/encrypt.ts#L114)
+[node/crypto/encrypt.ts:114](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/encrypt.ts#L114)
+
+___
+
+### fetchWithTimeout
+
+▸ `Const` **fetchWithTimeout**(`resource`, `__namedParameters?`): `Promise`<`Response`\>
+
+Fetch API with timeout
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `resource` | `RequestInfo` | Resource to fetch |
+| `__namedParameters` | `FetchOptions` | - |
+
+#### Returns
+
+`Promise`<`Response`\>
+
+Response
+
+#### Defined in
+
+[node/fetch.ts:27](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/fetch.ts#L27)
 
 ___
 
@@ -415,7 +441,7 @@ Hashed contents as a buffer
 
 #### Defined in
 
-[node/crypto/hash.ts:27](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/hash.ts#L27)
+[node/crypto/hash.ts:27](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/hash.ts#L27)
 
 ▸ **hash**(`contents`, `algo`, `enc`): `Buffer`
 
@@ -437,7 +463,7 @@ Hashed contents as a buffer
 
 #### Defined in
 
-[node/crypto/hash.ts:39](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/hash.ts#L39)
+[node/crypto/hash.ts:39](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/hash.ts#L39)
 
 ▸ **hash**(`contents`, `algo`, `enc?`): `string`
 
@@ -459,7 +485,7 @@ Hashed contents encoded with `enc`
 
 #### Defined in
 
-[node/crypto/hash.ts:51](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/hash.ts#L51)
+[node/crypto/hash.ts:51](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/hash.ts#L51)
 
 ▸ **hash**(`contents`, `algo`, `enc?`): `string`
 
@@ -481,7 +507,7 @@ Hashed contents encoded with `enc`
 
 #### Defined in
 
-[node/crypto/hash.ts:67](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/hash.ts#L67)
+[node/crypto/hash.ts:67](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/hash.ts#L67)
 
 ___
 
@@ -509,7 +535,7 @@ Hashed contents as a buffer
 
 #### Defined in
 
-[node/crypto/hmacHash.ts:29](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/hmacHash.ts#L29)
+[node/crypto/hmacHash.ts:29](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/hmacHash.ts#L29)
 
 ▸ **hmacHash**(`contents`, `algo`, `secretKey`, `enc`): `Buffer`
 
@@ -533,7 +559,7 @@ Hashed contents as a buffer
 
 #### Defined in
 
-[node/crypto/hmacHash.ts:48](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/hmacHash.ts#L48)
+[node/crypto/hmacHash.ts:48](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/hmacHash.ts#L48)
 
 ▸ **hmacHash**(`contents`, `algo`, `secretKey`, `enc?`): `string`
 
@@ -556,7 +582,7 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto/hmacHash.ts:66](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/hmacHash.ts#L66)
+[node/crypto/hmacHash.ts:66](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/hmacHash.ts#L66)
 
 ▸ **hmacHash**(`contents`, `algo`, `secretKey`, `enc?`): `string`
 
@@ -579,4 +605,4 @@ Hashed contents
 
 #### Defined in
 
-[node/crypto/hmacHash.ts:84](https://github.com/Luke-zhang-04/utils/blob/0edcb61/src/node/crypto/hmacHash.ts#L84)
+[node/crypto/hmacHash.ts:84](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/node/crypto/hmacHash.ts#L84)
