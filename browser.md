@@ -45,7 +45,7 @@ Response
 
 #### Defined in
 
-[browser/fetch.ts:24](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/browser/fetch.ts#L24)
+[browser/fetch.ts:24](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/browser/fetch.ts#L24)
 
 ___
 
@@ -71,7 +71,7 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/browser/crypto.ts#L23)
+[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/browser/crypto.ts#L23)
 
 ___
 
@@ -98,7 +98,7 @@ String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/browser/crypto.ts#L48)
+[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/browser/crypto.ts#L48)
 
 ___
 
@@ -122,7 +122,7 @@ String with base64 encoding, not URL safe
 
 #### Defined in
 
-[browser/encoding.ts:17](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/browser/encoding.ts#L17)
+[browser/encoding.ts:17](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/browser/encoding.ts#L17)
 
 ___
 
@@ -146,4 +146,4 @@ String with hex encoding
 
 #### Defined in
 
-[browser/encoding.ts:36](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/browser/encoding.ts#L36)
+[browser/encoding.ts:36](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/browser/encoding.ts#L36)

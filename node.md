@@ -83,7 +83,7 @@ Re-exports: [hmacHash](../wiki/node.default#hmachash)
 
 #### Defined in
 
-[node/crypto/types.ts:14](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/node/crypto/types.ts#L14)
+[node/crypto/types.ts:14](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/node/crypto/types.ts#L14)
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[node/crypto/types.ts:1](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/node/crypto/types.ts#L1)
+[node/crypto/types.ts:1](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/node/crypto/types.ts#L1)
 
 ## Functions
 
@@ -118,4 +118,4 @@ Response
 
 #### Defined in
 
-[node/fetch.ts:27](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/node/fetch.ts#L27)
+[node/fetch.ts:27](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/node/fetch.ts#L27)
