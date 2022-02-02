@@ -104,7 +104,7 @@ cases where another process or server handles the request, or for batch processi
 
 #### Defined in
 
-[http.ts:138](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L138)
+[http.ts:138](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L138)
 
 ___
 
@@ -121,7 +121,7 @@ The members of a DAV binding have already been enumerated in a preceding part of
 
 #### Defined in
 
-[http.ts:224](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L224)
+[http.ts:224](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L224)
 
 ___
 
@@ -143,7 +143,7 @@ fix, but requires a fix by the web server or the proxies you are trying to get a
 
 #### Defined in
 
-[http.ts:896](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L896)
+[http.ts:895](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L895)
 
 ___
 
@@ -164,7 +164,7 @@ or deceptive request routing).
 
 #### Defined in
 
-[http.ts:422](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L422)
+[http.ts:421](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L421)
 
 ___
 
@@ -186,7 +186,7 @@ version control conflict.
 
 #### Defined in
 
-[http.ts:579](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L579)
+[http.ts:578](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L578)
 
 ___
 
@@ -208,7 +208,7 @@ request and receive a `100 Continue` status code in response before sending the 
 
 #### Defined in
 
-[http.ts:48](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L48)
+[http.ts:48](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L48)
 
 ___
 
@@ -231,7 +231,7 @@ The common use case of this status code is as the result of a
 
 #### Defined in
 
-[http.ts:122](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L122)
+[http.ts:122](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L122)
 
 ___
 
@@ -249,7 +249,7 @@ start preloading resources while the server is still preparing a response.
 
 #### Defined in
 
-[http.ts:89](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L89)
+[http.ts:89](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L89)
 
 ___
 
@@ -269,7 +269,7 @@ See the [`Expect`](/en-US/docs/Web/HTTP/Headers/Expect) header for more details.
 
 #### Defined in
 
-[http.ts:699](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L699)
+[http.ts:698](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L698)
 
 ___
 
@@ -285,7 +285,7 @@ The request failed due to failure of a previous request.
 
 #### Defined in
 
-[http.ts:753](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L753)
+[http.ts:752](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L752)
 
 ___
 
@@ -306,7 +306,7 @@ forbidden and tied to the application logic, such as insufficient rights to a re
 
 #### Defined in
 
-[http.ts:476](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L476)
+[http.ts:475](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L475)
 
 ___
 
@@ -340,7 +340,7 @@ resource but a confirmation message such as: 'you successfully uploaded XYZ'.
 
 #### Defined in
 
-[http.ts:297](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L297)
+[http.ts:296](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L296)
 
 ___
 
@@ -362,7 +362,7 @@ fix, but requires a fix by the web server or the proxies you are trying to get a
 
 #### Defined in
 
-[http.ts:931](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L931)
+[http.ts:930](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L930)
 
 ___
 
@@ -385,7 +385,7 @@ If you don't know whether this condition is temporary or permanent, a
 
 #### Defined in
 
-[http.ts:595](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L595)
+[http.ts:594](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L594)
 
 ___
 
@@ -402,7 +402,7 @@ code indicates that the HTTP version used in the request is not supported by the
 
 #### Defined in
 
-[http.ts:941](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L941)
+[http.ts:940](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L940)
 
 ___
 
@@ -419,7 +419,7 @@ representation of the result of one or more instance-manipulations applied to th
 
 #### Defined in
 
-[http.ts:234](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L234)
+[http.ts:234](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L234)
 
 ___
 
@@ -440,7 +440,7 @@ Some websites use this response for requests they do not wish to handle, such as
 
 #### Defined in
 
-[http.ts:713](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L713)
+[http.ts:712](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L712)
 
 ___
 
@@ -461,7 +461,7 @@ representation needed to successfully complete the request.
 
 #### Defined in
 
-[http.ts:971](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L971)
+[http.ts:970](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L970)
 
 ___
 
@@ -484,7 +484,7 @@ from happening again in the future.
 
 #### Defined in
 
-[http.ts:842](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L842)
+[http.ts:841](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L841)
 
 ___
 
@@ -507,7 +507,7 @@ from happening again in the future.
 
 #### Defined in
 
-[http.ts:858](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L858)
+[http.ts:857](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L857)
 
 ___
 
@@ -530,7 +530,7 @@ current chunk in hexadecimal format. See
 
 #### Defined in
 
-[http.ts:611](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L611)
+[http.ts:610](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L610)
 
 ___
 
@@ -546,7 +546,7 @@ The resource that is being accessed is locked.
 
 #### Defined in
 
-[http.ts:744](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L744)
+[http.ts:743](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L743)
 
 ___
 
@@ -567,7 +567,7 @@ operation failed.
 
 #### Defined in
 
-[http.ts:985](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L985)
+[http.ts:984](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L984)
 
 ___
 
@@ -588,7 +588,7 @@ field must contain a list of methods that the target resource currently supports
 
 #### Defined in
 
-[http.ts:505](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L505)
+[http.ts:504](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L504)
 
 ___
 
@@ -604,7 +604,7 @@ and authority that are included in the request URI.
 
 #### Defined in
 
-[http.ts:722](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L722)
+[http.ts:721](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L721)
 
 ___
 
@@ -615,24 +615,23 @@ ___
 ## 301 Moved Permanently
 
 The HyperText Transfer Protocol (HTTP) **`301 Moved Permanently`** redirect status response
-code indicates that the resource requested has been definitively moved to the URL given by
-the [`Location`](/en-US/docs/Web/HTTP/Headers/Location) headers. A browser redirects to this
-page and search engines update their links to the resource (in 'SEO-speak', it is said that
-the 'link-juice' is sent to the new URL).
+code indicates that the requested resource has been definitively moved to the URL given by
+the [`Location`](/en-US/docs/Web/HTTP/Headers/Location) headers. A browser redirects to the
+new URL and search engines update their links to the resource.
 
-Even if the specification requires the method (and the body) not to be altered when the
-redirection is performed, not all user-agents align with it - you can still find this type
-of bugged software out there. It is therefore recommended to use the `301` code only as a
-response for [`GET`](/en-US/docs/Web/HTTP/Methods/GET) or
-[`HEAD`](/en-US/docs/Web/HTTP/Methods/HEAD) methods and to use the [`308 Permanent
-Redirect`](/en-US/docs/Web/HTTP/Status/308) for [`POST`](/en-US/docs/Web/HTTP/Methods/POST)
-methods instead, as the method change is explicitly prohibited with this status.
+**Note:** Although the [specification](#specifications) requires the method and the body to
+remain unchanged when the redirection is performed, not all user-agents meet this
+requirement. Use the `301` code only as a response for
+[`GET`](/en-US/docs/Web/HTTP/Methods/GET) or [`HEAD`](/en-US/docs/Web/HTTP/Methods/HEAD)
+methods and use the [`308 Permanent Redirect`](/en-US/docs/Web/HTTP/Status/308) for
+[`POST`](/en-US/docs/Web/HTTP/Methods/POST) methods instead, as the method change is
+explicitly prohibited with this status.
 
 **`see`** [https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301)
 
 #### Defined in
 
-[http.ts:270](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L270)
+[http.ts:269](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L269)
 
 ___
 
@@ -649,7 +648,7 @@ response codes, depending on how many sub-requests were made.
 
 #### Defined in
 
-[http.ts:214](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L214)
+[http.ts:214](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L214)
 
 ___
 
@@ -671,7 +670,7 @@ If the server has a preferred choice, it should generate a
 
 #### Defined in
 
-[http.ts:249](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L249)
+[http.ts:249](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L249)
 
 ___
 
@@ -695,7 +694,7 @@ often identify clients who have not done so using their Media Access Control (MA
 
 #### Defined in
 
-[http.ts:1018](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L1018)
+[http.ts:1017](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L1017)
 
 ___
 
@@ -720,7 +719,7 @@ header is included in such a response).
 
 #### Defined in
 
-[http.ts:173](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L173)
+[http.ts:173](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L173)
 
 ___
 
@@ -744,7 +743,7 @@ the additional advantage of being applicable to responses with any status code.
 
 #### Defined in
 
-[http.ts:155](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L155)
+[http.ts:155](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L155)
 
 ___
 
@@ -774,7 +773,7 @@ the available representations of the resources, allowing the user to choose amon
 
 #### Defined in
 
-[http.ts:528](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L528)
+[http.ts:527](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L527)
 
 ___
 
@@ -797,7 +796,7 @@ described extensions are not supported for the request, then the server responds
 
 #### Defined in
 
-[http.ts:1001](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L1001)
+[http.ts:1000](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L1000)
 
 ___
 
@@ -819,7 +818,7 @@ temporary or permanent. If a resource is permanently removed, use the
 
 #### Defined in
 
-[http.ts:491](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L491)
+[http.ts:490](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L490)
 
 ___
 
@@ -849,7 +848,7 @@ appropriate response is [`405 Method Not Allowed`](/en-US/docs/Web/HTTP/Status/4
 
 #### Defined in
 
-[http.ts:881](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L881)
+[http.ts:880](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L880)
 
 ___
 
@@ -861,10 +860,10 @@ ___
 
 The HTTP **`304 Not Modified`** client redirection response code indicates that there is no
 need to retransmit the requested resources. It is an implicit redirection to a cached
-resource. This happens when the request method is [safe](/en-US/docs/Glossary/Safe/HTTP),
-like a [`GET`](/en-US/docs/Web/HTTP/Methods/GET) or a
-[`HEAD`](/en-US/docs/Web/HTTP/Methods/HEAD) request, or when the request is conditional and
-uses a [`If-None-Match`](/en-US/docs/Web/HTTP/Headers/If-None-Match) or a
+resource. This happens when the request method is a [safe](/en-US/docs/Glossary/Safe/HTTP)
+method, such as [`GET`](/en-US/docs/Web/HTTP/Methods/GET) or
+[`HEAD`](/en-US/docs/Web/HTTP/Methods/HEAD), or when the request is conditional and uses an
+[`If-None-Match`](/en-US/docs/Web/HTTP/Headers/If-None-Match) or an
 [`If-Modified-Since`](/en-US/docs/Web/HTTP/Headers/If-Modified-Since) header.
 
 The equivalent [`200`](/en-US/docs/Web/HTTP/Status/200) `OK` response would have included
@@ -881,7 +880,7 @@ cache is visible to developers.
 
 #### Defined in
 
-[http.ts:336](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L336)
+[http.ts:335](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L335)
 
 ___
 
@@ -905,7 +904,7 @@ The successful result of a [`PUT`](/en-US/docs/Web/HTTP/Methods/PUT) or a
 
 #### Defined in
 
-[http.ts:106](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L106)
+[http.ts:106](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L106)
 
 ___
 
@@ -933,7 +932,7 @@ and each fragment covers one range, with
 
 #### Defined in
 
-[http.ts:204](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L204)
+[http.ts:204](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L204)
 
 ___
 
@@ -951,7 +950,7 @@ is larger than limits defined by server; the server might close the connection o
 
 #### Defined in
 
-[http.ts:638](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L638)
+[http.ts:637](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L637)
 
 ___
 
@@ -978,7 +977,7 @@ different contexts.
 
 #### Defined in
 
-[http.ts:462](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L462)
+[http.ts:461](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L461)
 
 ___
 
@@ -1008,7 +1007,7 @@ Drive documentation.)
 
 #### Defined in
 
-[http.ts:408](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L408)
+[http.ts:407](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L407)
 
 ___
 
@@ -1031,7 +1030,7 @@ and this error response is sent back.
 
 #### Defined in
 
-[http.ts:627](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L627)
+[http.ts:626](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L626)
 
 ___
 
@@ -1054,7 +1053,7 @@ When a precondition header is **not matching** the server side state, the respon
 
 #### Defined in
 
-[http.ts:783](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L783)
+[http.ts:782](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L782)
 
 ___
 
@@ -1076,7 +1075,7 @@ This prevents the client from timing out and assuming the request was lost.
 
 #### Defined in
 
-[http.ts:78](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L78)
+[http.ts:78](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L78)
 
 ___
 
@@ -1099,7 +1098,7 @@ information on how to authorize correctly.
 
 #### Defined in
 
-[http.ts:544](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L544)
+[http.ts:543](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L543)
 
 ___
 
@@ -1127,7 +1126,7 @@ will be considered as non-resumable) or ask for the whole document again.
 
 #### Defined in
 
-[http.ts:686](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L686)
+[http.ts:685](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L685)
 
 ___
 
@@ -1153,7 +1152,7 @@ Servers will often produce this status if:
 
 #### Defined in
 
-[http.ts:815](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L815)
+[http.ts:814](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L814)
 
 ___
 
@@ -1180,7 +1179,7 @@ HTTP pre-connection mechanisms to speed up surfing.
 
 #### Defined in
 
-[http.ts:564](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L564)
+[http.ts:563](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L563)
 
 ___
 
@@ -1197,7 +1196,7 @@ view, so for example to clear the content of a form, reset a canvas state, or to
 
 #### Defined in
 
-[http.ts:183](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L183)
+[http.ts:183](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L183)
 
 ___
 
@@ -1218,7 +1217,7 @@ is always [`GET`](/en-US/docs/Web/HTTP/Methods/GET).
 
 #### Defined in
 
-[http.ts:311](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L311)
+[http.ts:310](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L310)
 
 ___
 
@@ -1245,7 +1244,7 @@ Caching-related headers that are sent along with this response should be taken c
 
 #### Defined in
 
-[http.ts:916](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L916)
+[http.ts:915](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L915)
 
 ___
 
@@ -1263,7 +1262,7 @@ Originally meant "Subsequent requests should use the specified proxy".
 
 #### Defined in
 
-[http.ts:360](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L360)
+[http.ts:359](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L359)
 
 ___
 
@@ -1273,19 +1272,19 @@ ___
 
 ## 101 Switching Protocols
 
-The HTTP **`101 Switching Protocols`** response code indicates the protocol the server is
-switching to as requested by a client which sent the message including the
-[`Upgrade`](/en-US/docs/Web/HTTP/Headers/Upgrade) request header.
+The HTTP **`101 Switching Protocols`** response code indicates a protocol to which the
+server switches. The protocol is specified in the
+[`Upgrade`](/en-US/docs/Web/HTTP/Headers/Upgrade) request header received from a client.
 
 The server includes in this response an [`Upgrade`](/en-US/docs/Web/HTTP/Headers/Upgrade)
-response header to indicate the protocol it switched to. The process is described in detail
-in the article [Protocol upgrade mechanism](/en-US/docs/Web/HTTP/Protocol_upgrade_mechanism).
+response header to indicate the protocol it switched to. The process is described in the
+following article: [Protocol upgrade mechanism](/en-US/docs/Web/HTTP/Protocol_upgrade_mechanism).
 
 **`see`** [https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/101](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/101)
 
 #### Defined in
 
-[http.ts:63](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L63)
+[http.ts:63](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L63)
 
 ___
 
@@ -1317,7 +1316,7 @@ requests, their behavior is identical.
 
 #### Defined in
 
-[http.ts:385](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L385)
+[http.ts:384](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L384)
 
 ___
 
@@ -1337,7 +1336,7 @@ response indicating how long to wait before making a new request.
 
 #### Defined in
 
-[http.ts:796](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L796)
+[http.ts:795](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L795)
 
 ___
 
@@ -1356,7 +1355,7 @@ There are a few rare conditions when this might occur:
 
 #### Defined in
 
-[http.ts:650](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L650)
+[http.ts:649](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L649)
 
 ___
 
@@ -1383,7 +1382,7 @@ access to the resource.
 
 #### Defined in
 
-[http.ts:442](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L442)
+[http.ts:441](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L441)
 
 ___
 
@@ -1401,7 +1400,7 @@ legal reasons, such as a web page for which a legal action has been issued.
 
 #### Defined in
 
-[http.ts:826](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L826)
+[http.ts:825](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L825)
 
 ___
 
@@ -1421,7 +1420,7 @@ of the request entity is correct, but it was unable to process the contained ins
 
 #### Defined in
 
-[http.ts:735](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L735)
+[http.ts:734](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L734)
 
 ___
 
@@ -1443,7 +1442,7 @@ inspecting the data directly.
 
 #### Defined in
 
-[http.ts:665](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L665)
+[http.ts:664](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L664)
 
 ___
 
@@ -1464,7 +1463,7 @@ response to indicate the required protocol(s).
 
 #### Defined in
 
-[http.ts:767](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L767)
+[http.ts:766](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L766)
 
 ___
 
@@ -1486,7 +1485,7 @@ with this status code, primarily for security reasons.
 
 #### Defined in
 
-[http.ts:350](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L350)
+[http.ts:349](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L349)
 
 ___
 
@@ -1509,4 +1508,4 @@ is not a proper negotiation endpoint.
 
 #### Defined in
 
-[http.ts:957](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L957)
+[http.ts:956](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L956)

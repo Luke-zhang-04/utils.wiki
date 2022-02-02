@@ -48,6 +48,7 @@ Utility functions
 - [cycle](../wiki/index.default#cycle)
 - [dropWhile](../wiki/index.default#dropwhile)
 - [enumerate](../wiki/index.default#enumerate)
+- [escapeRegex](../wiki/index.default#escaperegex)
 - [filter](../wiki/index.default#filter)
 - [filterMap](../wiki/index.default#filtermap)
 - [floor](../wiki/index.default#floor)
@@ -67,9 +68,11 @@ Utility functions
 - [objectEntries](../wiki/index.default#objectentries)
 - [omit](../wiki/index.default#omit)
 - [pick](../wiki/index.default#pick)
+- [pickAll](../wiki/index.default#pickall)
 - [reduce](../wiki/index.default#reduce)
 - [repeat](../wiki/index.default#repeat)
 - [round](../wiki/index.default#round)
+- [runIfDefined](../wiki/index.default#runifdefined)
 - [shuffle](../wiki/index.default#shuffle)
 - [takeWhile](../wiki/index.default#takewhile)
 - [toTitleCase](../wiki/index.default#totitlecase)
@@ -128,7 +131,7 @@ Extracts the value of an iterable
 
 #### Defined in
 
-[types.ts:28](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/types.ts#L28)
+[types.ts:28](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/types.ts#L28)
 
 ___
 
@@ -153,7 +156,7 @@ const myVar: MaybePromise<number> = Promise.resolve(3)
 
 #### Defined in
 
-[types.ts:45](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/types.ts#L45)
+[types.ts:45](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/types.ts#L45)
 
 ___
 
@@ -178,7 +181,7 @@ type MyTuple = Tuple<string, 3> // [string, string, string]
 
 #### Defined in
 
-[types.ts:13](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/types.ts#L13)
+[types.ts:13](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/types.ts#L13)
 
 ## Variables
 
@@ -331,7 +334,7 @@ completed. Responses are grouped in five classes:
 
 #### Defined in
 
-[http.ts:1035](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/http.ts#L1035)
+[http.ts:1034](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/http.ts#L1034)
 
 ## Functions
 
@@ -376,7 +379,7 @@ Array.from(accumulate([1, 2, 3, 4, 5], "*") // [1, 2, 6, 24, 120]
 
 #### Defined in
 
-[itertools.ts:129](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L129)
+[itertools.ts:129](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L129)
 
 ___
 
@@ -414,7 +417,7 @@ Array of each chunk in the form of arrays
 
 #### Defined in
 
-[array.ts:32](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/array.ts#L32)
+[array.ts:32](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/array.ts#L32)
 
 ___
 
@@ -446,7 +449,7 @@ Gcd of first and second
 
 #### Defined in
 
-[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/math.ts#L23)
+[math.ts:23](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/math.ts#L23)
 
 ___
 
@@ -478,7 +481,7 @@ String with first letter capitalized
 
 #### Defined in
 
-[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/string.ts#L23)
+[string.ts:23](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/string.ts#L23)
 
 ___
 
@@ -511,7 +514,7 @@ Ceiled number
 
 #### Defined in
 
-[math.ts:170](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/math.ts#L170)
+[math.ts:170](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/math.ts#L170)
 
 ___
 
@@ -567,7 +570,7 @@ Generator of the chained iterables
 
 #### Defined in
 
-[itertools.ts:93](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L93)
+[itertools.ts:93](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L93)
 
 ___
 
@@ -608,7 +611,7 @@ Array.from(compress([1, 2, 3, 4, 5, 6], [true, false, true, false])) // [1, 3]
 
 #### Defined in
 
-[itertools.ts:286](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L286)
+[itertools.ts:286](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L286)
 
 ___
 
@@ -649,7 +652,7 @@ Number of counted items
 
 #### Defined in
 
-[array.ts:60](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/array.ts#L60)
+[array.ts:60](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/array.ts#L60)
 
 ___
 
@@ -691,7 +694,7 @@ Generator of the elements of `iterable`
 
 #### Defined in
 
-[itertools.ts:220](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L220)
+[itertools.ts:220](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L220)
 
 ___
 
@@ -737,7 +740,7 @@ Generator of each item after the predicate is fulfulled
 
 #### Defined in
 
-[itertools.ts:318](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L318)
+[itertools.ts:318](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L318)
 
 ___
 
@@ -779,7 +782,41 @@ Iterable with a tuple containing the index and value of the iterable item
 
 #### Defined in
 
-[itertools.ts:384](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L384)
+[itertools.ts:384](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L384)
+
+___
+
+### escapeRegex
+
+▸ `Const` **escapeRegex**(`str`): `string`
+
+Escapes string for use in regular expressions
+
+**`example`**
+
+```ts
+const string = "**string**"
+
+new RegExp(string) // Uncaught SyntaxError: Invalid regular expression: /**string**​/: Nothing to repeat
+
+new RegExp(escapeRegex(string)) // OK
+```
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `str` | `string` | String to escape regex characters |
+
+#### Returns
+
+`string`
+
+String with values escaped for regex
+
+#### Defined in
+
+[regex.ts:27](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/regex.ts#L27)
 
 ___
 
@@ -820,7 +857,7 @@ Generator of each item that isn't filtered and within the limit
 
 #### Defined in
 
-[itertools.ts:407](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L407)
+[itertools.ts:407](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L407)
 
 ___
 
@@ -868,7 +905,7 @@ Array of each item that goes through callbackFn
 
 #### Defined in
 
-[array.ts:116](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/array.ts#L116)
+[array.ts:116](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/array.ts#L116)
 
 ___
 
@@ -901,7 +938,7 @@ Floored number
 
 #### Defined in
 
-[math.ts:152](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/math.ts#L152)
+[math.ts:152](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/math.ts#L152)
 
 ___
 
@@ -932,7 +969,7 @@ The gcd of all the numbers
 
 #### Defined in
 
-[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/math.ts#L44)
+[math.ts:44](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/math.ts#L44)
 
 ___
 
@@ -964,7 +1001,7 @@ Generator of each prime number
 
 #### Defined in
 
-[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/math.ts#L87)
+[math.ts:87](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/math.ts#L87)
 
 ___
 
@@ -1000,7 +1037,7 @@ Generator of evenly spaced values `step` apart starting with number `start`
 
 #### Defined in
 
-[itertools.ts:256](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L256)
+[itertools.ts:256](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L256)
 
 ___
 
@@ -1045,7 +1082,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/try.ts#L71)
 
 ▸ `Const` **inlineTry**<`T`\>(`func`, `shouldKeepError?`): `T` \| `Error`
 
@@ -1086,7 +1123,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/try.ts#L71)
+[try.ts:71](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/try.ts#L71)
 
 ___
 
@@ -1133,7 +1170,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/try.ts#L152)
 
 ▸ `Const` **inlineTryPromise**<`T`\>(`func`, `shouldKeepError?`): `Promise`<`Error` \| `T`\>
 
@@ -1176,7 +1213,7 @@ Return value of func. If an error is thrown, return it if `shouldKeepError` is t
 
 #### Defined in
 
-[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/try.ts#L152)
+[try.ts:152](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/try.ts#L152)
 
 ___
 
@@ -1207,7 +1244,7 @@ If val1 is deeply equal to val2
 
 #### Defined in
 
-[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/deepEqual.ts#L28)
+[deepEqual.ts:28](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/deepEqual.ts#L28)
 
 ___
 
@@ -1234,7 +1271,7 @@ If arr1 is deeply equal to arr2
 
 #### Defined in
 
-[deepEqual.ts:113](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/deepEqual.ts#L113)
+[deepEqual.ts:113](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/deepEqual.ts#L113)
 
 ___
 
@@ -1261,7 +1298,7 @@ If obj1 is deeply equal to obj2
 
 #### Defined in
 
-[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/deepEqual.ts#L69)
+[deepEqual.ts:69](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/deepEqual.ts#L69)
 
 ___
 
@@ -1301,7 +1338,7 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:62](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/typeGuards.ts#L62)
+[typeGuards.ts:62](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/typeGuards.ts#L62)
 
 ___
 
@@ -1347,7 +1384,7 @@ If object is error-like
 
 #### Defined in
 
-[typeGuards.ts:37](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/typeGuards.ts#L37)
+[typeGuards.ts:37](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/typeGuards.ts#L37)
 
 ___
 
@@ -1379,7 +1416,7 @@ If `num` is prime or not
 
 #### Defined in
 
-[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/math.ts#L61)
+[math.ts:61](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/math.ts#L61)
 
 ___
 
@@ -1418,7 +1455,7 @@ Generator of each element of iterable
 
 #### Defined in
 
-[itertools.ts:529](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L529)
+[itertools.ts:529](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L529)
 
 ▸ **islice**<`T`\>(`iterable`, `end`): `Generator`<`T`, `void`, `void`\>
 
@@ -1457,7 +1494,7 @@ Generator of the elements from `iterable` sliced from 0 to `end`
 
 #### Defined in
 
-[itertools.ts:550](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L550)
+[itertools.ts:550](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L550)
 
 ▸ **islice**<`T`\>(`iterable`, `start`, `end`): `Generator`<`T`, `void`, `void`\>
 
@@ -1499,7 +1536,7 @@ Generator of the elements from `iterable` sliced from 0 to `end`
 
 #### Defined in
 
-[itertools.ts:574](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L574)
+[itertools.ts:574](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L574)
 
 ▸ **islice**<`T`\>(`iterable`, `start`, `end`, `step`): `Generator`<`T`, `void`, `void`\>
 
@@ -1543,7 +1580,7 @@ Generator of the elements from `iterable` sliced from 0 to `end`
 
 #### Defined in
 
-[itertools.ts:604](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L604)
+[itertools.ts:604](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L604)
 
 ___
 
@@ -1584,7 +1621,7 @@ Generator of each item, passed through the `transformer` function
 
 #### Defined in
 
-[itertools.ts:448](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L448)
+[itertools.ts:448](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L448)
 
 ___
 
@@ -1620,7 +1657,7 @@ Generator producing the key and value of each item
 
 #### Defined in
 
-[object.ts:81](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/object.ts#L81)
+[object.ts:109](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/object.ts#L109)
 
 ___
 
@@ -1658,7 +1695,7 @@ Object from omitted values
 
 #### Defined in
 
-[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/object.ts#L54)
+[object.ts:82](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/object.ts#L82)
 
 ___
 
@@ -1696,7 +1733,45 @@ Object from picked values
 
 #### Defined in
 
-[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/object.ts#L24)
+[object.ts:24](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/object.ts#L24)
+
+___
+
+### pickAll
+
+▸ `Const` **pickAll**<`T`, `K`\>(`obj`, ...`keys`): `Pick`<`T`, `K`[`number`]\>
+
+Picks values from an object and creates a new object, and picks undefined properties as well
+
+**`example`**
+
+```ts
+pick({a: 1, b: 2, c: 3}, "a", "b") // {a: 1, b: 2, d: undefined}
+```
+
+#### Type parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `T` | extends `Object` | Type of the object to pick items from |
+| `K` | extends keyof `T`[] | Type of the keys used to pick out items |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `obj` | `T` | Object to pick keys from |
+| `...keys` | `K` | Keys to pick |
+
+#### Returns
+
+`Pick`<`T`, `K`[`number`]\>
+
+Object from picked values
+
+#### Defined in
+
+[object.ts:54](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/object.ts#L54)
 
 ___
 
@@ -1742,7 +1817,7 @@ Generator of each item, passed through the `transformer` function
 
 #### Defined in
 
-[itertools.ts:481](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L481)
+[itertools.ts:481](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L481)
 
 ___
 
@@ -1784,7 +1859,7 @@ Generator of `item` until `times` is reached
 
 #### Defined in
 
-[itertools.ts:191](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L191)
+[itertools.ts:191](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L191)
 
 ___
 
@@ -1817,7 +1892,53 @@ Rounded number
 
 #### Defined in
 
-[math.ts:134](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/math.ts#L134)
+[math.ts:134](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/math.ts#L134)
+
+___
+
+### runIfDefined
+
+▸ `Const` **runIfDefined**<`T`, `R`\>(`value`, `func`): `undefined` \| `R`
+
+Passes `value` into `func` if defined, otherwise skips it
+
+**`example`**
+
+```ts
+let myValue: string | undefined = undefined
+
+runIfDefined(myValue, myFunc) // No-op
+// Same as
+// myValue === undefined ? undefined : myFunc(myValue)
+
+myValue = "string"
+
+runIfDefined(myValue, myFunc) // Runs myFunc with myValue
+```
+
+#### Type parameters
+
+| Name | Description |
+| :------ | :------ |
+| `T` | Parameter type |
+| `R` | Function return type |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `value` | `undefined` \| `T` | Value to pass into function |
+| `func` | (`param`: `T`) => `R` | Function to call if value is defined |
+
+#### Returns
+
+`undefined` \| `R`
+
+Undefined if `value` is undefined, else function result
+
+#### Defined in
+
+[functions.ts:32](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/functions.ts#L32)
 
 ___
 
@@ -1848,7 +1969,7 @@ Reference to array
 
 #### Defined in
 
-[array.ts:140](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/array.ts#L140)
+[array.ts:140](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/array.ts#L140)
 
 ___
 
@@ -1890,7 +2011,7 @@ Generator of each item until `predicate` returns `false`
 
 #### Defined in
 
-[itertools.ts:353](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L353)
+[itertools.ts:353](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L353)
 
 ___
 
@@ -1922,7 +2043,7 @@ String in title case
 
 #### Defined in
 
-[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/string.ts#L40)
+[string.ts:40](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/string.ts#L40)
 
 ___
 
@@ -1955,7 +2076,7 @@ Truncated number
 
 #### Defined in
 
-[math.ts:188](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/math.ts#L188)
+[math.ts:188](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/math.ts#L188)
 
 ___
 
@@ -2005,4 +2126,4 @@ Generator of the n'th element of each iterable, such that `n < length of smalles
 
 #### Defined in
 
-[itertools.ts:47](https://github.com/Luke-zhang-04/utils/blob/6e5e473/src/itertools.ts#L47)
+[itertools.ts:47](https://github.com/Luke-zhang-04/utils/blob/a76300d/src/itertools.ts#L47)
