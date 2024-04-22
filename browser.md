@@ -1,13 +1,5 @@
 # Module: browser
 
-Utility functions the web
-
-**`license`** 0BSD
-
-**`author`** Luke Zhang (https://luke-zhang-04.github.io)
-
-**`file`** exports All items directly into one namespace, plus a default export
-
 ## Table of contents
 
 ### Namespaces
@@ -26,7 +18,7 @@ Utility functions the web
 
 ### fetchWithTimeout
 
-▸ `Const` **fetchWithTimeout**(`resource`, `__namedParameters?`): `Promise`<`Response`\>
+▸ **fetchWithTimeout**(`resource`, `«destructured»?`): `Promise`\<`Response`\>
 
 Fetch API with timeout
 
@@ -35,23 +27,23 @@ Fetch API with timeout
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `resource` | `RequestInfo` | Resource to fetch |
-| `__namedParameters` | `FetchOptions` | - |
+| `«destructured»` | `FetchOptions` | - |
 
 #### Returns
 
-`Promise`<`Response`\>
+`Promise`\<`Response`\>
 
 Response
 
 #### Defined in
 
-[browser/fetch.ts:24](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/browser/fetch.ts#L24)
+[browser/fetch.ts:20](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/browser/fetch.ts#L20)
 
 ___
 
 ### hash
 
-▸ `Const` **hash**(`data`, `algo?`, `enc?`): `Promise`<`string`\>
+▸ **hash**(`data`, `algo?`, `enc?`): `Promise`\<`string`\>
 
 Hashes data with a SHA algorithm
 
@@ -61,23 +53,23 @@ Hashes data with a SHA algorithm
 | :------ | :------ | :------ | :------ |
 | `data` | `string` | `undefined` | Data to hash |
 | `algo` | ``"SHA-1"`` \| ``"SHA-256"`` \| ``"SHA-384"`` \| ``"SHA-512"`` | `"SHA-256"` | Hash algorithm. The only available algorithms are those provided by the `SubtleCrypto` API |
-| `enc` | ``"base64"`` \| ``"hex"`` | `"hex"` | Hash digest encoding types. Only hex and base64 are supported |
+| `enc` | ``"hex"`` \| ``"base64"`` | `"hex"` | Hash digest encoding types. Only hex and base64 are supported |
 
 #### Returns
 
-`Promise`<`string`\>
+`Promise`\<`string`\>
 
 String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:23](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/browser/crypto.ts#L23)
+[browser/crypto.ts:22](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/browser/crypto.ts#L22)
 
 ___
 
 ### hmacHash
 
-▸ `Const` **hmacHash**(`data`, `secret`, `algo?`, `enc?`): `Promise`<`string`\>
+▸ **hmacHash**(`data`, `secret`, `algo?`, `enc?`): `Promise`\<`string`\>
 
 Salts and hashes data with HMAC and a SHA algorithm
 
@@ -88,23 +80,23 @@ Salts and hashes data with HMAC and a SHA algorithm
 | `data` | `string` | `undefined` | Data to hash |
 | `secret` | `string` | `undefined` | Secret to salt the data with |
 | `algo` | ``"SHA-1"`` \| ``"SHA-256"`` \| ``"SHA-384"`` \| ``"SHA-512"`` | `"SHA-256"` | Hash algorithm. The only available algorithms are those provided by the `SubtleCrypto` API |
-| `enc` | ``"base64"`` \| ``"hex"`` | `"hex"` | Hash digest encoding types. Only hex and base64 are supported |
+| `enc` | ``"hex"`` \| ``"base64"`` | `"hex"` | Hash digest encoding types. Only hex and base64 are supported |
 
 #### Returns
 
-`Promise`<`string`\>
+`Promise`\<`string`\>
 
 String of hashed data
 
 #### Defined in
 
-[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/browser/crypto.ts#L48)
+[browser/crypto.ts:48](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/browser/crypto.ts#L48)
 
 ___
 
 ### toBase64
 
-▸ `Const` **toBase64**(`bytes`): `string`
+▸ **toBase64**(`bytes`): `string`
 
 Converts a byte array to a base64 string
 
@@ -112,7 +104,7 @@ Converts a byte array to a base64 string
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `bytes` | `Uint8Array` \| `Uint8ClampedArray` \| `Uint16Array` \| `Uint32Array` \| `Int8Array` \| `Int16Array` \| `Int32Array` \| `Float32Array` \| `Float64Array` | Converts byte array to a base64 string |
+| `bytes` | `Int8Array` \| `Int16Array` \| `Int32Array` \| `Uint8Array` \| `Uint16Array` \| `Uint32Array` \| `Uint8ClampedArray` \| `Float32Array` \| `Float64Array` | Converts byte array to a base64 string |
 
 #### Returns
 
@@ -122,13 +114,13 @@ String with base64 encoding, not URL safe
 
 #### Defined in
 
-[browser/encoding.ts:17](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/browser/encoding.ts#L17)
+[browser/encoding.ts:15](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/browser/encoding.ts#L15)
 
 ___
 
 ### toHex
 
-▸ `Const` **toHex**(`bytes`): `string`
+▸ **toHex**(`bytes`): `string`
 
 Converts a byte array to a hex string
 
@@ -136,7 +128,7 @@ Converts a byte array to a hex string
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `bytes` | `Uint8Array` \| `Uint8ClampedArray` \| `Uint16Array` \| `Uint32Array` \| `Int8Array` \| `Int16Array` \| `Int32Array` \| `Float32Array` \| `Float64Array` | Converts byte array to a hex string |
+| `bytes` | `Int8Array` \| `Int16Array` \| `Int32Array` \| `Uint8Array` \| `Uint16Array` \| `Uint32Array` \| `Uint8ClampedArray` \| `Float32Array` \| `Float64Array` | Converts byte array to a hex string |
 
 #### Returns
 
@@ -146,4 +138,4 @@ String with hex encoding
 
 #### Defined in
 
-[browser/encoding.ts:36](https://github.com/Luke-zhang-04/utils/blob/85b9407/src/browser/encoding.ts#L36)
+[browser/encoding.ts:34](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/browser/encoding.ts#L34)

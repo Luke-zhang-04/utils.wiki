@@ -11,5 +11,5 @@
 ### Namespaces
 
 - [default](../wiki/browser.default)
-- [default](../wiki/index.default)
-- [default](../wiki/node.default)
+- [default](../wiki/browser.default)
+- [default](../wiki/browser.default)
