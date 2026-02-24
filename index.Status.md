@@ -118,7 +118,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:196](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L196)
+[http.ts:196](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L196)
 
 ___
 
@@ -135,7 +135,7 @@ The members of a DAV binding have already been enumerated in a preceding part of
 
 #### Defined in
 
-[http.ts:299](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L299)
+[http.ts:299](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L299)
 
 ___
 
@@ -164,7 +164,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1130](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1130)
+[http.ts:1130](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1130)
 
 ___
 
@@ -191,7 +191,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:535](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L535)
+[http.ts:535](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L535)
 
 ___
 
@@ -219,7 +219,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:729](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L729)
+[http.ts:729](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L729)
 
 ___
 
@@ -246,7 +246,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:807](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L807)
+[http.ts:807](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L807)
 
 ___
 
@@ -274,7 +274,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:58](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L58)
+[http.ts:58](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L58)
 
 ___
 
@@ -304,7 +304,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:176](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L176)
+[http.ts:176](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L176)
 
 ___
 
@@ -353,7 +353,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:133](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L133)
+[http.ts:133](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L133)
 
 ___
 
@@ -379,7 +379,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:885](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L885)
+[http.ts:885](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L885)
 
 ___
 
@@ -395,7 +395,7 @@ The request failed due to failure of a previous request.
 
 #### Defined in
 
-[http.ts:948](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L948)
+[http.ts:948](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L948)
 
 ___
 
@@ -422,7 +422,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:602](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L602)
+[http.ts:602](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L602)
 
 ___
 
@@ -462,7 +462,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:384](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L384)
+[http.ts:384](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L384)
 
 ___
 
@@ -491,7 +491,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1175](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1175)
+[http.ts:1175](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1175)
 
 ___
 
@@ -520,7 +520,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:749](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L749)
+[http.ts:749](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L749)
 
 ___
 
@@ -543,7 +543,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1189](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1189)
+[http.ts:1189](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1189)
 
 ___
 
@@ -561,7 +561,7 @@ instance.
 
 #### Defined in
 
-[http.ts:310](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L310)
+[http.ts:310](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L310)
 
 ___
 
@@ -589,7 +589,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:904](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L904)
+[http.ts:904](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L904)
 
 ___
 
@@ -616,7 +616,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1227](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1227)
+[http.ts:1227](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1227)
 
 ___
 
@@ -645,7 +645,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1061](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1061)
+[http.ts:1061](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1061)
 
 ___
 
@@ -674,7 +674,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1081](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1081)
+[http.ts:1081](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1081)
 
 ___
 
@@ -703,7 +703,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:769](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L769)
+[http.ts:769](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L769)
 
 ___
 
@@ -719,7 +719,7 @@ The resource that is being accessed is locked.
 
 #### Defined in
 
-[http.ts:939](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L939)
+[http.ts:939](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L939)
 
 ___
 
@@ -746,7 +746,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1245](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1245)
+[http.ts:1245](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1245)
 
 ___
 
@@ -773,7 +773,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:639](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L639)
+[http.ts:639](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L639)
 
 ___
 
@@ -789,7 +789,7 @@ and authority that are included in the request URI.
 
 #### Defined in
 
-[http.ts:913](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L913)
+[http.ts:913](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L913)
 
 ___
 
@@ -822,7 +822,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:353](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L353)
+[http.ts:353](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L353)
 
 ___
 
@@ -839,7 +839,7 @@ response codes, depending on how many sub-requests were made.
 
 #### Defined in
 
-[http.ts:289](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L289)
+[http.ts:289](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L289)
 
 ___
 
@@ -867,7 +867,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:329](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L329)
+[http.ts:329](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L329)
 
 ___
 
@@ -898,7 +898,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1287](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1287)
+[http.ts:1287](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1287)
 
 ___
 
@@ -929,7 +929,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:239](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L239)
+[http.ts:239](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L239)
 
 ___
 
@@ -959,7 +959,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:217](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L217)
+[http.ts:217](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L217)
 
 ___
 
@@ -995,7 +995,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:666](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L666)
+[http.ts:666](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L666)
 
 ___
 
@@ -1024,7 +1024,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1265](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1265)
+[http.ts:1265](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1265)
 
 ___
 
@@ -1052,7 +1052,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:621](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L621)
+[http.ts:621](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L621)
 
 ___
 
@@ -1090,7 +1090,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1110](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1110)
+[http.ts:1110](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1110)
 
 ___
 
@@ -1133,7 +1133,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:437](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L437)
+[http.ts:437](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L437)
 
 ___
 
@@ -1164,7 +1164,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:155](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L155)
+[http.ts:155](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L155)
 
 ___
 
@@ -1198,7 +1198,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:279](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L279)
+[http.ts:279](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L279)
 
 ___
 
@@ -1232,7 +1232,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:584](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L584)
+[http.ts:584](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L584)
 
 ___
 
@@ -1268,7 +1268,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:517](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L517)
+[http.ts:517](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L517)
 
 ___
 
@@ -1297,7 +1297,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:789](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L789)
+[http.ts:789](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L789)
 
 ___
 
@@ -1326,7 +1326,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:986](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L986)
+[http.ts:986](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L986)
 
 ___
 
@@ -1348,7 +1348,7 @@ This prevents the client from timing out and assuming the request was lost.
 
 #### Defined in
 
-[http.ts:93](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L93)
+[http.ts:93](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L93)
 
 ___
 
@@ -1377,7 +1377,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:686](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L686)
+[http.ts:686](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L686)
 
 ___
 
@@ -1411,7 +1411,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:868](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L868)
+[http.ts:868](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L868)
 
 ___
 
@@ -1443,7 +1443,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1026](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1026)
+[http.ts:1026](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1026)
 
 ___
 
@@ -1476,7 +1476,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:710](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L710)
+[http.ts:710](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L710)
 
 ___
 
@@ -1500,7 +1500,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:254](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L254)
+[http.ts:254](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L254)
 
 ___
 
@@ -1528,7 +1528,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:403](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L403)
+[http.ts:403](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L403)
 
 ___
 
@@ -1562,7 +1562,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1155](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1155)
+[http.ts:1155](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1155)
 
 ___
 
@@ -1584,7 +1584,7 @@ HTTP/1.1
 
 #### Defined in
 
-[http.ts:461](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L461)
+[http.ts:461](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L461)
 
 ___
 
@@ -1613,7 +1613,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:78](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L78)
+[http.ts:78](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L78)
 
 ___
 
@@ -1651,7 +1651,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:490](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L490)
+[http.ts:490](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L490)
 
 ___
 
@@ -1677,7 +1677,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1003](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1003)
+[http.ts:1003](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1003)
 
 ___
 
@@ -1702,7 +1702,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:823](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L823)
+[http.ts:823](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L823)
 
 ___
 
@@ -1735,7 +1735,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:559](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L559)
+[http.ts:559](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L559)
 
 ___
 
@@ -1759,7 +1759,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1041](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1041)
+[http.ts:1041](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1041)
 
 ___
 
@@ -1785,7 +1785,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:930](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L930)
+[http.ts:930](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L930)
 
 ___
 
@@ -1814,7 +1814,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:843](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L843)
+[http.ts:843](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L843)
 
 ___
 
@@ -1841,7 +1841,7 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:966](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L966)
+[http.ts:966](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L966)
 
 ___
 
@@ -1867,7 +1867,7 @@ HTTP/1.1
 
 #### Defined in
 
-[http.ts:451](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L451)
+[http.ts:451](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L451)
 
 ___
 
@@ -1896,4 +1896,4 @@ under [CC-BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 
 #### Defined in
 
-[http.ts:1209](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1209)
+[http.ts:1209](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1209)

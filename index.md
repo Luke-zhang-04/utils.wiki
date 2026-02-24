@@ -73,6 +73,7 @@
 - [pick](../wiki/index#pick)
 - [pickAll](../wiki/index#pickall)
 - [randint](../wiki/index#randint)
+- [range](../wiki/index#range)
 - [reduce](../wiki/index#reduce)
 - [repeat](../wiki/index#repeat)
 - [round](../wiki/index#round)
@@ -142,7 +143,7 @@ Evaluates to `true` if all properties in `T` are optional, `false` otherwise
 
 #### Defined in
 
-[types.ts:49](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/types.ts#L49)
+[types.ts:49](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/types.ts#L49)
 
 ___
 
@@ -160,7 +161,7 @@ Evaluates to `true` if all properties in `T` are optional AND nullable, `false` 
 
 #### Defined in
 
-[types.ts:52](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/types.ts#L52)
+[types.ts:52](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/types.ts#L52)
 
 ___
 
@@ -178,7 +179,7 @@ Extracts the value of an iterable
 
 #### Defined in
 
-[types.ts:28](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/types.ts#L28)
+[types.ts:28](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/types.ts#L28)
 
 ___
 
@@ -203,7 +204,7 @@ const myVar: MaybePromise<number> = Promise.resolve(3)
 
 #### Defined in
 
-[types.ts:43](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/types.ts#L43)
+[types.ts:43](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/types.ts#L43)
 
 ___
 
@@ -221,7 +222,7 @@ Make all properties in `T` optional and nullable
 
 #### Defined in
 
-[types.ts:46](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/types.ts#L46)
+[types.ts:46](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/types.ts#L46)
 
 ___
 
@@ -246,7 +247,7 @@ type MyTuple = Tuple<string, 3> // [string, string, string]
 
 #### Defined in
 
-[types.ts:13](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/types.ts#L13)
+[types.ts:13](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/types.ts#L13)
 
 ## Variables
 
@@ -344,7 +345,7 @@ Documentation from the [MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/S
 
 #### Defined in
 
-[http.ts:3808](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L3808)
+[http.ts:3808](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L3808)
 
 ___
 
@@ -505,7 +506,7 @@ Documentation from the [MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/S
 
 #### Defined in
 
-[http.ts:1310](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/http.ts#L1310)
+[http.ts:1310](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/http.ts#L1310)
 
 ## Functions
 
@@ -550,7 +551,7 @@ Array.from(accumulate([1, 2, 3, 4, 5], "*") // [1, 2, 6, 24, 120]
 
 #### Defined in
 
-[itertools.ts:128](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L128)
+[itertools.ts:128](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L128)
 
 ___
 
@@ -588,7 +589,7 @@ arrayToChunks([1, 2, 3, 4, 5, 5], 2) // [[1, 2], [3, 4], [5, 6]]
 
 #### Defined in
 
-[array.ts:30](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/array.ts#L30)
+[array.ts:30](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/array.ts#L30)
 
 ___
 
@@ -620,7 +621,7 @@ baseGcd(128, 64) // 64
 
 #### Defined in
 
-[math.ts:21](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/math.ts#L21)
+[math.ts:21](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/math.ts#L21)
 
 ___
 
@@ -656,7 +657,7 @@ between(10, num, 30) // 10
 
 #### Defined in
 
-[math.ts:207](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/math.ts#L207)
+[math.ts:207](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/math.ts#L207)
 
 ___
 
@@ -688,7 +689,7 @@ capitalizeFirst("hello world!") // "Hello world!"
 
 #### Defined in
 
-[string.ts:21](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/string.ts#L21)
+[string.ts:21](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/string.ts#L21)
 
 ___
 
@@ -721,7 +722,7 @@ ceil(123.456, -2) // 100
 
 #### Defined in
 
-[math.ts:168](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/math.ts#L168)
+[math.ts:168](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/math.ts#L168)
 
 ___
 
@@ -778,7 +779,7 @@ Array.from(chain(generator1(), generator2(), [4, 5, 6])) // ["a", "b", 1, 2, 3, 
 
 #### Defined in
 
-[itertools.ts:91](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L91)
+[itertools.ts:91](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L91)
 
 ___
 
@@ -808,7 +809,7 @@ Random item chosen from arr
 
 #### Defined in
 
-[random.ts:36](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/random.ts#L36)
+[random.ts:36](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/random.ts#L36)
 
 ___
 
@@ -849,7 +850,7 @@ Array.from(compress([1, 2, 3, 4, 5, 6], [true, false, true, false])) // [1, 3]
 
 #### Defined in
 
-[itertools.ts:285](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L285)
+[itertools.ts:379](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L379)
 
 ___
 
@@ -890,7 +891,7 @@ count(array, (val) => !val, 2) // 2
 
 #### Defined in
 
-[array.ts:58](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/array.ts#L58)
+[array.ts:58](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/array.ts#L58)
 
 ___
 
@@ -917,7 +918,7 @@ Array of lines wrapped to threshold
 
 #### Defined in
 
-[string.ts:60](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/string.ts#L60)
+[string.ts:60](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/string.ts#L60)
 
 ___
 
@@ -959,7 +960,7 @@ Array.from(cycle([1, 2, 3])) // [1, 2, 3, 1, 2, 3, 1, 2, 3 ...(forever)]
 
 #### Defined in
 
-[itertools.ts:219](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L219)
+[itertools.ts:219](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L219)
 
 ___
 
@@ -1012,7 +1013,7 @@ window.addEventListener(
 
 #### Defined in
 
-[functions.ts:50](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/functions.ts#L50)
+[functions.ts:51](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/functions.ts#L51)
 
 ___
 
@@ -1059,7 +1060,7 @@ Array.from(dropWhile("abcdefg", (val) => val !== "d")) // ["d", "e", "f", "g"]
 
 #### Defined in
 
-[itertools.ts:317](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L317)
+[itertools.ts:411](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L411)
 
 ___
 
@@ -1101,7 +1102,7 @@ Array.from(enumerate(seasons, 1)) // [[1, 'Spring'], [2, 'Summer'], [3, 'Fall'],
 
 #### Defined in
 
-[itertools.ts:383](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L383)
+[itertools.ts:477](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L477)
 
 ___
 
@@ -1135,7 +1136,7 @@ new RegExp(escapeRegex(string)) // OK
 
 #### Defined in
 
-[regex.ts:25](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/regex.ts#L25)
+[regex.ts:25](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/regex.ts#L25)
 
 ___
 
@@ -1176,7 +1177,7 @@ Array.from(filter("abcdefg", (val) => val !== "a", 3)) // ["b", "c", "d"]
 
 #### Defined in
 
-[itertools.ts:406](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L406)
+[itertools.ts:500](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L500)
 
 ___
 
@@ -1224,7 +1225,7 @@ filterMap(array, (val, index) => ({
 
 #### Defined in
 
-[array.ts:112](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/array.ts#L112)
+[array.ts:112](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/array.ts#L112)
 
 ___
 
@@ -1257,7 +1258,7 @@ floor(123.456, -2) // 100
 
 #### Defined in
 
-[math.ts:150](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/math.ts#L150)
+[math.ts:150](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/math.ts#L150)
 
 ___
 
@@ -1288,7 +1289,7 @@ gcd(13924, 1249, 123, 3) // 1
 
 #### Defined in
 
-[math.ts:42](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/math.ts#L42)
+[math.ts:42](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/math.ts#L42)
 
 ___
 
@@ -1320,7 +1321,7 @@ Array.from(getPrimseUpTo(7)) // [2, 3, 5]
 
 #### Defined in
 
-[math.ts:85](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/math.ts#L85)
+[math.ts:85](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/math.ts#L85)
 
 ___
 
@@ -1356,7 +1357,7 @@ Array.from(increment(10, 2)) // [10, 12, 14, 16, ...(forever)]
 
 #### Defined in
 
-[itertools.ts:255](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L255)
+[itertools.ts:255](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L255)
 
 ___
 
@@ -1401,7 +1402,7 @@ inlineTry(() => 1, false) // 1
 
 #### Defined in
 
-[try.ts:69](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/try.ts#L69)
+[try.ts:69](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/try.ts#L69)
 
 ▸ **inlineTry**\<`T`\>(`func`, `shouldKeepError?`): `Error` \| `T`
 
@@ -1442,7 +1443,7 @@ inlineTry(() => 1, false) // 1
 
 #### Defined in
 
-[try.ts:69](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/try.ts#L69)
+[try.ts:69](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/try.ts#L69)
 
 ___
 
@@ -1489,7 +1490,7 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 #### Defined in
 
-[try.ts:150](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/try.ts#L150)
+[try.ts:150](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/try.ts#L150)
 
 ▸ **inlineTryPromise**\<`T`\>(`func`, `shouldKeepError?`): `Promise`\<`Error` \| `T`\>
 
@@ -1532,7 +1533,7 @@ await inlineTryPromise(async () => await Promise.resolve(1), true) // 1
 
 #### Defined in
 
-[try.ts:150](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/try.ts#L150)
+[try.ts:150](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/try.ts#L150)
 
 ___
 
@@ -1564,7 +1565,7 @@ faster. Deep equality checking is a very costly operation and should be used spa
 
 #### Defined in
 
-[deepEqual.ts:26](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/deepEqual.ts#L26)
+[deepEqual.ts:26](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/deepEqual.ts#L26)
 
 ___
 
@@ -1591,7 +1592,7 @@ If arr1 is deeply equal to arr2
 
 #### Defined in
 
-[deepEqual.ts:111](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/deepEqual.ts#L111)
+[deepEqual.ts:111](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/deepEqual.ts#L111)
 
 ___
 
@@ -1618,7 +1619,7 @@ If obj1 is deeply equal to obj2
 
 #### Defined in
 
-[deepEqual.ts:67](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/deepEqual.ts#L67)
+[deepEqual.ts:67](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/deepEqual.ts#L67)
 
 ___
 
@@ -1658,7 +1659,7 @@ if (isErrorLike(something)) {
 
 #### Defined in
 
-[typeGuards.ts:60](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/typeGuards.ts#L60)
+[typeGuards.ts:60](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/typeGuards.ts#L60)
 
 ___
 
@@ -1704,7 +1705,7 @@ if (typeof something === "object" && something !== null) {
 
 #### Defined in
 
-[typeGuards.ts:35](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/typeGuards.ts#L35)
+[typeGuards.ts:35](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/typeGuards.ts#L35)
 
 ___
 
@@ -1736,7 +1737,7 @@ isPrime(31) // true
 
 #### Defined in
 
-[math.ts:59](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/math.ts#L59)
+[math.ts:59](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/math.ts#L59)
 
 ___
 
@@ -1775,7 +1776,7 @@ Array.from(islice("abcdefg")) // ["a", "b", "c", "d", "e", "f", "g"]
 
 #### Defined in
 
-[itertools.ts:528](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L528)
+[itertools.ts:622](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L622)
 
 ▸ **islice**\<`T`\>(`iterable`, `end`): `Generator`\<`T`, `void`, `void`\>
 
@@ -1815,7 +1816,7 @@ Array.from(islice("abcdefg", 2)) // ["a", "b"]
 
 #### Defined in
 
-[itertools.ts:549](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L549)
+[itertools.ts:643](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L643)
 
 ▸ **islice**\<`T`\>(`iterable`, `start`, `end`): `Generator`\<`T`, `void`, `void`\>
 
@@ -1858,7 +1859,7 @@ Array.from(islice("abcdefg", 2, null)) // ["c", "d", "e", "f", "g"]
 
 #### Defined in
 
-[itertools.ts:573](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L573)
+[itertools.ts:667](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L667)
 
 ▸ **islice**\<`T`\>(`iterable`, `start`, `end`, `step`): `Generator`\<`T`, `void`, `void`\>
 
@@ -1903,7 +1904,7 @@ Array.from(islice("abcdefg", 0, 4, 2)) // ["a", "c"]
 
 #### Defined in
 
-[itertools.ts:603](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L603)
+[itertools.ts:697](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L697)
 
 ___
 
@@ -1944,7 +1945,7 @@ Array.from(map("abc", (val: string) => val + "a")) // ["aa", "ba", "ca"]
 
 #### Defined in
 
-[itertools.ts:447](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L447)
+[itertools.ts:541](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L541)
 
 ___
 
@@ -1981,7 +1982,7 @@ Array.from(objectEntries({a: 1, b: 2})) // [["a", 1], ["b", 2]]
 
 #### Defined in
 
-[object.ts:20](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/object.ts#L20)
+[object.ts:20](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/object.ts#L20)
 
 ___
 
@@ -2019,7 +2020,7 @@ omit({a: 1, b: 2, c: 3}, "a", "b") // {c: 3}
 
 #### Defined in
 
-[object.ts:109](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/object.ts#L109)
+[object.ts:109](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/object.ts#L109)
 
 ___
 
@@ -2057,7 +2058,7 @@ pick({a: 1, b: 2, c: 3}, "a", "b") // {a: 1, b: 2}
 
 #### Defined in
 
-[object.ts:51](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/object.ts#L51)
+[object.ts:51](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/object.ts#L51)
 
 ___
 
@@ -2095,7 +2096,7 @@ pick({a: 1, b: 2, c: 3}, "a", "b") // {a: 1, b: 2, d: undefined}
 
 #### Defined in
 
-[object.ts:81](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/object.ts#L81)
+[object.ts:81](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/object.ts#L81)
 
 ___
 
@@ -2120,7 +2121,83 @@ Random integer between `min` and `max`
 
 #### Defined in
 
-[random.ts:14](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/random.ts#L14)
+[random.ts:14](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/random.ts#L14)
+
+___
+
+### range
+
+▸ **range**(`stop`): `Generator`\<`number`, `void`, `void`\>
+
+Make an iterator that generates numbers by increments by `1` from `[0, stop)`
+
+Based on [Python's `range` class](https://docs.python.org/3/library/stdtypes.html#range)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `stop` | `number` | End of range |
+
+#### Returns
+
+`Generator`\<`number`, `void`, `void`\>
+
+Generator of evenly spaced values from `0` (inclusive) to `stop` (non-inclusive) by
+  increments of 1
+
+**`Example`**
+
+```ts
+Array.from(range(10)) // [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Array.from(range(1, 11)) // [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+Array.from(range(0, 30, 5)) // [0, 5, 10, 15, 20, 25]
+Array.from(range(0, 10, 3)) // [0, 3, 6, 9]
+Array.from(range(0, -10, -1)) // [0, -1, -2, -3, -4, -5, -6, -7, -8, -9]
+Array.from(range(0)) // []
+Array.from(range(1, 0)) // []
+```
+
+#### Defined in
+
+[itertools.ts:288](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L288)
+
+▸ **range**(`start`, `stop`, `step?`): `Generator`\<`number`, `void`, `void`\>
+
+Make an iterator that generates numbers by increments by `step` from `[start, stop)`
+
+Based on [Python's `range` class](https://docs.python.org/3/library/stdtypes.html#range)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `start` | `number` | Start of range |
+| `stop` | `number` | End of range |
+| `step?` | `number` | Increment step, `1` by default |
+
+#### Returns
+
+`Generator`\<`number`, `void`, `void`\>
+
+Generator of evenly spaced values from `0` (inclusive) to `end` (non-inclusive) by
+  increments of 1
+
+**`Example`**
+
+```ts
+Array.from(range(10)) // [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Array.from(range(1, 11)) // [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+Array.from(range(0, 30, 5)) // [0, 5, 10, 15, 20, 25]
+Array.from(range(0, 10, 3)) // [0, 3, 6, 9]
+Array.from(range(0, -10, -1)) // [0, -1, -2, -3, -4, -5, -6, -7, -8, -9]
+Array.from(range(0)) // []
+Array.from(range(1, 0)) // []
+```
+
+#### Defined in
+
+[itertools.ts:313](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L313)
 
 ___
 
@@ -2166,7 +2243,7 @@ TypeError - if an empty array is given with no initial value
 
 #### Defined in
 
-[itertools.ts:480](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L480)
+[itertools.ts:574](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L574)
 
 ___
 
@@ -2208,7 +2285,7 @@ Array.from(zip([1, 2, 3], repeat(10))) // [[1, 10], [2, 10], [3, 10]]
 
 #### Defined in
 
-[itertools.ts:190](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L190)
+[itertools.ts:190](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L190)
 
 ___
 
@@ -2241,7 +2318,7 @@ round(123.456, -2) // 100
 
 #### Defined in
 
-[math.ts:132](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/math.ts#L132)
+[math.ts:132](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/math.ts#L132)
 
 ___
 
@@ -2271,6 +2348,10 @@ Passes `value` into `func` if defined, otherwise skips it
 
 Undefined if `value` is undefined, else function result
 
+**`Deprecated`**
+
+Use optional chaining instead
+
 **`Example`**
 
 ```ts
@@ -2287,7 +2368,7 @@ runIfDefined(myValue, myFunc) // Runs myFunc with myValue
 
 #### Defined in
 
-[functions.ts:30](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/functions.ts#L30)
+[functions.ts:31](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/functions.ts#L31)
 
 ___
 
@@ -2318,7 +2399,7 @@ Reference to array
 
 #### Defined in
 
-[array.ts:136](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/array.ts#L136)
+[array.ts:136](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/array.ts#L136)
 
 ___
 
@@ -2360,7 +2441,7 @@ Array.from(takeWhile("abcdefg", (val) => val !== "d")) // ["a", "b", "c"]
 
 #### Defined in
 
-[itertools.ts:352](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L352)
+[itertools.ts:446](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L446)
 
 ___
 
@@ -2392,7 +2473,7 @@ toTitleCase("This is a Title") // "This Is A Title"
 
 #### Defined in
 
-[string.ts:38](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/string.ts#L38)
+[string.ts:38](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/string.ts#L38)
 
 ___
 
@@ -2425,7 +2506,7 @@ trunc(123.456, -2) // 100
 
 #### Defined in
 
-[math.ts:186](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/math.ts#L186)
+[math.ts:186](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/math.ts#L186)
 
 ___
 
@@ -2450,7 +2531,7 @@ Random floating point number between `min` and `max`
 
 #### Defined in
 
-[random.ts:28](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/random.ts#L28)
+[random.ts:28](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/random.ts#L28)
 
 ___
 
@@ -2502,4 +2583,4 @@ Array.from(zip(["a", "b"], [1, 2, 3])) // [["a", 1], ["b", 2]]
 
 #### Defined in
 
-[itertools.ts:45](https://github.com/Luke-zhang-04/utils/blob/e6aa7f89cae064db79774e762cd267b6f0b2fa46/src/itertools.ts#L45)
+[itertools.ts:45](https://github.com/Luke-zhang-04/utils/blob/2d54ffb0f7d85781cecb12841b0b079b006a4b58/src/itertools.ts#L45)

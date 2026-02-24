@@ -57,6 +57,7 @@
 - [pick](../wiki/index.default#pick)
 - [pickAll](../wiki/index.default#pickall)
 - [randint](../wiki/index.default#randint)
+- [range](../wiki/index.default#range)
 - [reduce](../wiki/index.default#reduce)
 - [repeat](../wiki/index.default#repeat)
 - [round](../wiki/index.default#round)
@@ -375,6 +376,12 @@ ___
 ### randint
 
 Re-exports [randint](../wiki/index#randint)
+
+___
+
+### range
+
+Re-exports [range](../wiki/index#range)
 
 ___
 
